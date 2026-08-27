@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>agent_iccc0_llc_indirect_ram_cont_0 (CPM4_L2_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm4_l2_csr.html")>CPM4_L2_CSR Module</a> &gt; agent_iccc0_llc_indirect_ram_cont_0 (CPM4_L2_CSR) Register</p><h1>agent_iccc0_llc_indirect_ram_cont_0 (CPM4_L2_CSR) Register</h1>
+<h2>agent_iccc0_llc_indirect_ram_cont_0 (CPM4_L2_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>agent_iccc0_llc_indirect_ram_cont_0</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000006140</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCD06140</span> (CPM4_L2_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>This is the indirect access RAM content register.</td></tr>
+</table>
+<p>This is the indirect access RAM content register.  It is used in conjunction with the indirect access trigger register.  On an indirect read, data is written to this register.  On an indirect write, content from this register is written into the RAM.  On a read-modify-write, content from this register is used for the XOR function. Since the RAM data width may be larger than 64 bits, multiple registers are used to hold the data.  Any bits beyond the data width are unused. This register requires secure access, since it can be used to modify or observe the contents of data.</p>
+<h2>agent_iccc0_llc_indirect_ram_cont_0 (CPM4_L2_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>RAM_content</td><td class="center">63:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>RAM_content</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

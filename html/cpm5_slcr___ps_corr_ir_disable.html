@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+<title>PS_CORR_IR_DISABLE (CPM5_SLCR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_slcr.html")>CPM5_SLCR Module</a> &gt; PS_CORR_IR_DISABLE (CPM5_SLCR) Register</p><h1>PS_CORR_IR_DISABLE (CPM5_SLCR) Register</h1>
+<h2>PS_CORR_IR_DISABLE (CPM5_SLCR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>PS_CORR_IR_DISABLE</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000030C</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCDD030C</span> (CPM5_SLCR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">wo<span class="tooltiptext2rr">Write-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Interrupt Disable Register. A write of one to this location will mask the interrupt. (IMR: 1)</td></tr>
+</table>
+<p></p>
+<h2>PS_CORR_IR_DISABLE (CPM5_SLCR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>npi3_error_interrupt</td><td class="center">25</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for NPI GT Quad 3 error interrupt.</td></tr>
+<tr valign=top><td>npi2_error_interrupt</td><td class="center">24</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for NPI GT Quad 2 error interrupt.</td></tr>
+<tr valign=top><td>npi1_error_interrupt</td><td class="center">23</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for NPI GT Quad 1 error interrupt.</td></tr>
+<tr valign=top><td>npi0_error_interrupt</td><td class="center">22</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for NPI GT Quad 0 error interrupt.</td></tr>
+<tr valign=top><td>cxs1_error_interrupt</td><td class="center">21</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for cxs1 upsizer error interrupt.</td></tr>
+<tr valign=top><td>cxs0_error_interrupt</td><td class="center">20</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for cxs0 upsizer error interrupt.</td></tr>
+<tr valign=top><td>cpipe_err</td><td class="center">19</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for interrupt from CPIPE</td></tr>
+<tr valign=top><td>crx_pll_lock</td><td class="center">18</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for PLL lock from CRX</td></tr>
+<tr valign=top><td>intcpm_isr</td><td class="center">17</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for Latent/mission/dataparity and timeout interrupt from Interconnect</td></tr>
+<tr valign=top><td>pl_irq1</td><td class="center">16</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for interrupt 1 from PL</td></tr>
+<tr valign=top><td>pl_irq0</td><td class="center">15</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for interrupt 0 from PL</td></tr>
+<tr valign=top><td>cpi1_err</td><td class="center">14</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for error interrupt from CPI 1</td></tr>
+<tr valign=top><td>cpi0_err</td><td class="center">13</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for error interrupt from CPI 0</td></tr>
+<tr valign=top><td>addrremap_err</td><td class="center">12</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for addresss translation error interrupt from addrremap block</td></tr>
+<tr valign=top><td>l2_cache1_uncorr_err</td><td class="center">11</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for uncorrectable error from L2 cache 1</td></tr>
+<tr valign=top><td>l2_cache1_corr_err</td><td class="center">10</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for correctable error from L2 cache 1</td></tr>
+<tr valign=top><td>l2_cache0_uncorr_err</td><td class="center"> 9</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for uncorrectable error from L2 cache 0</td></tr>
+<tr valign=top><td>l2_cache0_corr_err</td><td class="center"> 8</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for correctable error from L2 cache 0</td></tr>
+<tr valign=top><td>cmn_pmu_event</td><td class="center"> 7</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for performance counter overflow interrupt from CMN</td></tr>
+<tr valign=top><td>cmn_faults</td><td class="center"> 6</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for secure fault interrupt from CMN</td></tr>
+<tr valign=top><td>cmn_faultns</td><td class="center"> 5</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for non-secure fault interrupt from CMN</td></tr>
+<tr valign=top><td>cmn_errs</td><td class="center"> 4</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for secure error interrupt from CMN</td></tr>
+<tr valign=top><td>cmn_errns</td><td class="center"> 3</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for non-secure error interrupt from CMN</td></tr>
+<tr valign=top><td>pcie1_err</td><td class="center"> 2</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for pcie1 interrupt events and errors</td></tr>
+<tr valign=top><td>pcie0_err</td><td class="center"> 1</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for pcie0 interrupt events and errors</td></tr>
+<tr valign=top><td>apb_err</td><td class="center"> 0</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Disable for an APB error interrupt.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

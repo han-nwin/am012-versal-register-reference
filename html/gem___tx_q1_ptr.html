@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>Tx_Q1_Ptr (GEM) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___gem.html")>GEM Module</a> &gt; Tx_Q1_Ptr (GEM) Register</p><h1>Tx_Q1_Ptr (GEM) Register</h1>
+<h2>Tx_Q1_Ptr (GEM) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Tx_Q1_Ptr</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000440</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF0C0440</span> (GEM0)<br/><span class="hex center">0x00FF0D0440</span> (GEM1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Transmit Buffer Queue Start Address</td></tr>
+</table>
+<p>This register holds the start address of the transmit buffer queue (transmit buffers descriptor list). The transmit buffer queue base address register must be initialized before transmit is started through bit 9 of the network control register. Once transmission has started, any write to the transmit buffer queue base address register is illegal and therefore ignored. Note that due to clock boundary synchronization, it takes a maximum of four pclk cycles from the writing of the transmit start bit before the transmitter is active. Writing to the transmit buffer queue base address register during this time may produce unpredictable results. Reading this register returns the location of the descriptor currently being accessed. Because the DMA can store data for multiple frames at once, this may not necessarily be pointing to the current frame being transmitted. In terms of AMBA AHB/AXI operation, the transmit descriptors are written to memory using a single 32bit AHB access. When the datapath is configured as 64bit or 128bit, the transmit descriptors should be aligned at 64-bit boundaries and each pair of 32-bit descriptors is read from memory using a single AHB/AXI access. For 32bit datapaths, the descriptors should be aligned at 32-bit boundaries and the descriptors are read from memory using two individual 32-bit non sequential accesses. Alternate register name: transmit_q1_ptr</p>
+<h2>Tx_Q1_Ptr (GEM) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>dma_tx_q_ptr</td><td class="center">31:2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Transmit buffer queue base address - written with the address of the start of the transmit queue.</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 1</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved, read as 0, ignored on write.</td></tr>
+<tr valign=top><td>dma_tx_dis_q</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disable queue if set to 1. This can be used to reduce the number of active queues and should only be changed while transmit is not enabled.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

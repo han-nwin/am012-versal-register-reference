@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+<title>APU_GIC_A72_CPUIF Module</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> > APU_GIC_A72_CPUIF Module</p><h1>APU_GIC_A72_CPUIF Module</h1>
+<h2>APU_GIC_A72_CPUIF Module Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Module Type</th><td width=80% class=noborder>APU_GIC_A72_CPUIF Module</td></tr>
+<tr valign=top><th width=20% class=sumparam>Modules of this Type</th><td width=80% class=noborder>APU_GIC_CPUIF</td></tr>
+<tr valign=top><th class=sumparam>Base Addresses</th><td class=noborder>
+<span class="hex center">0x00F9040000</span> (APU_GIC_CPUIF)</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>APU GIC CPU Interface</td></tr>
+</table>
+<h2>APU_GIC_A72_CPUIF Module Register Summary</h2>
+<table>
+<tr valign=top><th width=20%>Register Name</th><th width=10%>Offset Address</th><th width=10%>Width</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=40%>Description</th></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_ctlr.html")>GICC_CTLR</a></td><td class="hex center">0x0000000000</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>GICC_CTLR</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_pmr.html")>GICC_PMR</a></td><td class="hex center">0x0000000004</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>GICC_PMR</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_bpr.html")>GICC_BPR</a></td><td class="hex center">0x0000000008</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000002</td><td>GICC_BPR</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_iar.html")>GICC_IAR</a></td><td class="hex center">0x000000000C</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x000003FF</td><td>GICC_IAR</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_eoir.html")>GICC_EOIR</a></td><td class="hex center">0x0000000010</td><td class="center">32</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>GICC_EOIR</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_rpr.html")>GICC_RPR</a></td><td class="hex center">0x0000000014</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x000000FF</td><td>GICC_RPR</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_hppir.html")>GICC_HPPIR</a></td><td class="hex center">0x0000000018</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x000003FF</td><td>GICC_HPPIR</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_abpr.html")>GICC_ABPR</a></td><td class="hex center">0x000000001C</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000003</td><td>GICC_ABPR</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_aiar.html")>GICC_AIAR</a></td><td class="hex center">0x0000000020</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x000003FF</td><td>GICC_AIAR</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_aeoir.html")>GICC_AEOIR</a></td><td class="hex center">0x0000000024</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>GICC_AEOIR</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_ahppir.html")>GICC_AHPPIR</a></td><td class="hex center">0x0000000028</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x000003FF</td><td>GICC_AHPPIR</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_apr0.html")>GICC_APR0</a></td><td class="hex center">0x00000000D0</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>GICC_APR0</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_nsapr0.html")>GICC_NSAPR0</a></td><td class="hex center">0x00000000E0</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>GICC_NSAPR0</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_iidr.html")>GICC_IIDR</a></td><td class="hex center">0x00000000FC</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>GICC_IIDR</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_a72_cpuif___gicc_dir.html")>GICC_DIR</a></td><td class="hex center">0x0000001000</td><td class="center">32</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>GICC_DIR</td></tr>
+</table>
+<p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<title>EDVIDSR (DBG_A720_DBG) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___dbg_a720_dbg.html")>DBG_A720_DBG Module</a> &gt; EDVIDSR (DBG_A720_DBG) Register</p><h1>EDVIDSR (DBG_A720_DBG) Register</h1>
+<h2>EDVIDSR (DBG_A720_DBG) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>EDVIDSR</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x00000000A8</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F0D000A8</span> (DBG_APU0_DBG)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>External Debug Virtual Context Sample Register</td></tr>
+</table>
+<p></p>
+<h2>EDVIDSR (DBG_A720_DBG) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>NS</td><td class="center">31</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0</td><td>Non-secure state sample.<br/>Indicates the security state associated with the most recent EDPCSR sample.</td></tr>
+<tr valign=top><td>E2</td><td class="center">30</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0</td><td>Exception level 2 status sample.<br/>Indicates whether the most recent EDPCSR sample was associated with EL2.<br/>If EDVIDSR. NS==0, this bit is 0.</td></tr>
+<tr valign=top><td>E3</td><td class="center">29</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0</td><td>Exception level 3 status sample.<br/>Indicates whether the most recent EDPCSR sample was associated with AArch64 EL3.<br/>If EDVIDSR. NS==1 or the processor was in AArch32 state when EDPCSR was read, this bit is 0.</td></tr>
+<tr valign=top><td>HV</td><td class="center">28</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0</td><td>EDPCSR high half valid.<br/>Indicates whether bits [63:32] of the most recent EDPCSR sample are valid.<br/>If EDVIDSR. HV==0, the value of EDPCSR[63:32] is RAZ.</td></tr>
+<tr valign=top><td>VMID</td><td class="center"> 7:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0</td><td>VMID sample.<br/>The value of VTTBR_EL2. VMID associated with the most recent EDPCSR sample.<br/>If EDVIDSR. NS==0 or EDVIDSR. E2==1, this field is RAZ.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

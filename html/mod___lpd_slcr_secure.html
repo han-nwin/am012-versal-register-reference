@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+<title>LPD_SLCR_SECURE Module</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> > LPD_SLCR_SECURE Module</p><h1>LPD_SLCR_SECURE Module</h1>
+<h2>LPD_SLCR_SECURE Module Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Module Type</th><td width=80% class=noborder>LPD_SLCR_SECURE Module</td></tr>
+<tr valign=top><th width=20% class=sumparam>Modules of this Type</th><td width=80% class=noborder>LPD_SLCR_SECURE</td></tr>
+<tr valign=top><th class=sumparam>Base Addresses</th><td class=noborder>
+<span class="hex center">0x00FF510000</span> (LPD_SLCR_SECURE)</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>LPD System-level Control Registers (secure)</td></tr>
+</table>
+<h2>LPD_SLCR_SECURE Module Register Summary</h2>
+<table>
+<tr valign=top><th width=20%>Register Name</th><th width=10%>Offset Address</th><th width=10%>Width</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=40%>Description</th></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___apb_ctrl.html")>APB_CTRL</a></td><td class="hex center">0x0000000004</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>APB Programming Interface Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___apb_isr.html")>APB_ISR</a></td><td class="hex center">0x0000000008</td><td class="center"> 1</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x00000000</td><td>APB Interrupt Status</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___apb_imr.html")>APB_IMR</a></td><td class="hex center">0x000000000C</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000001</td><td>APB Interrupt Mask</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___apb_ier.html")>APB_IER</a></td><td class="hex center">0x0000000010</td><td class="center"> 1</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>APB Interrupt Enable</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___apb_idr.html")>APB_IDR</a></td><td class="hex center">0x0000000014</td><td class="center"> 1</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>APB Interrupt Disable</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___rpu0_tz.html")>RPU0_TZ</a></td><td class="hex center">0x0000000020</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>RPU0 Configuration Access Setting</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___rpu1_tz.html")>RPU1_TZ</a></td><td class="hex center">0x0000000024</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>RPU1 Configuration Access Setting</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___xmpu_tz.html")>XMPU_TZ</a></td><td class="hex center">0x0000000028</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPD_XMPU Register Module Access Setting</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___xppu_tz.html")>XPPU_TZ</a></td><td class="hex center">0x000000002C</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPD_XPPU Register Module Access Setting</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___safety_chk.html")>SAFETY_CHK</a></td><td class="hex center">0x0000000030</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Safety Check register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___cpm_csr_tz.html")>CPM_CSR_TZ</a></td><td class="hex center">0x0000000038</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>CMP_CSR Register Module Access Setting</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___ipi_tz.html")>IPI_TZ</a></td><td class="hex center">0x0000000040</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>IPI Register Module Access Setting</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___crl_tz.html")>CRL_TZ</a></td><td class="hex center">0x0000000044</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>CRL Register Module Access Setting</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___slcr_int_tz.html")>SLCR_INT_TZ</a></td><td class="hex center">0x0000000048</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000003</td><td>LPD_SLCR and LPD_INT_CSR Register Module Access Setting</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___dpc_tz.html")>DPC_TZ</a></td><td class="hex center">0x000000004C</td><td class="center"> 3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000007</td><td>DPC Unit Interface and Register Module TrustZone Settings</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___pl_axi_lpd_tz.html")>PL_AXI_LPD_TZ</a></td><td class="hex center">0x0000000050</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>PL_AXI_LPD Interface TrustZone Setting Selection</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___psm_tz.html")>PSM_TZ</a></td><td class="hex center">0x0000000054</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>PSM_LPD_LPD Interface TrustZone Setting Selection</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___dma_ch0_tz.html")>DMA_Ch0_TZ</a></td><td class="hex center">0x0000000060</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPD DMA Interface TrustZone Setting, Channel 0</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___dma_ch1_tz.html")>DMA_Ch1_TZ</a></td><td class="hex center">0x0000000064</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPD DMA Interface TrustZone Setting, Channel 1</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___dma_ch2_tz.html")>DMA_Ch2_TZ</a></td><td class="hex center">0x0000000068</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPD DMA Interface TrustZone Setting, Channel 2</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___dma_ch3_tz.html")>DMA_Ch3_TZ</a></td><td class="hex center">0x000000006C</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPD DMA Interface TrustZone Setting, Channel 3</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___dma_ch4_tz.html")>DMA_Ch4_TZ</a></td><td class="hex center">0x0000000070</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPD DMA Interface TrustZone Setting, Channel 4</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___dma_ch5_tz.html")>DMA_Ch5_TZ</a></td><td class="hex center">0x0000000074</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPD DMA Interface TrustZone Setting, Channel 5</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___dma_ch6_tz.html")>DMA_Ch6_TZ</a></td><td class="hex center">0x0000000078</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPD DMA Interface TrustZone Setting, Channel 6</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___dma_ch7_tz.html")>DMA_Ch7_TZ</a></td><td class="hex center">0x000000007C</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPD DMA Interface TrustZone Setting, Channel 7</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr_secure___tzprot.html")>TZProt</a></td><td class="hex center">0x0000000080</td><td class="center"> 1</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x00000000</td><td>Write Protection for TrustZone Security registers</td></tr>
+</table>
+<p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

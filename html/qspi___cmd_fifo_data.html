@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+<title>Cmd_FIFO_Data (QSPI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___qspi.html")>QSPI Module</a> &gt; Cmd_FIFO_Data (QSPI) Register</p><h1>Cmd_FIFO_Data (QSPI) Register</h1>
+<h2>Cmd_FIFO_Data (QSPI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Cmd_FIFO_Data</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000140</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1030140</span> (QSPI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Word Port for FIFO Command</td></tr>
+</table>
+<p>The controller command fields are described in the technical reference manual, AM011. Note: Do not change this register value when the controller is actively moving data. Note: also see the Controller Command Word Format table in the AM011 TRM. Software Driver name: XGQSPIPS_GEN_FIFO_OFFSET Alternate register name: GQSPI_GEN_FIFO</p>
+<h2>Cmd_FIFO_Data (QSPI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:20</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>GEN_DATA</td><td class="center">19:0</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Command register bit fields:<br/>7:0: IMM_DATA<br/>8: DATA_XFER<br/>Bit 8 Note (when TX bit 16 = 1): Write 0 and immediate data in [7:0] bit field.<br/>BIt 8 Note (when RX bit 17 = 1): The controller reads one byte from the interface and stores it in the RX_FIFO.<br/>9: EXP<br/>11:10: MODE (Note: I/O Bus Width: 00= reserved, 01= 1-bit, 10= 2-bit, 11= 4-bit)<br/>12: CS_LOWER (Note: 0 = Do not drive CS, 1 = Drive CS)<br/>13: CS_UPPER (Note: 0 = Do not drive CS, 1 = Drive CS)<br/>15:14: Data BUS_SEL (Note: 00= No bus, 01 = Lower bus, 10= Upper bus, 11= Both busses)<br/>16: TX<br/>17: RX<br/>Bits 16, 17 (Note: Set only one bit at a time.)<br/>18: Stripe<br/>19: Poll (Note: The Poll bit is applicable when receive is enabled. 0: means poll once, 1: means the controller keeps reading the receive data until it matches the data value in the GQSPI_Poll_CFG [DATA_VALUE] bit field subject to the [MASK_EN] data masking bit field.)<br/>Software Driver name: XGQSPIPS_GEN_FIFO_DATA</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

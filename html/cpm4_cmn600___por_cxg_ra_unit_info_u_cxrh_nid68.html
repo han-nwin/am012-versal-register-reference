@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+<title>por_cxg_ra_unit_info_u_cxrh_nid68 (CPM4_CMN600) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm4_cmn600.html")>CPM4_CMN600 Module</a> &gt; por_cxg_ra_unit_info_u_cxrh_nid68 (CPM4_CMN600) Register</p><h1>por_cxg_ra_unit_info_u_cxrh_nid68 (CPM4_CMN600) Register</h1>
+<h2>por_cxg_ra_unit_info_u_cxrh_nid68 (CPM4_CMN600) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>por_cxg_ra_unit_info_u_cxrh_nid68</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000804900</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FC804900</span> (CPM4_CMN)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x204006021000008</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Provides component identification information for CXRA.</td></tr>
+</table>
+<p></p>
+<h2>por_cxg_ra_unit_info_u_cxrh_nid68 (CPM4_CMN600) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">63:62</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>smp_mode_enable</td><td class="center">61</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>SMP Mode Enable</td></tr>
+<tr valign=top><td>snoop_databuffer_depth</td><td class="center">60:52</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x20</td><td>Depth of Snoop Data Buffer - number of outstanding SNP requests on CHI</td></tr>
+<tr valign=top><td>snoop_tracker_depth</td><td class="center">51:43</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x80</td><td>Depth of Snoop Tracker - number of outstanding SNP requests on CCIX</td></tr>
+<tr valign=top><td>wdb_depth</td><td class="center">42:34</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x18</td><td>Depth of Write Data Buffer</td></tr>
+<tr valign=top><td>rdb_depth</td><td class="center">33:25</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x10</td><td>Depth of Read Data Buffer</td></tr>
+<tr valign=top><td>request_tracker_depth</td><td class="center">24:16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x100</td><td>Depth of Request Tracker - number of outstanding Memory requests on CCIX</td></tr>
+<tr valign=top><td>a4s_logicalid</td><td class="center">15:8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>AXI4Stream interfaces logical ID</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 7</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>num_mem_region_limit_enabled</td><td class="center"> 6</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Memory region limiting enabled</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 5</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>num_mem_regions</td><td class="center"> 4:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x8</td><td>Number of memory regions supported</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

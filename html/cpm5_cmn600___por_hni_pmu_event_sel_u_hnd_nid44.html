@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+<title>por_hni_pmu_event_sel_u_hnd_nid44 (CPM5_CMN600) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_cmn600.html")>CPM5_CMN600 Module</a> &gt; por_hni_pmu_event_sel_u_hnd_nid44 (CPM5_CMN600) Register</p><h1>por_hni_pmu_event_sel_u_hnd_nid44 (CPM5_CMN600) Register</h1>
+<h2>por_hni_pmu_event_sel_u_hnd_nid44 (CPM5_CMN600) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>por_hni_pmu_event_sel_u_hnd_nid44</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000556000</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FC556000</span> (CPM5_CMN)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Specifies the PMU event to be counted.</td></tr>
+</table>
+<p></p>
+<h2>por_hni_pmu_event_sel_u_hnd_nid44 (CPM5_CMN600) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">63:30</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>pmu_event3_id</td><td class="center">29:24</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>HN-I PMU Event 3 select; see pmu_event0_id for encodings</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">23:22</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>pmu_event2_id</td><td class="center">21:16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>HN-I PMU Event 2 select; see pmu_event0_id for encodings</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">15:14</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>pmu_event1_id</td><td class="center">13:8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>HN-I PMU Event 1 select; see pmu_event0_id for encodings</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 7:6</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>pmu_event0_id</td><td class="center"> 5:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>HN-I PMU Event 0 select 6h00: No event 6h20: RRT read occupancy count overflow 6h21: RRT write occupancy count overflow 6h22: RDT read occupancy count overflow 6h23: RDT write occupancy count overflow 6h24: WDB occupancy count overflow 6h25: RRT read allocation 6h26: RRT write allocation 6h27: RDT read allocation 6h28: RDT write allocation 6h29: WDB allocation 6h2A: RETRYACK TXRSP flit sent 6h2B: ARVALID set without ARREADY event 6h2C: ARREADY set without ARVALID event 6h2D: AWVALID set without AWREADY event 6h2E: AWREADY set without AWVALID event 6h2F: WVALID set without WREADY event 6h30: TXDAT stall (TXDAT valid but no link credit available) 6h31: Non-PCIe serialization event 6h32: PCIe serialization event NOTE: All other encodings are reserved.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+<title>CFU_STATUS (CFU_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cfu_csr.html")>CFU_CSR Module</a> &gt; CFU_STATUS (CFU_CSR) Register</p><h1>CFU_STATUS (CFU_CSR) Register</h1>
+<h2>CFU_STATUS (CFU_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>CFU_STATUS</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000100</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F12B0100</span> (CFU_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>ATB Sideband Signals</td></tr>
+</table>
+<p></p>
+<h2>CFU_STATUS (CFU_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved for future use</td></tr>
+<tr valign=top><td>seu_write_error</td><td class="center">30</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>write to cframe while seu_go=1 error. (expect to set seu_go=0, then write to cframe)</td></tr>
+<tr valign=top><td>frcnt_error</td><td class="center">29</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>read non-FDRO while frcnt !=0 (meaning there are pending FDRO reads to be completed first)</td></tr>
+<tr valign=top><td>rsvd_error</td><td class="center">28</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>read or write to reserved aperture error</td></tr>
+<tr valign=top><td>fdro_error</td><td class="center">27</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>write to read only FDRO aperture error</td></tr>
+<tr valign=top><td>fdri_error</td><td class="center">26</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Invalid AXI address during FDRI phase error</td></tr>
+<tr valign=top><td>fdri_read_error</td><td class="center">25</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>AXI read in the middle of FDRI phase error</td></tr>
+<tr valign=top><td>read_fdri_error</td><td class="center">24</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>read to write only MM FDRI aperture error</td></tr>
+<tr valign=top><td>read_sfr_error</td><td class="center">23</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>read to write only SFR aperture error</td></tr>
+<tr valign=top><td>read_stream_error</td><td class="center">22</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>read to write only stream aperture error</td></tr>
+<tr valign=top><td>unknown_stream_pkt</td><td class="center">21</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>unknown stream packet error</td></tr>
+<tr valign=top><td>usr_gts</td><td class="center">20</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>use gts live state</td></tr>
+<tr valign=top><td>usr_gsr</td><td class="center">19</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>usr_gsr live state</td></tr>
+<tr valign=top><td>axi_bad_wstrb</td><td class="center">18</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>AXI un-support wstrb (not 32,64 or 128 aligned), or wstrb out of sequence</td></tr>
+<tr valign=top><td>axi_bad_ar_size</td><td class="center">17</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>AXI un-supported ar_size. (x32, x64, x128 only)</td></tr>
+<tr valign=top><td>axi_bad_aw_size</td><td class="center">16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>AXI un-supported aw_size. (x32, x64, x128 only)</td></tr>
+<tr valign=top><td>axi_bad_araddr</td><td class="center">15</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>AXI araddr misalign error</td></tr>
+<tr valign=top><td>axi_bad_awaddr</td><td class="center">14</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>AXI awaddr misalign error</td></tr>
+<tr valign=top><td>scan_clear_pass</td><td class="center">13</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>hard block scan clear and mbist pass. 0 means error, must qualified by scan_clear_done=1.</td></tr>
+<tr valign=top><td>hc_sec_error</td><td class="center">12</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>read CRAM before houseclean security violation. Requires POR to clear the flag (non-recoverable error)</td></tr>
+<tr valign=top><td>ghigh_b_ishigh</td><td class="center">11</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>ghigh_b is high for entire chip after propagation</td></tr>
+<tr valign=top><td>ghigh_b_islow</td><td class="center">10</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>ghigh_b is low for entire chip after propagation</td></tr>
+<tr valign=top><td>gmc_b_ishigh</td><td class="center"> 9</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>gmc_b is high for entire chip after propagation</td></tr>
+<tr valign=top><td>gmc_b_islow</td><td class="center"> 8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>gmc_b is low for entire chip after propagation</td></tr>
+<tr valign=top><td>gpwrdwn_b_ishigh</td><td class="center"> 7</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>gpwrdwn_b is high for entire chip after propagation</td></tr>
+<tr valign=top><td>cfi_seu_crc_error</td><td class="center"> 6</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>cfi_seu_crc_error</td></tr>
+<tr valign=top><td>cfi_seu_ecc_error</td><td class="center"> 5</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>cfi_seu_ecc_error</td></tr>
+<tr valign=top><td>cfi_seu_heartbeat</td><td class="center"> 4</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>cfi_seu_heartbeat</td></tr>
+<tr valign=top><td>scan_clear_done</td><td class="center"> 3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>hard block scan clear and mbist complete. Was sc_hbc_complete</td></tr>
+<tr valign=top><td>hc_complete</td><td class="center"> 2</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>type 0/1/2 houseclean (which is the last step) is completed.</td></tr>
+<tr valign=top><td>cfi_cframe_busy</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>cfi_cframe_busy</td></tr>
+<tr valign=top><td>cfu_stream_busy</td><td class="center"> 0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Indicate CFU/CFI is the the middle of receiving stream data. Cfu_stream_busy goes high when CFU_START marker packet is received. Cfu_stream_busy goes low when CFU_END marker packet is received.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<title>Device_Size_Cfg (OSPI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___ospi.html")>OSPI Module</a> &gt; Device_Size_Cfg (OSPI) Register</p><h1>Device_Size_Cfg (OSPI) Register</h1>
+<h2>Device_Size_Cfg (OSPI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Device_Size_Cfg</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000014</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1010014</span> (OSPI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00101002</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Device Size Configuration</td></tr>
+</table>
+<p>Alternate register name: dev_size_config_reg</p>
+<h2>Device_Size_Cfg (OSPI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:29</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved<br/>Note: Field name reference: dev_size_resv_fld</td></tr>
+<tr valign=top><td>mem_size_on_cs1</td><td class="center">24:23</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Size of Flash Device connected to OPSI_CS1_b pin:<br/>00: 512Mb.<br/>01: 1Gb.<br/>10: 2Gb.<br/>11: 4Gb.<br/>Note: Field name reference: mem_size_on_cs1_fld</td></tr>
+<tr valign=top><td>mem_size_on_cs0</td><td class="center">22:21</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Size of Flash Device connected to OPSI_CS0_b pin:<br/>00: 512Mb.<br/>01: 1Gb.<br/>10: 2Gb.<br/>11: 4Gb.<br/>Note: Field name reference: mem_size_on_cs0_fld</td></tr>
+<tr valign=top><td>bytes_per_subsector</td><td class="center">20:16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x10</td><td>Number of bytes per Block. This is required by the controller for performing the write protection logic. The number of bytes per block must be a power of 2 number.<br/>Note: Field name reference: bytes_per_subsector_fld</td></tr>
+<tr valign=top><td>bytes_per_device_page</td><td class="center">15:4</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x100</td><td>Number of bytes per device page. This is required by the controller for performing FLASH writes up to and across page boundaries.<br/>Note: Field name reference: bytes_per_device_page_fld</td></tr>
+<tr valign=top><td>num_addr_bytes</td><td class="center"> 3:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x2</td><td>Number of address bytes. A value of 0 indicates 1 byte.<br/>Note: Field name reference: num_addr_bytes_fld</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

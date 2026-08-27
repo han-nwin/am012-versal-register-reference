@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+<title>GEM_Clk_Ctrl (LPD_IOP_SLCR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___lpd_iop_slcr.html")>LPD_IOP_SLCR Module</a> &gt; GEM_Clk_Ctrl (LPD_IOP_SLCR) Register</p><h1>GEM_Clk_Ctrl (LPD_IOP_SLCR) Register</h1>
+<h2>GEM_Clk_Ctrl (LPD_IOP_SLCR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>GEM_Clk_Ctrl</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000320</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF080320</span> (LPD_IOP_SLCR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>GEM Clock Select Controls</td></tr>
+</table>
+<p>Alternate register name: GEM_CLK_CTRL</p>
+<h2>GEM_Clk_Ctrl (LPD_IOP_SLCR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:23</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>TSU_CLK_LB_SEL</td><td class="center">22</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Selection of TSU Interface clock<br/>0: TSU clock from the PS<br/>1: TSU clock loop backed from the PL</td></tr>
+<tr valign=top><td>TSU_CLK_SEL</td><td class="center">21:20</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Selection of TSU clock source from MIO/EMIO:<br/>x0: GEM_TSU_REF_CLK from LPD clock controller<br/>01: GEM_TSU_PMCMIO_CLK from MIO[50] or MIO[51] of PMC<br/>11: GEM_TSU_LPDMIO_CLK from MIO[24] or MIO[25] of LPD<br/>Note: When sourcing from MIO, the associated MIO_PIN_xx registers must be programmed to route the TSU clock; otherwise the GEM_TSU_EMIO_CLK input is selected.<br/>Note: The TSU clock is common for both of the GEM controllers.</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">19:8</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>GEM1_FIFO_CLK_SEL</td><td class="center"> 7</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Source for FIFO interface clock:<br/>0: GEM1_TX_CLK<br/>1: GEM1_EMIO_TX_CLK (looped through PL)</td></tr>
+<tr valign=top><td>GEM1_REF_SRC_SEL</td><td class="center"> 6</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Source for GEM1_REF_CLK (used by the controller and the TX data PHY interface):<br/>0: GEM1_CRL_REF_CLK from LPD clock controller<br/>1: GEM1_EMIO_REF_CLK from PL source</td></tr>
+<tr valign=top><td>GEM1_RX_SRC_SEL</td><td class="center"> 5</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Source for GEM1_RX_CLK:<br/>0: GEM1 MIO pin driven by the external PHY<br/>1: GEM1_EMIO_RX_CLK driven by an EMIO signal</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 4:3</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>GEM0_FIFO_CLK_SEL</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Source for FIFO interface clock:<br/>0: GEM0_TX_CLK<br/>1: GEM0_EMIO_TX_CLK (looped through PL)</td></tr>
+<tr valign=top><td>GEM0_REF_SRC_SEL</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Source for GEM0_REF_CLK (used by the controller and the TX data PHY interface):<br/>0: GEM0_CRL_REF_CLK from LPD clock controller<br/>1: GEM0_EMIO_REF_CLK from PL source</td></tr>
+<tr valign=top><td>GEM0_RX_SRC_SEL</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Source for GEM0_RX_CLK:<br/>0: GEM0 MIO pin driven by the external PHY<br/>1: GEM0_EMIO_RX_CLK driven by an EMIO signal</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<title>agent_iccc0_ccc_shdw_pipe_status (CPM4_L2_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm4_l2_csr.html")>CPM4_L2_CSR Module</a> &gt; agent_iccc0_ccc_shdw_pipe_status (CPM4_L2_CSR) Register</p><h1>agent_iccc0_ccc_shdw_pipe_status (CPM4_L2_CSR) Register</h1>
+<h2>agent_iccc0_ccc_shdw_pipe_status (CPM4_L2_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>agent_iccc0_ccc_shdw_pipe_status</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x00000041A8</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCD041A8</span> (CPM4_L2_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000FFB</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>This register reports incoming request activity to the coherency pipeline and resource availability for fulfilling those requests.</td></tr>
+</table>
+<p>This register reports incoming request activity to the coherency pipeline and resource availability for fulfilling those requests.  Insight into pipeline stalls may be gleaned by polling this register and looking for chronically active request sources that do not have resource availability.</p>
+<h2>agent_iccc0_ccc_shdw_pipe_status (CPM4_L2_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>UNSD_63_41</td><td class="center">63:41</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved</td></tr>
+<tr valign=top><td>QREQS</td><td class="center">40:32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Vector showing qualified request status to the CCC from various sources.<br/>These are active requests quailified by resource availability.<br/>Only when all required resources for a particular request source are 1 will the filtered request status be 1 (if the unfiltered request status is 1).&lt;blockquote>[8] rply<br/>[7] snprply<br/>[6] evt<br/>[5] extsnp<br/>[4] chis<br/>[3] deq<br/>[2] wuq<br/>[1] wbq<br/>[0] rdq&lt;/blockquote></td></tr>
+<tr valign=top><td>UNSD_31_25</td><td class="center">31:25</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved</td></tr>
+<tr valign=top><td>REQS</td><td class="center">24:16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Vector showing request status to the CCC from various sources.&lt;blockquote>[8] rply<br/>[7] snprply<br/>[6] evt<br/>[5] extsnp<br/>[4] chis<br/>[3] deq<br/>[2] wuq<br/>[1] wbq<br/>[0] rdq&lt;/blockquote></td></tr>
+<tr valign=top><td>UNSD_15_12</td><td class="center">15:12</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved</td></tr>
+<tr valign=top><td>RSRCS</td><td class="center">11:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0xFFB</td><td>Vector showing the availability status of the various resources of the CCC.&lt;blockquote>[11] woq_wb<br/>[10] roq_spec&nbsp;&nbsp;[9] snpq&nbsp;&nbsp;[8] evt_for_rpl&nbsp;&nbsp;[7] evt&nbsp;&nbsp;[6] updt&nbsp;&nbsp;[5] crt_snp&nbsp;&nbsp;[4] crt_evt&nbsp;&nbsp;[3] deq_crt&nbsp;&nbsp;[2] wb_crt&nbsp;&nbsp;[1] crt&nbsp;&nbsp;[0] dctl_ram NOT busy&lt;/blockquote></td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

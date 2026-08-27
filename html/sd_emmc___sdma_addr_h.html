@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>SDMA_ADDR_H (SD_eMMC) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___sd_emmc.html")>SD_eMMC Module</a> &gt; SDMA_ADDR_H (SD_eMMC) Register</p><h1>SDMA_ADDR_H (SD_eMMC) Register</h1>
+<h2>SDMA_ADDR_H (SD_eMMC) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>SDMA_ADDR_H</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000002</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1040002</span> (SD_eMMC0)<br/><span class="hex center">0x00F1050002</span> (SD_eMMC1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>16</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Dual-use, bits [31:16] for SDMA Address or Auto CMD23 Argument 2</td></tr>
+</table>
+<p>Dual-use register: Usage #1 - SDMA System Address (upper 16 bits) The software driver shall initialize this register before starting a SDMA transaction. The SDMA transfer pauses at every boundary specified by the SDMA Buffer Boundary in the BlockSize register. The controller generates an SDMA Interrupt to request the software driver to update this register to hold the system address of the next data block. The register should only be accessed when there is no DMA activity (i.e., after a transaction has paused). Read operations during data transfer may return an invalid value. When the SDMA_ADDR_H register is written, the controller restarts the SDMA transfer. The SDMA can be restarted using the Resume command or by setting Continue Request in the BlockGap_Control register. Note: The ADMA does not use this register. Usage #2 - Auto CMD23 Second Argument (upper 16 bits); write the block count value. Note: If Auto CMD23 is used with ADMA2, the full 32-bit block count value can be used. Note: If Auto CMD23 is used without ADMA2, the available block count value is limited by the Block Count register. In this case, the maximum value is 65535 blocks. Note: This register is used with SDMA_ADDR_L. Alternate register name: reg_sdmasysaddrhi</p>
+<h2>SDMA_ADDR_H (SD_eMMC) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>Addr</td><td class="center">15:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Dual-use, bits [31:16] for SDMA Address or Auto CMD23 Argument 2<br/>Note: Field name reference: sdma_sysaddress</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

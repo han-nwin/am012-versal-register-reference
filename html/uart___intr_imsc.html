@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+<title>INTR_IMSC (UART) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___uart.html")>UART Module</a> &gt; INTR_IMSC (UART) Register</p><h1>INTR_IMSC (UART) Register</h1>
+<h2>INTR_IMSC (UART) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>INTR_IMSC</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000038</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF000038</span> (UART0)<br/><span class="hex center">0x00FF010038</span> (UART1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Read/write Interrupt Mask</td></tr>
+</table>
+<p>Alternate register name: UARTIMSC</p>
+<h2>INTR_IMSC (UART) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">15:11</td><td class="tooltip3rr grayback">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved, read as zero, do not modify.</td></tr>
+<tr valign=top><td>OEIM</td><td class="center">10</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Overrun error interrupt mask. A read returns the current mask for the UARTOEINTR interrupt.<br/>On a write of 1, the mask of the UARTOEINTR interrupt is set. A write of 0 clears the mask.</td></tr>
+<tr valign=top><td>BEIM</td><td class="center"> 9</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Break error interrupt mask. A read returns the current mask for the UARTBEINTR interrupt.<br/>On a write of 1, the mask of the UARTBEINTR interrupt is set. A write of 0 clears the mask.</td></tr>
+<tr valign=top><td>PEIM</td><td class="center"> 8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Parity error interrupt mask. A read returns the current mask for the UARTPEINTR interrupt.<br/>On a write of 1, the mask of the UARTPEINTR interrupt is set. A write of 0 clears the mask.</td></tr>
+<tr valign=top><td>FEIM</td><td class="center"> 7</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Framing error interrupt mask. A read returns the current mask for the UARTFEINTR interrupt.<br/>On a write of 1, the mask of the UARTFEINTR interrupt is set. A write of 0 clears the mask.</td></tr>
+<tr valign=top><td>RTIM</td><td class="center"> 6</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Receive timeout interrupt mask. A read returns the current mask for the UARTRTINTR interrupt.<br/>On a write of 1, the mask of the UARTRTINTR interrupt is set. A write of 0 clears the mask.</td></tr>
+<tr valign=top><td>TXIM</td><td class="center"> 5</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Transmit interrupt mask. A read returns the current mask for the UARTTXINTR interrupt.<br/>On a write of 1, the mask of the UARTTXINTR interrupt is set. A write of 0 clears the mask.</td></tr>
+<tr valign=top><td>RXIM</td><td class="center"> 4</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Receive interrupt mask. A read returns the current mask for the UARTRXINTR interrupt.<br/>On a write of 1, the mask of the UARTRXINTR interrupt is set. A write of 0 clears the mask.</td></tr>
+<tr valign=top><td>DSRMIM</td><td class="center"> 3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>nUARTDSR modem interrupt mask. A read returns the current mask for the UARTDSRINTR interrupt.<br/>On a write of 1, the mask of the UARTDSRINTR interrupt is set. A write of 0 clears the mask.</td></tr>
+<tr valign=top><td>DCDMIM</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>nUARTDCD modem interrupt mask. A read returns the current mask for the UARTDCDINTR interrupt.<br/>On a write of 1, the mask of the UARTDCDINTR interrupt is set. A write of 0 clears the mask.</td></tr>
+<tr valign=top><td>CTSMIM</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>nUARTCTS modem interrupt mask. A read returns the current mask for the UARTCTSINTR interrupt.<br/>On a write of 1, the mask of the UARTCTSINTR interrupt is set. A write of 0 clears the mask.</td></tr>
+<tr valign=top><td>RIMIM</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>nUARTRI modem interrupt mask. A read returns the current mask for the UARTRIINTR interrupt.<br/>On a write of 1, the mask of the UARTRIINTR interrupt is set. A write of 0 clears the mask.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

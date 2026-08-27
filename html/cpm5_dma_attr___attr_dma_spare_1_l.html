@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>attr_dma_spare_1_l (CPM5_DMA_ATTR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_dma_attr.html")>CPM5_DMA_ATTR Module</a> &gt; attr_dma_spare_1_l (CPM5_DMA_ATTR) Register</p><h1>attr_dma_spare_1_l (CPM5_DMA_ATTR) Register</h1>
+<h2>attr_dma_spare_1_l (CPM5_DMA_ATTR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>attr_dma_spare_1_l</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000070</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCE10070</span> (CPM5_DMA0_ATTR)<br/><span class="hex center">0x00FCE90070</span> (CPM5_DMA1_ATTR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>DMA configuration attributes<br/>Bits, Filed, Recd Settings,Description<br/>[31] Disable port_id check in CMPT Engine.<br/>[30:21] Mask for function bits received by aximm slave. For PS transactions, SMID should be masked with attribute for effective SMID to compare with BDF table.<br/>[20], fab_wb_dis, Send out mdma writeback check completions qid/cidx through the descriptor bypass output interface.<br/>[19], axis_h2c_ext_cmp_en, QDMA set to 0x1. Use external signal to indicating h2c stream packet is complete, for the purpose of issueing writeback and interrupts.<br/>[18], axim_auser_mode , Everest only attribute, 1 will pass {vfg, vfg_off} instead of address[63:50]<br/>[17], dma_bar_ext_en, Recommended setting: 1b1. If set, enable the DMA PCIe bar aperture to AXI MM.<br/>[16:12], tcp_timeout_exp[4:0], Recommended setting: 5h12.<br/>Exponential timer for TRQ completion timeout<br/>2^exp[4:0],<br/>0 = disabled.<br/>[11], brdg_slv_pasid_en, Pasid_en below must also be set to enable pasid for the bridge slave<br/>[10], system_id_ovr, If set, the system id register will show the value of the system_id attribute<br/>[9:0], system_id[15:6], System ID csr.<br/>Value that will be read from the dma global system_id register if the system_id_ovr attribute bit is set. System ID csr[5:0] defined in previous attribute register.</td></tr>
+</table>
+<p>This register should only be written to during reset of the PCIe block</p>
+<h2>attr_dma_spare_1_l (CPM5_DMA_ATTR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>attr</td><td class="center">31:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>DMA configuration attributes<br/>Bits, Filed, Recd Settings,Description<br/>[31] Disable port_id check in CMPT Engine.<br/>[30:21] Mask for function bits received by aximm slave. For PS transactions, SMID should be masked with attribute for effective SMID to compare with BDF table.<br/>[20], fab_wb_dis, Send out mdma writeback check completions qid/cidx through the descriptor bypass output interface.<br/>[19], axis_h2c_ext_cmp_en, QDMA set to 0x1. Use external signal to indicating h2c stream packet is complete, for the purpose of issueing writeback and interrupts.<br/>[18], axim_auser_mode , Everest only attribute, 1 will pass {vfg, vfg_off} instead of address[63:50]<br/>[17], dma_bar_ext_en, Recommended setting: 1b1. If set, enable the DMA PCIe bar aperture to AXI MM.<br/>[16:12], tcp_timeout_exp[4:0], Recommended setting: 5h12.<br/>Exponential timer for TRQ completion timeout<br/>2^exp[4:0],<br/>0 = disabled.<br/>[11], brdg_slv_pasid_en, Pasid_en below must also be set to enable pasid for the bridge slave<br/>[10], system_id_ovr, If set, the system id register will show the value of the system_id attribute<br/>[9:0], system_id[15:6], System ID csr.<br/>Value that will be read from the dma global system_id register if the system_id_ovr attribute bit is set. System ID csr[5:0] defined in previous attribute register.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

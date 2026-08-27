@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<title>DEVARCH (DBG_GPR_1P) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___dbg_gpr_1p.html")>DBG_GPR_1P Module</a> &gt; DEVARCH (DBG_GPR_1P) Register</p><h1>DEVARCH (DBG_GPR_1P) Register</h1>
+<h2>DEVARCH (DBG_GPR_1P) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>DEVARCH</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000FBC</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F0810FBC</span> (DBG_PMC_GPR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x47700A34</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Reports the underlying architecture for the component.</td></tr>
+</table>
+<p></p>
+<h2>DEVARCH (DBG_GPR_1P) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>ARCHITECT</td><td class="center">31:21</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x23B</td><td>Indicates the JEP106 code pf the architect who specifies the architecture of the component. Bits [31:28] are the JEP106 continuation code. Bits [27:21] are the JEP106 identity code.</td></tr>
+<tr valign=top><td>PRESENT</td><td class="center">20</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Indicates whether the DEVARCH register is present.</td></tr>
+<tr valign=top><td>REVISION</td><td class="center">19:16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates the revision of the architecture.</td></tr>
+<tr valign=top><td>ARCHID</td><td class="center">15:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0xA34</td><td>Indicates the architecture of the component.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

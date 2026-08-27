@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<title>HOST_CTRL1 (SD_eMMC) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___sd_emmc.html")>SD_eMMC Module</a> &gt; HOST_CTRL1 (SD_eMMC) Register</p><h1>HOST_CTRL1 (SD_eMMC) Register</h1>
+<h2>HOST_CTRL1 (SD_eMMC) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>HOST_CTRL1</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000028</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1040028</span> (SD_eMMC0)<br/><span class="hex center">0x00F1050028</span> (SD_eMMC1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder> 8</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>This register is used to program DMA modes, LED Control, Data Transfer Width, High Speed Enable, Card detect test level and signal selection</td></tr>
+</table>
+<p>Program the DMA modes, control the LED, define data transfer width, high speed enable, card detect test level, and signal selection. Note: There are two host control registers as Host_Control1 at 0x028 and Host_Control2 at 0x03E. Software Driver name: XSDPS_HOST_CRTL1 Alternate register name: reg_hostcontrol1</p>
+<h2>HOST_CTRL1 (SD_eMMC) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>CdSigSelect</td><td class="center"> 7</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Select the source for the card detection signal:<br/>0: SDn_SEL is selected (for normal use)<br/>1: Card detect test level is selected<br/>Note: Field name reference: hostctrl1_cdsigselect</td></tr>
+<tr valign=top><td>CdTestLevel</td><td class="center"> 6</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This bit is enabled while the Card Detect Signal Selection is set to 1 and it indicates card inserted or not. Generates (card ins or card removal) interrupt when the normal int sts enable bit is set.<br/>0 No Card<br/>1 Card Inserted<br/>Note: Field name reference: hostctrl1_cdtestlevel</td></tr>
+<tr valign=top><td>ExtendDataWidth</td><td class="center"> 5</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This bit controls 8-bit bus width mode for embedded device. Support of this function is indicated in 8-bit Support for Embedded Device in the Capabilities register. If a device supports 8-bit bus mode, this bit may be set to 1. If this bit is 0, bus width is controlled by Data Transfer Width in the Host Control 1 register.This bit is not effective when multiple devices are installed on a bus slot (Slot Type is set to 10b in the Capabilities register). In this case, each<br/>device bus width is controlled by Bus Width Preset field in the Shared Bus register.<br/>0 Bus width is selected by data transfer width<br/>1 8-bit bus width<br/>Note: Field name reference: hostctrl1_extdatawidth</td></tr>
+<tr valign=top><td>DMASel</td><td class="center"> 4:3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Select the DMA mode:<br/>00: SDMA<br/>01: reserved (ADMA1 32-bit address)<br/>10: reserved (ADMA2 32-bit address)<br/>11: ADMA with 64-bit address<br/>Note: Field name reference: hostctrl1_dmaselect</td></tr>
+<tr valign=top><td>HighSpeedEn</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Select controller speed mode:<br/>0: Normal speed mode (reset default)<br/>1: High speed mode<br/>Note: If this bit is set to 0, the controller outputs CMD and DATA signals at the falling edge of the SD_CLK (up to 25 MHz/20MHz for MMC).<br/>Note: If this bit is set to 1, the controller outputs CMD and DATA signals at the rising edge of the SD_CLK (up to 50 MHz for SD, 52MHz for MMC), 208Mhz for SD3.0).<br/>Note: If Preset Value Enable in the Host Control 2 register is set to 1, software driver needs to reset SD Clock Enable before changing this field to avoid generating clock glitches. After setting this field, the software driver sets SD Clock Enable again.<br/>Note: Field name reference: hostctrl1_highspeedena</td></tr>
+<tr valign=top><td>DataWidth</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Select the data width of the host controller. The software driver shall select it to match the data width of the SD card.<br/>0: 1-bit mode<br/>1: 4-bit mode<br/>Note: Field name reference: hostctrl1_datawidth</td></tr>
+<tr valign=top><td>Led_Control</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This bit is used to caution the user not to remove the card while the SD card is being accessed. If the software is going to issue multiple SD commands, this bit can be set during all transactions. It is not necessary to change for each transaction.<br/>0 LED Off<br/>1 LED On<br/>Note: Field name reference: hostctrl1_ledcontrol</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

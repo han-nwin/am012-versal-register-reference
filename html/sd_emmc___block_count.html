@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>BLOCK_COUNT (SD_eMMC) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___sd_emmc.html")>SD_eMMC Module</a> &gt; BLOCK_COUNT (SD_eMMC) Register</p><h1>BLOCK_COUNT (SD_eMMC) Register</h1>
+<h2>BLOCK_COUNT (SD_eMMC) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>BLOCK_COUNT</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000006</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1040006</span> (SD_eMMC0)<br/><span class="hex center">0x00F1050006</span> (SD_eMMC1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>16</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Data Block Size and DMA/CRC Enable</td></tr>
+</table>
+<p>Alternate register name: reg_blockcount</p>
+<h2>BLOCK_COUNT (SD_eMMC) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>Count</td><td class="center">15:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Remaining Block Count. The controller decrements the block count after each block transfer and stops transfers when the count reaches zero.<br/>0000h:<br/>0 blocks, end of transfers<br/>0001h: 1 block.<br/>0002h: 2 blocks.<br/>..<br/>FFFFh: 65535 blocks.<br/>This register is enabled when Block Count Enable in the TransferMode register is set to 1 and is valid only for multi-block transfers.<br/>Accessed the register when no transactions are executing (i.e., after a transaction has stopped). During a transfer, reads return an invalid value and writes are ignored.<br/>When saving transfer context as a result of Suspend command, the number of blocks yet to be transferred can be determined by reading this register. When restoring transfer context prior to issuing a Resume command, the Host Driver shall restore the previously save block count.<br/>Note: Field name reference: xfer_blockcount</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

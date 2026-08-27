@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+<title>agent_iccc0_llc_ecc_data_info (CPM5_L2_CFG) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_l2_cfg.html")>CPM5_L2_CFG Module</a> &gt; agent_iccc0_llc_ecc_data_info (CPM5_L2_CFG) Register</p><h1>agent_iccc0_llc_ecc_data_info (CPM5_L2_CFG) Register</h1>
+<h2>agent_iccc0_llc_ecc_data_info (CPM5_L2_CFG) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>agent_iccc0_llc_ecc_data_info</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000006118</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCC06118</span> (CPM5_L20_CSR)<br/><span class="hex center">0x00FCC86118</span> (CPM5_L21_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>This is a status register that tracks ECC errors that occur in the Data array.</td></tr>
+</table>
+<p>This is a status register that tracks ECC errors that occur in the Data array.  The register will track the number of ECC errors, as well as whether single-bit or double-bit errors have been detected.  If the SB bit is set, at least one single bit error has been detected.  If the DB bit is set, at least one double-bit error has been detected. Additionally, the register tracks information about the first error detected.  It stores the index of the tag array that had the error, as well as the way group.  It also tracks which half of the cache line failed, which is needed to identify the sub-bank that failed.  If a double-bit error occurs after a single-bit error has already been recorded, the double-bit error will overwrite the content of the register.  This is because double-bit errors are fatal, and the information about how a fatal error is more important that the information about a non-fatal error. The register can be read for status, but can also be written.  If the SB and DB bit are written with zeros, the sampling of the first detected error will happen as described above.</p>
+<h2>agent_iccc0_llc_ecc_data_info (CPM5_L2_CFG) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>Unused</td><td class="center">63:43</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved</td></tr>
+<tr valign=top><td>Index</td><td class="center">42:32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>index of first detected error</td></tr>
+<tr valign=top><td>ECC_Count</td><td class="center">31:16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>number of ECC errors found</td></tr>
+<tr valign=top><td>UNSD_15_8</td><td class="center">15:10</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved</td></tr>
+<tr valign=top><td>hlf</td><td class="center"> 9</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Which half of cache line reported error</td></tr>
+<tr valign=top><td>way</td><td class="center"> 8:2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Way group of first detected error</td></tr>
+<tr valign=top><td>db</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Detected double or multi bit error</td></tr>
+<tr valign=top><td>sb</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Detected single bit error</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

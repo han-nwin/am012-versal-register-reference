@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<title>agent_iccc0_llc_indirect_trigger (CPM4_L2_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm4_l2_csr.html")>CPM4_L2_CSR Module</a> &gt; agent_iccc0_llc_indirect_trigger (CPM4_L2_CSR) Register</p><h1>agent_iccc0_llc_indirect_trigger (CPM4_L2_CSR) Register</h1>
+<h2>agent_iccc0_llc_indirect_trigger (CPM4_L2_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>agent_iccc0_llc_indirect_trigger</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000006168</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCD06168</span> (CPM4_L2_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>This register is the indirect access trigger.</td></tr>
+</table>
+<p>This register is the indirect access trigger.  Indirect access is a mechanism that allows register-based access to the RAM arrays.  This can be used for testing RAM bits or reading content on an error condition. The indirect access is based on a content+trigger mechanism.  For writes, the content register is written first to accumulate the data that should be written.  Once the content is ready, the trigger register is used to kick off the hardware write mechanism.  For reads, the trigger register kicks off a read, and provides data by placing the result into the content registers where it can be accessed. The indirect access supports 4 sub-commands. - Read Raw data.  When triggered, a read to the RAM array will be performed and the resulting data, without ECC correction, will be copied into the content register. - Write Raw Data. When triggered, the content register values will be written into the RAM.  This will include the ECC bits if present. - Write Data with Generated ECC.  When triggered, this will write to the RAM entry.  The content register will be used to specify the data to be written.  However, if ECC hardware is present, the ECC bits will be generated based on the data instead of coming from the content register.  This allows the RAM entry to be written with correct ECC value without needing to calculate it first. - Read-Modify-Write.  This command will perform a specific kind of read-modify-write operation on a RAM entry.  It will read the content of the RAM, XOR that content with the indirect content register, and write the combined value into the same RAM entry.  This can be used to introduce single or double bit errors into the directory to test error detection and handling.  The content register will not be modified during this operation, so it can be used to introduce errors into multiple lines. Each of the indirect access commands can be issued during normal operation, but the Write commands can have side-effects that break coherency functionality.  The Read Raw is not disruptive, and the Read-Modify-Write can be performed atomically so single-bit errors can be introduced while maintaining functionality.The indirect access trigger registers is readable and writeable.  To trigger the RAM access, this register must be written.  Reads will not have side-effects and will only return the current value of the trigger register. The trigger register has a number of fields that must be set correctly.  The CMD field indicates which kind of indirect access to perform.  The WAY field indicates which way group to access.  The TYP field indicates whether the Data array or Tag array should be accessed.  If the Data array is accessed, the hlf bit indicates which sub-bank is accessed.  The RAM index indicates the entry to access within the RAM. This register requires secure access, since it can be used to modify or observe the contents of data.</p>
+<h2>agent_iccc0_llc_indirect_trigger (CPM4_L2_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>UNSD_63_32</td><td class="center">63:32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved</td></tr>
+<tr valign=top><td>Index</td><td class="center">31:11</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Index of RAM to access</td></tr>
+<tr valign=top><td>way</td><td class="center">10:9</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Way position in the waygroup</td></tr>
+<tr valign=top><td>hlf</td><td class="center"> 8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Which half of cache line reported error</td></tr>
+<tr valign=top><td>waygroup</td><td class="center"> 7:3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Way group of first detected error</td></tr>
+<tr valign=top><td>typ</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>0: Tag array access<br/>1: Data array access</td></tr>
+<tr valign=top><td>cmd</td><td class="center"> 1:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>00: Read raw array content including any ECC bits and copy to RAM Content register<br/>01: Write RAM content register directly into array<br/>10: Write RAM content minus ECC bits to array, use ECC generation logic to set ECC bits in array<br/>11: Read-modify-write.<br/>Read array content, XOR with RAM content register, and write modified data into array</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

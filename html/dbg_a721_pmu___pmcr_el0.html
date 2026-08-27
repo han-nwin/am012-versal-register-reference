@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<title>PMCR_EL0 (DBG_A721_PMU) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___dbg_a721_pmu.html")>DBG_A721_PMU Module</a> &gt; PMCR_EL0 (DBG_A721_PMU) Register</p><h1>PMCR_EL0 (DBG_A721_PMU) Register</h1>
+<h2>PMCR_EL0 (DBG_A721_PMU) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>PMCR_EL0</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000E04</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F0D60E04</span> (DBG_APU1_PMU)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Performance Monitors Control Register</td></tr>
+</table>
+<p></p>
+<h2>PMCR_EL0 (DBG_A721_PMU) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>LC</td><td class="center"> 6</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Long cycle counter enable. Determines which PMCCNTR_EL0 bit ( bit 63 or bit 31) generates an overflow recorded by PMOVSR[31].</td></tr>
+<tr valign=top><td>DP</td><td class="center"> 5</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disable cycle counter when event counting is prohibited.</td></tr>
+<tr valign=top><td>X</td><td class="center"> 4</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Enable export of events in an event stream.</td></tr>
+<tr valign=top><td>D</td><td class="center"> 3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Clock divider. When 0, PMCCNTR_EL0 counts every clock cycle; when 1, PMCCNTR_EL0 counts every 64 clock cycles.</td></tr>
+<tr valign=top><td>C</td><td class="center"> 2</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Cycle counter reset. This bit is WO and RAZ. Writing 1 resets PMCCNTR_EL0 to zero, but does not clear the PMCCNTR_EL0 overflow bit.</td></tr>
+<tr valign=top><td>P</td><td class="center"> 1</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Event counter reset. This bit is WO and RAZ.<br/>Writing 1 resets all evert counters (not including PMCCNTR_EL0), but does not clear any overflow bits.</td></tr>
+<tr valign=top><td>E</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Enable. When 1, all counters are enbled by PMCNTENSET_EL0; when 0, all counters including PMCCNTR_EL0 are disabled.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<title>RxBuff_Status (CANFD) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___canfd.html")>CANFD Module</a> &gt; RxBuff_Status (CANFD) Register</p><h1>RxBuff_Status (CANFD) Register</h1>
+<h2>RxBuff_Status (CANFD) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>RxBuff_Status</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x00000000E8</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF0600E8</span> (CANFD0)<br/><span class="hex center">0x00FF0700E8</span> (CANFD1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>31</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Rx Buffer Status</td></tr>
+</table>
+<p>Software Driver name: FSR Alternate register name: RX_FIFO_Status_Register</p>
+<h2>RxBuff_Status (CANFD) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>B1_FL</td><td class="center">30:24</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>RX buffer 1 Fill Level. Range is 0 to 64d.<br/>Number of stored Message in RX buffer 0 starting from [B1_RI] index given in this Register.<br/>For example, if [B1_FL] = 0x5 and [B1_RI] = 0x2 then the RX buffer 1 has five Messages starting from Read Index 2 (start at offset address 0x4190).<br/>Note: [B1_FL] is maintained if [CEN] bit is cleared.<br/>Note: [B1_FL] gets reset to 0 if any reset is asserted.<br/>Note: Field name reference: FL_1</td></tr>
+<tr valign=top><td>B1_IRI</td><td class="center">23</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>RX buffer 1 increment read index by 1.<br/>Write-only, reads back as 0.<br/>0: no effect.<br/>1: Read Index [B1_RI] is incremented by 1 and Fill Level [B1_FL] is decremented by 1.<br/>Note: If [B1_FL] level = 0, then writing to this bit has no effect.<br/>Note: The [B1_FL] might remain unchanged when [B1_IRI] is written if the controller is finishing a successful receive and is incrementing the internal write index.<br/>Note: Field name reference: IRI_1</td></tr>
+<tr valign=top><td>B1_RI</td><td class="center">21:16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>RX buffer 1 Read Index. Range is 0 to 63d. Read-only, writes are ignored.<br/>Each time the [B1_IRI] bit is set, the read index [B1_RI] is incremened by + 1 (provided [B1_FILL] level is not 0) and maintains it for software to access next available Message. Next Message read starting location:<br/>0: 0x4100<br/>1: 0x4148<br/>2: 0x4196<br/>etc<br/>Note: [B1_RI] value is maintained if [CEN] bit is cleared.<br/>Note: [B1_RI] value is reset to 0 when any reset is asserted.<br/>Note: Field name reference: RI_1</td></tr>
+<tr valign=top><td>B0_FL</td><td class="center">14:8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>RX buffer 0 Fill Level. Range is 0 to 64d.<br/>Number of stored Message in RX buffer 0 starting from [B0_RI] index given in this Register.<br/>For example, if [B0_FL] = 0x5 and [B0_RI] = 0x2 then the RX buffer 0 has five Messages starting from Read Index 2 (start at offset address 0x2190).<br/>Note: [B0_FL] is maintained if [CEN] bit is cleared.<br/>Note: [B0_FL] gets reset to 0 if any reset is asserted.<br/>Note: Field name reference: FL</td></tr>
+<tr valign=top><td>B0_IRI</td><td class="center"> 7</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>RX buffer 0 increment read index by 1.<br/>Write-only, reads back as 0.<br/>0: no effect.<br/>1: Read Index [B0_RI] is incremented by 1 and Fill Level [B0_FL] is decremented by 1.<br/>Note: If [B0_FL] level = 0, then writing to this bit has no effect.<br/>Note: The [B0_FL] might remain unchanged when [B0_IRI] is written if the controller is finishing a successful receive and is incrementing the internal write index.<br/>Note: Field name reference: IRI</td></tr>
+<tr valign=top><td>B0_RI</td><td class="center"> 5:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>RX buffer 0 Read Index. Range is 0 to 63d. Read-only, writes are ignored.<br/>Each time the [B0_IRI] bit is set, the read index [B0_RI] is incremened by + 1 (provided [B0_FILL] level is not 0) and maintains it for software to access next available Message. Next Message read starting location:<br/>0: 0x2100<br/>1: 0x2148<br/>2: 0x2196<br/>etc<br/>Note: [B0_RI] value is maintained if [CEN] bit is cleared.<br/>Note: [B0_RI] value is reset to 0 when any reset is asserted.<br/>Note: Field name reference: RI</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

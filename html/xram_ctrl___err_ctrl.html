@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<title>ERR_CTRL (XRAM_CTRL) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___xram_ctrl.html")>XRAM_CTRL Module</a> &gt; ERR_CTRL (XRAM_CTRL) Register</p><h1>ERR_CTRL (XRAM_CTRL) Register</h1>
+<h2>ERR_CTRL (XRAM_CTRL) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>ERR_CTRL</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000000</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF8E0000</span> (XRAM_CTRL0)<br/><span class="hex center">0x00FF8F0000</span> (XRAM_CTRL1)<br/><span class="hex center">0x00FF900000</span> (XRAM_CTRL2)<br/><span class="hex center">0x00FF910000</span> (XRAM_CTRL3)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x0000000D</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Enable/Disable a error response. By default, invalid address requests are ignored. However, a maskable interrupt exists. By enabling this slverr_enable invalid address requests cause a slverr to occur on the APB interface.</td></tr>
+</table>
+<p>Alternate register name: XRAM_ERR_CTRL</p>
+<h2>ERR_CTRL (XRAM_CTRL) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:4</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>UE_RES</td><td class="center"> 3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>ECC has detected double bit error (uncorrectable error):<br/>0: slverr = 1b0<br/>1: slverr = 1b1<br/>There is also a maskable interrupt , "ECC_UE_INT" that could be asserted, independent of what option is selected here.</td></tr>
+<tr valign=top><td>PWR_ERR_RES</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Access to a bank thats powered down results in this decode error:<br/>0: decerr = 1b0<br/>1: decerr = 1b1<br/>There is also a maskable interrupt , "PWRDN_BNK_INT" that could be asserted, independent of what option is selected here.</td></tr>
+<tr valign=top><td>APB_ERR_RES</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>When an APB (register) access occurs to an unimplemented space (there is no register at that location), the resulting pslverr will be:<br/>0: pslverr = 1b0<br/>1: pslverr = 1b1<br/>There is also a maskable interrupt , "INV_APB_INT" that could be asserted, independent of what option is selected here.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

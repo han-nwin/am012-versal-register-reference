@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>CTITRIGINSTATUS (DBG_CTI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___dbg_cti.html")>DBG_CTI Module</a> &gt; CTITRIGINSTATUS (DBG_CTI) Register</p><h1>CTITRIGINSTATUS (DBG_CTI) Register</h1>
+<h2>CTITRIGINSTATUS (DBG_CTI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>CTITRIGINSTATUS</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000130</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F0CA0130</span> (DBG_APU_CTI)<br/><span class="hex center">0x00F0FD0130</span> (DBG_CPM_CTI)<br/><span class="hex center">0x00F0FA0130</span> (DBG_CPM_ELA_CTI)<br/><span class="hex center">0x00F0BD0130</span> (DBG_FPD_CTI)<br/><span class="hex center">0x00F0BC0130</span> (DBG_FPD_PSPL_CTI)<br/><span class="hex center">0x00F0BB0130</span> (DBG_FPD_SOC_CTI)<br/><span class="hex center">0x00F09D0130</span> (DBG_LPD_CTI)<br/><span class="hex center">0x00F08D0130</span> (DBG_PMC_CTI)<br/><span class="hex center">0x00F0A10130</span> (DBG_RPU0_CTI)<br/><span class="hex center">0x00F0A50130</span> (DBG_RPU1_CTI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>CTI Trigger In Status Register</td></tr>
+</table>
+<p></p>
+<h2>CTITRIGINSTATUS (DBG_CTI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>TRIGINSTATUS</td><td class="center"> 7:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Shows the status of the ctitrigin inputs.1 = ctitrigin is active. 0 = ctitrigin is inactive.Because the register provides a view of the raw ctitrigin inputs, the reset value is unknown. There is one bit of the field for each trigger input.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

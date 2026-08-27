@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>agent_iccc0_ccc_shdw_prf_info (CPM4_L2_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm4_l2_csr.html")>CPM4_L2_CSR Module</a> &gt; agent_iccc0_ccc_shdw_prf_info (CPM4_L2_CSR) Register</p><h1>agent_iccc0_ccc_shdw_prf_info (CPM4_L2_CSR) Register</h1>
+<h2>agent_iccc0_ccc_shdw_prf_info (CPM4_L2_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>agent_iccc0_ccc_shdw_prf_info</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x00000041D0</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCD041D0</span> (CPM4_L2_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>This register reports the info stored at the prefetch buffer entry number specified by the ccc_shdw_crt_prf_select register.</td></tr>
+</table>
+<p>This register reports the info stored at the prefetch buffer entry number specified by the ccc_shdw_crt_prf_select register.</p>
+<h2>agent_iccc0_ccc_shdw_prf_info (CPM4_L2_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>DATA</td><td class="center">63:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Data from the selected PRF entry.<br/>The vld bit is always returned, but the rest of the bits will be zeroed out unless either vld == 1 or the PI bit of the ccc_shdw_crt_prf_select register is 1.&lt;blockquote>[63] vld - entry is valid<br/>[62:39] req_aid (lowest 24 bits)<br/>[38] request_half0<br/>[37] request_nonstr_atomic<br/>[36] request_nodata<br/>[35] request_onedata<br/>[34] passdirty<br/>[33:32] need_rdrsp<br/>[31] chi_readspec<br/>[30:28] vud<br/>[27] req_chi_snptype<br/>[26] req_chi_type<br/>[25:24] req_resp<br/>[23:21] req_chi_resp<br/>[20] req_fasttap<br/>[19] req_tracetag<br/>[18] req_addr4<br/>[17] req_addr5<br/>[16:8] aid_ptr - returns 0 unless PI bit set regardless of vld state<br/>[7:0] req_mstrid&lt;/blockquote></td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

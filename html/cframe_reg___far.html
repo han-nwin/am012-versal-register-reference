@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<title>FAR (CFRAME_REG) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cframe_reg.html")>CFRAME_REG Module</a> &gt; FAR (CFRAME_REG) Register</p><h1>FAR (CFRAME_REG) Register</h1>
+<h2>FAR (CFRAME_REG) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>FAR</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000010</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F12D0010</span> (CFRAME00_REG)<br/><span class="hex center">0x00F12D2010</span> (CFRAME01_REG)<br/><span class="hex center">0x00F12D4010</span> (CFRAME02_REG)<br/><span class="hex center">0x00F12D6010</span> (CFRAME03_REG)<br/><span class="hex center">0x00F12D8010</span> (CFRAME04_REG)<br/><span class="hex center">0x00F12DA010</span> (CFRAME05_REG)<br/><span class="hex center">0x00F12DC010</span> (CFRAME06_REG)<br/><span class="hex center">0x00F12DE010</span> (CFRAME07_REG)<br/><span class="hex center">0x00F12E0010</span> (CFRAME08_REG)<br/><span class="hex center">0x00F12E2010</span> (CFRAME09_REG)<br/><span class="hex center">0x00F12E4010</span> (CFRAME10_REG)<br/><span class="hex center">0x00F12E6010</span> (CFRAME11_REG)<br/><span class="hex center">0x00F12E8010</span> (CFRAME12_REG)<br/><span class="hex center">0x00F12EA010</span> (CFRAME13_REG)<br/><span class="hex center">0x00F12EC010</span> (CFRAME14_REG)<br/><span class="hex center">0x00F12EE010</span> (CFRAME_BCAST_REG)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>128</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Frame Address Register (FAR)</td></tr>
+</table>
+<p>The FAR register can be written directly or can be auto-incremented at the end of each frame. The typical bit-stream starts at address 0 and auto-increments to the final count. Note: This address gets reset to 0 on POR. The Cframe state machine runs a self learn after POR reset and therefore the address will be left at the last self learn address which is block type 6 and all 1s frame_addr</p>
+<h2>FAR (CFRAME_REG) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">127:25</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>SEGMENT</td><td class="center">24:23</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This is supported only for write. For read this should be set to 00.<br/>00 - Both Segments<br/>01 - Bottom Segment<br/>10 - Top Segment<br/>11 - N/A</td></tr>
+<tr valign=top><td>BLOCKTYPE</td><td class="center">22:20</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Block Type</td></tr>
+<tr valign=top><td>FRAME_ADDR</td><td class="center">19:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Selects a frame within a major column.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

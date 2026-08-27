@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<title>agent_iccc0_ccc_ecc_info (CPM5_L2_CFG) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_l2_cfg.html")>CPM5_L2_CFG Module</a> &gt; agent_iccc0_ccc_ecc_info (CPM5_L2_CFG) Register</p><h1>agent_iccc0_ccc_ecc_info (CPM5_L2_CFG) Register</h1>
+<h2>agent_iccc0_ccc_ecc_info (CPM5_L2_CFG) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>agent_iccc0_ccc_ecc_info</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000004180</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCC04180</span> (CPM5_L20_CSR)<br/><span class="hex center">0x00FCC84180</span> (CPM5_L21_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>This register monitors ECC errors and saves information for potential debug support.</td></tr>
+</table>
+<p>This register monitors ECC errors and saves information for potential debug support.  The register holds two kinds of information.  It keeps a count of all ECC errors that have been detected in a 16 bit ECC counter. It also tracks at least one RAM location where an ECC event has occurred.  The first ECC even to occur will update the SB or DB bits and the index.  The SB stands for single-bit, and connotes a correctable error.  DB is double-bit, and applies to all uncorrectable error cases, which include double-bit corruption or more.  The register also tracks which of the two RAMs the error was detected in. While the first error of either kind will be added to the register, and the first uncorrectable error will overwrite any status that was caused by an earlier single-bit event.  This is because the uncorrectable error is typically fatal and the status is more important. This register is readable and writeable, with default value of 0.</p>
+<h2>agent_iccc0_ccc_ecc_info (CPM5_L2_CFG) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>UNSD_63_42</td><td class="center">63:42</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved</td></tr>
+<tr valign=top><td>DIR_INDEX</td><td class="center">41:32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Index of first detected error.</td></tr>
+<tr valign=top><td>ECC_COUNT</td><td class="center">31:16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Number of ECC errors found.</td></tr>
+<tr valign=top><td>UNSD_15_3</td><td class="center">15:3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved</td></tr>
+<tr valign=top><td>WAY</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Directory bank of first detected error</td></tr>
+<tr valign=top><td>DB</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>1b1: Detected double of multi-bit error.</td></tr>
+<tr valign=top><td>SB</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>1b1: Detected single-bit error.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

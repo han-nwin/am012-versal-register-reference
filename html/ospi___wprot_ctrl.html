@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>WProt_Ctrl (OSPI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___ospi.html")>OSPI Module</a> &gt; WProt_Ctrl (OSPI) Register</p><h1>WProt_Ctrl (OSPI) Register</h1>
+<h2>WProt_Ctrl (OSPI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>WProt_Ctrl</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000058</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1010058</span> (OSPI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Write Protection Control</td></tr>
+</table>
+<p>The WProt_Lower and WProt_Higher registers define three memory regions in the Flash memory. The settings are defined in blocks; a block size is programmable and can be from one byte to 64KBs; refer to the Device_Size_Cfg register. * Region 1: Block 0 to lower setting boundary setting * Region 2: Lower boundary to upper boundary setting * Region 3: Upper boundary setting to the last block Note: The inversion bit defines if the center set of blocks (region 2) is protected against writes or if the regions 1 and 3 are protected. Note: When a write violation is detected, the HRESP error output is asserted to the interconnect. Alternate register name: wr_prot_ctrl_reg</p>
+<h2>WProt_Ctrl (OSPI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:2</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved</td></tr>
+<tr valign=top><td>en</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Enable memory write protection:<br/>0: disabled (all regions writable)<br/>1: enabled (regions defined by [inv] bit are write protected</td></tr>
+<tr valign=top><td>inv</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>If [en] bit = 1, then the folloiwng memory regions are write protected:<br/>0: Region 2 is write protected.<br/>1: Regions 1 and 3 are write protected.<br/>Note: If [en] bit = 0, then none of the regions are write protected.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

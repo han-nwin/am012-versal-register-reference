@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>attr_dma_mdma_cfg_2_h (CPM5_DMA_ATTR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_dma_attr.html")>CPM5_DMA_ATTR Module</a> &gt; attr_dma_mdma_cfg_2_h (CPM5_DMA_ATTR) Register</p><h1>attr_dma_mdma_cfg_2_h (CPM5_DMA_ATTR) Register</h1>
+<h2>attr_dma_mdma_cfg_2_h (CPM5_DMA_ATTR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>attr_dma_mdma_cfg_2_h</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000198</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCE10198</span> (CPM5_DMA0_ATTR)<br/><span class="hex center">0x00FCE90198</span> (CPM5_DMA1_ATTR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Mdma configuration attributes</td></tr>
+</table>
+<p>This register should only be written to during reset of the PCIe block</p>
+<h2>attr_dma_mdma_cfg_2_h (CPM5_DMA_ATTR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>attr</td><td class="center">31:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>[31:28], rsv3[191:188];<br/>//191:188<br/>[27],<br/>flat_qnum;<br/>//187<br/>// Indicates that the user is using the new flat-queue-numbering scheme.<br/>[26:24],<br/>h2c_qbase[2:0];<br/>//186:184<br/>// The offset for H2C queues in flat-model. 0.7: 32.4K. Powers of 2.<br/>[23],<br/>slv_unaligned_addr_dis;<br/>//183<br/>// Unaligned address support<br/>[22],<br/>cmpt_coal_int_race_fix_dis;<br/>//182<br/>[21],<br/>xdma_axil_func_chk_en;<br/>//181<br/>[20],<br/>ecam_smid_chk_en;<br/>//180<br/>// Enable SMID checks for ECAM transactions via AXI-Lite<br/>[19],<br/>qspc_smid_chk_en;<br/>//179<br/>// Enable SMID checks for qspc transactions via AXI-Lite<br/>[18],<br/>slv_smid_chk_en;<br/>//178<br/>// Slave SMID check enable<br/>[17],<br/>override_lc_cap_en;<br/>//177<br/>// Override last core capability offset enable<br/>[16:5],<br/>vsec_len[ 11:0];<br/>//176:165<br/>// VSEC length<br/>[4:0],<br/>last_core_cap_offset[ 11:7] ;<br/>//164:160<br/>// Last core capability offset</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

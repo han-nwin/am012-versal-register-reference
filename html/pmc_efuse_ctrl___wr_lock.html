@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>WR_Lock (PMC_EFUSE_CTRL) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___pmc_efuse_ctrl.html")>PMC_EFUSE_CTRL Module</a> &gt; WR_Lock (PMC_EFUSE_CTRL) Register</p><h1>WR_Lock (PMC_EFUSE_CTRL) Register</h1>
+<h2>WR_Lock (PMC_EFUSE_CTRL) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>WR_Lock</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000000</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1240000</span> (PMC_EFUSE_CTRL)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>16</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000001</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Register Module Write Lock Control</td></tr>
+</table>
+<p>Note: This write lock affects all EFUSE_CTRL registers except the WR_Lock register itself. Note: This register is reset by POR only; it is not affected by software resets. Alternate register name: wr_lock</p>
+<h2>WR_Lock (PMC_EFUSE_CTRL) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>lock</td><td class="center">15:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Enable and disable writes to the PMC_EFUSE_CTRL module registers. Write to lock and unlock the registers.<br/>Write the 0xDF0D passcode to enable writes.<br/>All other values disable writes<br/>READ to get register lock status:<br/>0: unlocked<br/>1: locked</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

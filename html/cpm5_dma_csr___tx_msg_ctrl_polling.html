@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<title>TX_MSG_CTRL_POLLING (CPM5_DMA_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_dma_csr.html")>CPM5_DMA_CSR Module</a> &gt; TX_MSG_CTRL_POLLING (CPM5_DMA_CSR) Register</p><h1>TX_MSG_CTRL_POLLING (CPM5_DMA_CSR) Register</h1>
+<h2>TX_MSG_CTRL_POLLING (CPM5_DMA_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>TX_MSG_CTRL_POLLING</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000F34</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCE20F34</span> (CPM5_DMA0_CSR)<br/><span class="hex center">0x00FCEA0F34</span> (CPM5_DMA1_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Register to generate PCIe TX messages and send to the remote component. Use this register with TX_MSG_HDR_L, TX_MSG_HDR_H, and TX_MSG_DFIFO to synthesize the message.<br/>Busy bit is set since msg_execute was set</td></tr>
+</table>
+<p></p>
+<h2>TX_MSG_CTRL_POLLING (CPM5_DMA_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>msg_data_fifo_ptr</td><td class="center">31:24</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Overwrites TX_MSG_DFIFO pointers. This is for debug purposes and should be set to 0 under normal conditions.</td></tr>
+<tr valign=top><td>msg_data_length</td><td class="center">23:16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Programs Dword Length of the PCIe TX message.<br/>0: No payload (Msg)<br/>1: 1 Dword (MsgD)<br/>..<br/>16: 16 Dwords (MsgD)<br/>Others: Reserved<br/>See PCIe spec for valid settings for each message. Vendor_Defined messages can support up to 16 Dwords (64 Bytes).</td></tr>
+<tr valign=top><td>busy</td><td class="center"> 5</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Indicates the message FIFO is busy or waiting for arbitration. When set to 1,newmessages are not processed.</td></tr>
+<tr valign=top><td>msg_fail</td><td class="center"> 4</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Indicates the completion status of the message. Valid when the message is delivered. Writing a 1 clears this bit. Writing a 1 to msg_execute also clears this bit.<br/>0b: Completed<br/>1b: Failed</td></tr>
+<tr valign=top><td>msg_execute</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Writes 1 to send the PCIe TX message defined by TX_MSG_CSR, TX_MSG_HDR_L, TX_MSG_HDR_H, and TX_MSG_DFIFO which should be programmed ahead. Read returns the sending status of the message:<br/>0b: Delivered to PCIe. Checks msg_fail for the completion status.<br/>1b: In progress</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+<title>Flash_Cmd_Ctrl_Mem (OSPI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___ospi.html")>OSPI Module</a> &gt; Flash_Cmd_Ctrl_Mem (OSPI) Register</p><h1>Flash_Cmd_Ctrl_Mem (OSPI) Register</h1>
+<h2>Flash_Cmd_Ctrl_Mem (OSPI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Flash_Cmd_Ctrl_Mem</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000008C</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F101008C</span> (OSPI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Flash Command Control Memory</td></tr>
+</table>
+<p>Alternate register name: flash_command_ctrl_mem_reg</p>
+<h2>Flash_Cmd_Ctrl_Mem (OSPI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:29</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved<br/>Note: Field name reference: flash_command_ctrl_mem_resv1_fld</td></tr>
+<tr valign=top><td>mem_bank_addr</td><td class="center">28:20</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>The address of the Memory Bank which data will be read from.<br/>28:27 bits of STIG address are reserved since the memory bank depth is limited to 128<br/>Note: Field name reference: mem_bank_addr_fld</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">19</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved<br/>Note: Field name reference: flash_command_ctrl_mem_resv2_fld</td></tr>
+<tr valign=top><td>nb_of_stig_read_bytes</td><td class="center">18:16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>It defines the number of read bytes for the extended STIG.<br/>Note: Field name reference: nb_of_stig_read_bytes_fld</td></tr>
+<tr valign=top><td>mem_bank_read_data</td><td class="center">15:8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Last requested data from the STIG Memory Bank.<br/>Note: Field name reference: mem_bank_read_data_fld</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 7:2</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved<br/>Note: Field name reference: flash_command_ctrl_mem_resv3_fld</td></tr>
+<tr valign=top><td>mem_bank_req_in_progress</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Memory Bank data request in progress.<br/>Note: Field name reference: mem_bank_req_in_progress_fld</td></tr>
+<tr valign=top><td>trigger_mem_bank_req</td><td class="center"> 0</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Trigger the Memory Bank data request.<br/>Note: Field name reference: trigger_mem_bank_req_fld</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

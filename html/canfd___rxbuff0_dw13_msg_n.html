@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<title>RxBuff0_DW13_Msg_n (CANFD) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___canfd.html")>CANFD Module</a> &gt; RxBuff0_DW13_Msg_n (CANFD) Register</p><h1>RxBuff0_DW13_Msg_n (CANFD) Register</h1>
+<h2>RxBuff0_DW13_Msg_n (CANFD) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>RxBuff0_DW13_Msg_n</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000213C</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF06213C</span> (CANFD0)<br/><span class="hex center">0x00FF07213C</span> (CANFD1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>64 dw_13 regs for RxBuffer_0 msgs 0 to 63 at 0x213C, 0x2184, etc (0x48 step)</td></tr>
+</table>
+<p>There are 64 Rx FIFO 0 DW 13 message registers. For CANFD frames, DW 13 includes data bytes 52, 53, 54, 55. (DW 13 not used for CAN) Note: First DW 13 register is at offset 0x213C. Second DW 13 register is at 0x2184; the address stepping is 0x048. Software Driver name: RF0_RB_DW13 Original Bit Field Engineering Name: Data_bytes48</p>
+<h2>RxBuff0_DW13_Msg_n (CANFD) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>DB52</td><td class="center">31:24</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Data Byte 52<br/>Software Driver name: DB52<br/>Note: Field name reference: Data_bytes52</td></tr>
+<tr valign=top><td>DB53</td><td class="center">23:16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Data Byte 53<br/>Software Driver name: DB53<br/>Note: Field name reference: Data_bytes53</td></tr>
+<tr valign=top><td>DB54</td><td class="center">15:8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Data Byte 54<br/>Software Driver name: DB54<br/>Note: Field name reference: Data_bytes54</td></tr>
+<tr valign=top><td>DB55</td><td class="center"> 7:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Data Byte 55<br/>Software Driver name: DB55<br/>Note: Field name reference: Data_bytes55</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

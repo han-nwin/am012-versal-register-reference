@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+<title>Write_Completion_Ctrl (OSPI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___ospi.html")>OSPI Module</a> &gt; Write_Completion_Ctrl (OSPI) Register</p><h1>Write_Completion_Ctrl (OSPI) Register</h1>
+<h2>Write_Completion_Ctrl (OSPI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Write_Completion_Ctrl</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000038</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1010038</span> (OSPI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00010005</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Write Completion Control</td></tr>
+</table>
+<p>This register defines how the controller will poll the device following a write transfer Alternate register name: write_completion_ctrl_reg</p>
+<h2>Write_Completion_Ctrl (OSPI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>poll_rep_delay</td><td class="center">31:24</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Defines additional delay for maintain Chip Select de-asserted during auto-polling phase<br/>Note: Field name reference: poll_rep_delay_fld</td></tr>
+<tr valign=top><td>poll_count</td><td class="center">23:16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Defines the number of times the controller should expect to see a true result from the polling in successive reads of the device register. Minimum recommended value<br/>for this field is 3.<br/>Note: Field name reference: poll_count_fld</td></tr>
+<tr valign=top><td>enable_polling_exp</td><td class="center">15</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Set to 1 for enabling auto-polling expiration.<br/>Note: Field name reference: enable_polling_exp_fld</td></tr>
+<tr valign=top><td>disable_polling</td><td class="center">14</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This switches off the automatic polling function<br/>Note: Field name reference: disable_polling_fld</td></tr>
+<tr valign=top><td>polling_polarity</td><td class="center">13</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Defines the polling polarity. If 1, then the write transfer to the device will be complete if the polled bit is equal to 1. If 0, then the write transfer to the device will be complete if the polled bit is equal to 0.<br/>Note: Field name reference: polling_polarity_fld</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">12</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved<br/>Note: Field name reference: wr_comp_ctrl_resv1_fld</td></tr>
+<tr valign=top><td>polling_addr_en</td><td class="center">11</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Enables address phase of auto-polling (Read Status) command.<br/>Note: Field name reference: polling_addr_en_fld</td></tr>
+<tr valign=top><td>polling_bit_index</td><td class="center">10:8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Defines the bit index that should be polled. A value of 010 means that bit 2 of the returned data will be polled for.A value of 111 means that bit 7 of the returned data will be polled for.<br/>Note: Field name reference: polling_bit_index_fld</td></tr>
+<tr valign=top><td>opcode</td><td class="center"> 7:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x5</td><td>Defines the opcode that should be issued by the controller when it is automatically polling for device program completion. This command is issued followed all device write operations. By default, this will poll the standard device STATUS register using opcode 0x05<br/>Note: Field name reference: opcode_fld</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

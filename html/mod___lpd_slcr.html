@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+<title>LPD_SLCR Module</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> > LPD_SLCR Module</p><h1>LPD_SLCR Module</h1>
+<h2>LPD_SLCR Module Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Module Type</th><td width=80% class=noborder>LPD_SLCR Module</td></tr>
+<tr valign=top><th width=20% class=sumparam>Modules of this Type</th><td width=80% class=noborder>LPD_SLCR</td></tr>
+<tr valign=top><th class=sumparam>Base Addresses</th><td class=noborder>
+<span class="hex center">0x00FF410000</span> (LPD_SLCR)</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>LPD System-level Control Registers</td></tr>
+</table>
+<h2>LPD_SLCR Module Register Summary</h2>
+<table>
+<tr valign=top><th width=20%>Register Name</th><th width=10%>Offset Address</th><th width=10%>Width</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=40%>Description</th></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___wprot.html")>WProt</a></td><td class="hex center">0x0000000000</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LP Domain SLCR Write protection register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___apb_ctrl.html")>APB_CTRL</a></td><td class="hex center">0x0000000004</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>APB Programming Interface Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___isr.html")>ISR</a></td><td class="hex center">0x0000000008</td><td class="center"> 1</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x00000000</td><td>Interrupt Status Register. Sticky register, holds the value of interrupts until cleared by writing a 1 to the corresponding bit. Each bit is described in Bit Field Details.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___apb_imr.html")>APB_IMR</a></td><td class="hex center">0x000000000C</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000001</td><td>Interrupt Mask Register. Read-only. Contents can be<br/>altered by writing corresponding bit in the IDR or the IER registers.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___apb_ier.html")>APB_IER</a></td><td class="hex center">0x0000000010</td><td class="center"> 1</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>Interrupt Enable Register. Writing a 1 to a bit in this register will unmask the corresponding interrupt in the Interrupt Mask Register (IMR[bit] -> 0)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___apb_idr.html")>APB_IDR</a></td><td class="hex center">0x0000000014</td><td class="center"> 1</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>Interrupt Disable Register. Writing a 1 to a bit in this register will mask the corresponding interrupt, as reflected in the Interrupt Mask Register (IMR[bit] -> 1)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___safety_chk0.html")>SAFETY_CHK0</a></td><td class="hex center">0x0000000060</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Safety Check register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___safety_chk1.html")>SAFETY_CHK1</a></td><td class="hex center">0x0000000064</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Safety Check register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___safety_chk2.html")>SAFETY_CHK2</a></td><td class="hex center">0x0000000068</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Safety Check register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___safety_chk3.html")>SAFETY_CHK3</a></td><td class="hex center">0x000000006C</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Safety Check register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___lpd_dma_smid_cfg.html")>LPD_DMA_SMID_CFG</a></td><td class="hex center">0x0000000074</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Context Configuration for LPD DMA</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___rpu0_smid_cfg.html")>RPU0_SMID_CFG</a></td><td class="hex center">0x000000007C</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>RPU 0 SMID bit configuration</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___rpu1_smid_cfg.html")>RPU1_SMID_CFG</a></td><td class="hex center">0x0000000080</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>RPU 1 SMID bit configuration</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___hsdp_cfg.html")>HSDP_CFG</a></td><td class="hex center">0x0000000088</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>HSDP Configuration</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___xram_status.html")>XRAM_STATUS</a></td><td class="hex center">0x000000008C</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>XRAM Available Status</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___lpd_axi_pl_width.html")>LPD_AXI_PL_Width</a></td><td class="hex center">0x0000009000</td><td class="center">16</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000200</td><td>LPD_AXI_PL Interface to PL</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___cci_cfg_0.html")>CCI_CFG_0</a></td><td class="hex center">0x000000A000</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00030FC0</td><td>Config of QoS, Snoop channel, DVM msg</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___cci_cfg_1.html")>CCI_CFG_1</a></td><td class="hex center">0x000000A004</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x000003C0</td><td>Ordering and dependency settings</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___cci_map.html")>CCI_MAP</a></td><td class="hex center">0x000000A008</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>CCI Port Striping Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___smmu.html")>SMMU</a></td><td class="hex center">0x000000A020</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x0000007F</td><td>Tie off signals for SMMU</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_slcr___apu.html")>APU</a></td><td class="hex center">0x000000A040</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000001</td><td>APU Configuration</td></tr>
+</table>
+<p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

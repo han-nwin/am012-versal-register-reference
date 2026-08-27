@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+<title>Control (PMC_I2C) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___pmc_i2c.html")>PMC_I2C Module</a> &gt; Control (PMC_I2C) Register</p><h1>Control (PMC_I2C) Register</h1>
+<h2>Control (PMC_I2C) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Control</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000000</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1000000</span> (PMC_I2C)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>16</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Control</td></tr>
+</table>
+<p>Alternate register name: Control_reg0</p>
+<h2>Control (PMC_I2C) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>divisor_a</td><td class="center">15:14</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Divisor for stage A clock divider. Range is 0 to 63d.<br/>Combined with [divisor_b]. Clock output frequency = I2C_REF_CLK / ([divisor_a] + 1)([divisor_b] + 1).</td></tr>
+<tr valign=top><td>divisor_b</td><td class="center">13:8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Divisor for stage B clock divider. Range is 0 to 63d.<br/>Combined with [divisor_a].</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 7</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>CLR_FIFO</td><td class="center"> 6</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Clear FIFO:<br/>0: no effect.<br/>1: initialize the FIFO to all zeros and clears the transfer size register<br/>Note: This is a self-clearing bit.</td></tr>
+<tr valign=top><td>SLVMON</td><td class="center"> 5</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Slave monitor mode enable:<br/>0: normal operation<br/>1: monitor mode</td></tr>
+<tr valign=top><td>HOLD</td><td class="center"> 4</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>SCL clock hold control:<br/>0: allow the transfer to terminate as soon as all the data has been transmitted or received.<br/>1: when no more data is available for transmit or no more data can be received, the SCL is held low until serviced by software.</td></tr>
+<tr valign=top><td>ACK_EN</td><td class="center"> 3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Acknowledge Enable:<br/>0: disabled, NACK transmitted.<br/>1: enabled, ACK transmitted. Note: Set this bit = 1.</td></tr>
+<tr valign=top><td>NEA</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Addressing mode:<br/>0: extended, 10-bit addressing<br/>1: normal 7-bit addressing<br/>Note: This bit is used in master mode only.</td></tr>
+<tr valign=top><td>MS</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Select interface mode:<br/>0: slave mode<br/>1: master mode</td></tr>
+<tr valign=top><td>RW</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Direction of transfer (master mode):<br/>0: master transmitter<br/>1: master receiver<br/>Note: This bit is used in master mode only.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

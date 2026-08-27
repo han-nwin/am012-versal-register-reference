@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<title>AF_Mask_Reg_n (CANFD) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___canfd.html")>CANFD Module</a> &gt; AF_Mask_Reg_n (CANFD) Register</p><h1>AF_Mask_Reg_n (CANFD) Register</h1>
+<h2>AF_Mask_Reg_n (CANFD) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>AF_Mask_Reg_n</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000A00</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF060A00</span> (CANFD0)<br/><span class="hex center">0x00FF070A00</span> (CANFD1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>32 Acceptance Filter Mask regs 0 to 31 at 0x0A00, 0x0A08, etc (0x08 step)</td></tr>
+</table>
+<p>There are 32 acceptance filter mask registers (AFMR). The first acceptance filter mask register is at offset 0x0A00. Second is at 0x0A08. The address increment between acceptance filters is 0x008. Software Driver name: AF_FMSK Original Bit Field Engineering Name: Data_bytes60</p>
+<h2>AF_Mask_Reg_n (CANFD) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>AMID</td><td class="center">31:21</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0</td><td>Standard Message ID Mask<br/>These bits are used for masking the Identifier in a Standard Frame.<br/>1 = indicates the corresponding bit in Acceptance Mask ID Register is used when comparing the incoming message identifier<br/>0 = indicates the corresponding bit in Acceptance Mask ID Register is not used when comparing the incoming message identifier</td></tr>
+<tr valign=top><td>AMSRR</td><td class="center">20</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0</td><td>Substitute Remote Transmission Request Mask<br/>This bit is used for masking the RTR bit in a Standard Frame.<br/>1 = indicates the corresponding bit in Acceptance Mask ID Register is used when comparing the incoming m4essage identifier<br/>0 = indicates the corresponding bit in Acceptance Mask ID Register is not used when comparing the incoming message identifier</td></tr>
+<tr valign=top><td>AMIDE</td><td class="center">19</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0</td><td>Identifier Extension Mask<br/>Used for masking the IDE bit.<br/>1 = indicates the corresponding bit in Acceptance Mask ID Register is used when comparing the incoming message identifier<br/>0 = indicates the corresponding bit in Acceptance Mask ID Register is not used when comparing the incoming message identifier<br/>If AMIDE = 1 and the AIIDE bit in the corresponding Acceptance ID Register is 0, this mask is applicable to only Standard frames.<br/>If AMIDE = 1 and the AIIDE bit in the corresponding Acceptance ID register is 1, this mask is applicable to only extended frames.<br/>If AMIDE = 0, this mask is applicable to both Standard and Extended frames.</td></tr>
+<tr valign=top><td>AMID_EXT</td><td class="center">18:1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0</td><td>Extended Message ID Mask<br/>These bits are used for masking the Identifier in an Extended Frame.<br/>1 = indicates the corresponding bit in Acceptance Mask ID Register is used when comparing the incoming message identifier<br/>0 = indicates the corresponding bit in Acceptance Mask ID Register is not used when comparing the incoming message identifier</td></tr>
+<tr valign=top><td>AMRTR</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0</td><td>Remote Transmission Request Mask<br/>This bit is used for masking the RTR bit in an Extended Frame.<br/>1 = indicates the corresponding bit in Acceptance Mask ID Register is used when comparing the incoming message identifier<br/>0 = indicates the corresponding bit in Acceptance Mask ID Register is not used when comparing the incoming message identifier</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+<title>APU_GIC_REDIST_SGISPI Module</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> > APU_GIC_REDIST_SGISPI Module</p><h1>APU_GIC_REDIST_SGISPI Module</h1>
+<h2>APU_GIC_REDIST_SGISPI Module Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Module Type</th><td width=80% class=noborder>APU_GIC_REDIST_SGISPI Module</td></tr>
+<tr valign=top><th width=20% class=sumparam>Modules of this Type</th><td width=80% class=noborder>APU_GIC_REDIST_SGISPI_0, APU_GIC_REDIST_SGISPI_1</td></tr>
+<tr valign=top><th class=sumparam>Base Addresses</th><td class=noborder>
+<span class="hex center">0x00F9090000</span> (APU_GIC_REDIST_SGISPI_0)<br/><span class="hex center">0x00F90B0000</span> (APU_GIC_REDIST_SGISPI_1)</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>APU GIC Redistribution Interrupts</td></tr>
+</table>
+<h2>APU_GIC_REDIST_SGISPI Module Register Summary</h2>
+<table>
+<tr valign=top><th width=20%>Register Name</th><th width=10%>Offset Address</th><th width=10%>Width</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=40%>Description</th></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_igroupr0.html")>GICR_IGROUPR0</a></td><td class="hex center">0x0000000080</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Group Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_isenabler0.html")>GICR_ISENABLER0</a></td><td class="hex center">0x0000000100</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Set-Enable Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_icenabler0.html")>GICR_ICENABLER0</a></td><td class="hex center">0x0000000180</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Clear-Enable Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_ispendr0.html")>GICR_ISPENDR0</a></td><td class="hex center">0x0000000200</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Set-Pending Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_icpendr0.html")>GICR_ICPENDR0</a></td><td class="hex center">0x0000000280</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Clear-Pending Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_isactiver0.html")>GICR_ISACTIVER0</a></td><td class="hex center">0x0000000300</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Set-Active Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_icactiver0.html")>GICR_ICACTIVER0</a></td><td class="hex center">0x0000000380</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Clear-Active Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_ipriorityr0.html")>GICR_IPRIORITYR0</a></td><td class="hex center">0x0000000400</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Priority Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_ipriorityr1.html")>GICR_IPRIORITYR1</a></td><td class="hex center">0x0000000404</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Priority Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_ipriorityr2.html")>GICR_IPRIORITYR2</a></td><td class="hex center">0x0000000408</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Priority Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_ipriorityr3.html")>GICR_IPRIORITYR3</a></td><td class="hex center">0x000000040C</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Priority Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_ipriorityr4.html")>GICR_IPRIORITYR4</a></td><td class="hex center">0x0000000410</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Priority Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_ipriorityr5.html")>GICR_IPRIORITYR5</a></td><td class="hex center">0x0000000414</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Priority Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_ipriorityr6.html")>GICR_IPRIORITYR6</a></td><td class="hex center">0x0000000418</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Priority Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_ipriorityr7.html")>GICR_IPRIORITYR7</a></td><td class="hex center">0x000000041C</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Priority Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_icfgr0.html")>GICR_ICFGR0</a></td><td class="hex center">0x0000000C00</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>Interrupt Configuration Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_icfgr1.html")>GICR_ICFGR1</a></td><td class="hex center">0x0000000C04</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Configuration Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_igrpmodr0.html")>GICR_IGRPMODR0</a></td><td class="hex center">0x0000000D00</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Interrupt Group Modifier Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_nsacr.html")>GICR_NSACR</a></td><td class="hex center">0x0000000E00</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Non-Secure Access Control Registers</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_miscstatusr.html")>GICR_MISCSTATUSR</a></td><td class="hex center">0x000000C000</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>GIC-500 Miscellaneous Status Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_sgispi___gicr_ppisr.html")>GICR_PPISR</a></td><td class="hex center">0x000000C080</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>GIC-500 Private Peripheral Interrupt Status Register</td></tr>
+</table>
+<p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+<title>Mode_Select (CANFD) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___canfd.html")>CANFD Module</a> &gt; Mode_Select (CANFD) Register</p><h1>Mode_Select (CANFD) Register</h1>
+<h2>Mode_Select (CANFD) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Mode_Select</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000004</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF060004</span> (CANFD0)<br/><span class="hex center">0x00FF070004</span> (CANFD1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>16</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Mode Select</td></tr>
+</table>
+<p>Writing to the Mode Select Register enables the core to enter Snoop, Sleep, Loopback, or Normal modes. In Normal mode, the core participates in normal bus communication. If the SLEEP bit is set to 1, the core enters Sleep mode. If the LBACK bit is set to 1, the core enters Loopback mode. If the SNOOP mode is set to 1, the core enters Snoop mode and does not participate in bus communication but only receives messages. Note: [LBACK], [SLEEP], and [SNOOP] bits should never all be set to 1 at the same time. At any given point, the controller can either be in Loopback, Sleep, or Snoop mode. When all three bits are set to 0, the controller can enter Normal mode; subject to other conditions. Software Driver name: XCANFD_MSR Alternate register name: Mode_Select_Register</p>
+<h2>Mode_Select (CANFD) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>ABR</td><td class="center"> 7</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Auto Bus-off Recovery Request<br/>0: no request<br/>1: auto bus-off recovery request<br/>Note: If this bit is set, node does auto bus-off recovery irrespective of SBR bit setting in this register.<br/>Note: This bit can be written only when the SW_Reset [CEN] bit is 0.</td></tr>
+<tr valign=top><td>SBR</td><td class="center"> 6</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Start Bus-off Recovery Request<br/>1 = start bus-off recovery request<br/>0 = no such request<br/>Node stays in bus-off state until SBR bit is set to 1 (provided ABR bit in this register is not set).<br/>This bit can be written only when node is in bus-off state.<br/>This bit auto clears after node completes the bus-off recovery or leave bus-off state due to hard/soft reset or CEN deassertion.</td></tr>
+<tr valign=top><td>DPEE</td><td class="center"> 5</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disable Protocol Exception. Event Detection/Generation<br/>0: PEE detection/generation is enabled. If CAN FD receiver detects 'res' bit as 1, it goes to bus integration state (PEE_config) and waits for Bus Idle.<br/>1: disable Protocol Exception Event detection/generation by CAN FD receiver if 'res' bit in CAN FD frame is detected as 1. In this case, CAN FD receiver generates Form error condition (11 consecutive nominal recessive bits). Error counter remains unchanged.<br/>Note: This bit can be written only when SW_Reset [CEN] bit is 0.</td></tr>
+<tr valign=top><td>DAR</td><td class="center"> 4</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disable Auto retransmission<br/>0: auto retransmission enabled<br/>1: disable auto retransmission on CAN bus to provide single shot transmission<br/>This bit can be written only when SW_Reset [CEN] bit is 0.</td></tr>
+<tr valign=top><td>BRSD</td><td class="center"> 3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>CAN FD Bit Rate Switch Disable Override<br/>0: makes core transmit CAN FD frames as per [BRS] bit in TX Message element.<br/>1 = makes core transmit CAN FD frames only in nominal bit rate (by overriding TX Message element [BRS] bit setting)<br/>Note: This bit can be written only when SW_Reset [CEN] bit is 0.</td></tr>
+<tr valign=top><td>SNOOP</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>SNOOP Mode Select/Request. The Snoop mode request bit.<br/>0: no such request<br/>1: request core to be in Snoop mode<br/>Note: This bit can be written only when SW_Reset [CEN] bit is 0.<br/>Note: Make sure that Snoop mode is programmed only after system reset or software reset.<br/>Note: For the core to enter Snoop mode, [LBACK] and [SLEEP] bits in this register should be set to 0.<br/>The features of Snoop mode are:<br/>* Core transmits recessive bits on to CAN bus<br/>* Receives messages that are transmitted by other nodes but does not ACK. Stores received messages in RX block RAM based on programmed ID filtering.<br/>* Error counters are disabled and cleared to 0. Reads to error counter register returns zero.</td></tr>
+<tr valign=top><td>LBACK</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Loopback Mode Select/Request:<br/>0: no request<br/>1: request controller to be in Loopback mode<br/>Note: This bit can be written only when SW_Reset [CEN] bit is = 0.<br/>Note: For the controller to enter Loopback mode, the [SLEEP] and [SNOOP] bits should be set to 0.</td></tr>
+<tr valign=top><td>SLEEP</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Sleep Mode Select/Request. The Sleep mode request bit.<br/>0: no request<br/>1: request core to be in Sleep mode<br/>Note: This bit is cleared when the core wakes up from the Sleep mode. For core to enter Sleep mode, the [LBACK] and [SNOOP] bits in this register should be set to 0.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

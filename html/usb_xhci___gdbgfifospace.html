@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>GDBGFIFOSPACE (USB_XHCI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___usb_xhci.html")>USB_XHCI Module</a> &gt; GDBGFIFOSPACE (USB_XHCI) Register</p><h1>GDBGFIFOSPACE (USB_XHCI) Register</h1>
+<h2>GDBGFIFOSPACE (USB_XHCI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>GDBGFIFOSPACE</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000C160</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FE20C160</span> (USB2_XHCI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x000A0000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Global Debug Queue/FIFO Space Available Register<br/>Bit Bash test should not be done on this debug register.</td></tr>
+</table>
+<p></p>
+<h2>GDBGFIFOSPACE (USB_XHCI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>SPACE_AVAILABLE</td><td class="center">31:16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0xA</td><td>SPACE_AVAILABLE. Software can readback this register to check the size of the FIFO selected using bits [8:0] of this register</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">15:9</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved</td></tr>
+<tr valign=top><td>FIFO_QUEUE_SELECT</td><td class="center"> 8:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>FIFO/Queue Select (or) Port-Select<br/>- FIFO/Queue Select[8:5] indicates the FIFO/Queue Type<br/>- FIFO/Queue Select[4:0] indicates the FIFO/Queue Number<br/>For example, 9b0_0010_0001 refers to RxFIFO_1 and 9b0_0101_1110 refers to TxReqQ_30.<br/>- 9b0_0001_1111 to 9b0_0000_0000: TxFIFO_31 to TxFIFO_0<br/>- 9b0_0011_1111 to 9b0_0010_0000: RxFIFO_31 to RxFIFO_0<br/>- 9b0_0101_1111 to 9b0_0100_0000: TxReqQ_31 to TxReqQ_0<br/>- 9b0_0111_1111 to 9b0_0110_0000: RxReqQ_31 to RxReqQ_0<br/>- 9b0_1001_1111 to 9b0_1000_0000: RxInfoQ_31 to RxInfoQ_0<br/>- 9b0_1010_0000: DescFetchQ_0 (for backwards compatibility)<br/>- 9b0_1010_0001: EventQ_0 (for backwards compatibility)<br/>- 9b0_1010_0010: ProtocolStatusQ_0<br/>- 9b0_1101_1111 to 9b0_1110_0000: DescFetchQ_31 to DescFetchQ_0<br/>- 9b0_1111_1111 to 9b0_1110_0000: WriteBack/EventQ_31 to WriteBack/EventQ_0<br/>- 9b1_0000_0111 to 9b1_0000_0000: AuxEventQ_7 to AuxEventQ_0 (if EN_SEPARATE_DESC_QUEUES=1)<br/>Port-Select[3:0] selects the port-number when accessing GDBGLTSSM register.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

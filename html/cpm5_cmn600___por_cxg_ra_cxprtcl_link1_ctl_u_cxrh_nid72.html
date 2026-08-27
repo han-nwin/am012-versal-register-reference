@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<title>por_cxg_ra_cxprtcl_link1_ctl_u_cxrh_nid72 (CPM5_CMN600) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_cmn600.html")>CPM5_CMN600 Module</a> &gt; por_cxg_ra_cxprtcl_link1_ctl_u_cxrh_nid72 (CPM5_CMN600) Register</p><h1>por_cxg_ra_cxprtcl_link1_ctl_u_cxrh_nid72 (CPM5_CMN600) Register</h1>
+<h2>por_cxg_ra_cxprtcl_link1_ctl_u_cxrh_nid72 (CPM5_CMN600) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>por_cxg_ra_cxprtcl_link1_ctl_u_cxrh_nid72</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000901010</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FC901010</span> (CPM5_CMN)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Functions as the CXRA CCIX Protocol Link 1 control register. Works with por_cxg_ra_cxprtcl_link1_status.</td></tr>
+</table>
+<p></p>
+<h2>por_cxg_ra_cxprtcl_link1_ctl_u_cxrh_nid72 (CPM5_CMN600) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">63:9</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>lnk1_dis_cpuevent_prop</td><td class="center"> 8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>When set, disables the propagation of CPU Events on CCIX Link 1 NOTE: This field is applicable only when SMP Mode enable parameter is set.</td></tr>
+<tr valign=top><td>lnk1_num_snpcrds</td><td class="center"> 7:4</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Controls the number of CCIX snoop credits assigned to Link 1 4h0: Total credits are equally divided across all links 4h1: 25% of credits assigned 4h2: 50% of credits assigned 4h3: 75% of credits assigned 4h4: 100% of credits assigned 4hF: 0% of credits assigned</td></tr>
+<tr valign=top><td>lnk1_dvmdomain_req</td><td class="center"> 3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Controls DVM domain enable (SYSCOREQ) for CCIX Link 1</td></tr>
+<tr valign=top><td>lnk1_link_up</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Link Up status. Software writes this register bit to indicate Link status after polling Link_ACK and Link_DN status in the remote agent 1b0: Link is not Up. Software clears Link_UP when Link_ACK status is clear and Link_DN status is set in both local and remote agents. The local agent stops responding to any protocol activity from remote agent, including acceptance of protocol credits, when Link_UP is clear 1b1: Link is Up. Software sets Link_UP when Link_ACK status is set and Link_DN status is clear in both local and remote agents; the local agent starts sending local protocol credits to remote agent</td></tr>
+<tr valign=top><td>lnk1_link_req</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Link Up/Down request; software writes this register bit to request a Link Up or Link Down in the local agent 1b0: Link Down request NOTE: The local agent does not return remote protocol credits yet since remote agent may still be in Link_UP state. 1b1: Link Up request</td></tr>
+<tr valign=top><td>lnk1_link_en</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Enables CCIX Link 1 when set 1b0: Link is disabled 1b1: Link is enabled</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

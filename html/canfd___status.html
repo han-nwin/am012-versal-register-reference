@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+<title>Status (CANFD) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___canfd.html")>CANFD Module</a> &gt; Status (CANFD) Register</p><h1>Status (CANFD) Register</h1>
+<h2>Status (CANFD) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Status</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000018</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF060018</span> (CANFD0)<br/><span class="hex center">0x00FF070018</span> (CANFD1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>23</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000001</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>CAN Bus, Mode, and Error Status</td></tr>
+</table>
+<p>The CAN Status Register provides a status of all conditions of the Core. Specifically, FIFO status, Error State, Bus State and Configuration mode are reported. Software Driver name: XCANFD_SR Alternate register name: Status_Register</p>
+<h2>Status (CANFD) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>TDCV</td><td class="center">22:16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Transmitter Delay Compensation Value<br/>This field gives the position of secondary sample point<br/>(defined as sum of TDCOFF and measured delay for FDF to<br/>res bit falling edge from TX to RX in CAN FD frame) in CAN<br/>clocks.<br/>This field is for status purpose.</td></tr>
+<tr valign=top><td>SNOOP</td><td class="center">12</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Snoop Mode<br/>1 = indicates controller is in Snoop mode provided Normal<br/>mode bit is also set in this register.</td></tr>
+<tr valign=top><td>BSFR_CONFIG</td><td class="center">10</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Bus-off Recovery Mode Indicator<br/>1 = indicates the core is in Bus-off Recovery mode (Bus<br/>Integration State)<br/>When this bit is set then BBSY and NORMAL status bits in this register does not mean anything.</td></tr>
+<tr valign=top><td>PEE_CONFIG</td><td class="center"> 9</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>PEE Mode Indicator<br/>1 = indicates the core is in PEE mode (Bus Integration State)<br/>When this bit is set then BBSY and NORMAL status bits in this register does not mean anything.</td></tr>
+<tr valign=top><td>ESTAT</td><td class="center"> 8:7</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Error Status. Indicates the error status of the core.<br/>00 = indicates Configuration mode (CONFIG = 1). Error state<br/>is undefined.<br/>01 = indicates error active state<br/>11 = indicates error passive state<br/>10 = indicates bus-off state</td></tr>
+<tr valign=top><td>ERRWRN</td><td class="center"> 6</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Error Warning<br/>Indicates that either the Transmit Error counter or the<br/>Receive Error counter has exceeded a value of 96.<br/>1 = one or more error counters have a value 96<br/>0 = neither of the error counters has a value 96</td></tr>
+<tr valign=top><td>BBSY</td><td class="center"> 5</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates the CAN bus status.<br/>1 = indicates that the core is either receiving a message or<br/>transmitting a message<br/>0 = indicates that the core is either in Configuration mode or the bus is idle</td></tr>
+<tr valign=top><td>BIDLE</td><td class="center"> 4</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Bus Idle<br/>Indicates the CAN bus status.<br/>1 = indicates no bus communication is taking place<br/>0 = indicates the core is either in Configuration mode or the bus is busy</td></tr>
+<tr valign=top><td>NORMAL</td><td class="center"> 3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Normal Mode<br/>Indicates that the core is in Normal mode.<br/>1 = indicates that the core is in Normal mode<br/>0 = indicates that the core is not in Normal mode</td></tr>
+<tr valign=top><td>SLEEP</td><td class="center"> 2</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Sleep Mode<br/>Indicates that the core is in Sleep mode.<br/>1 = indicates that the core is in Sleep mode<br/>0 = indicates that the core is not in Sleep mode</td></tr>
+<tr valign=top><td>LBACK</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Loopback Mode<br/>Indicates that the core is in Loopback mode.<br/>1 = indicates that the core is in Loopback mode<br/>0 = indicates that the core is not in Loopback mode</td></tr>
+<tr valign=top><td>CONFIG</td><td class="center"> 0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Configuration Mode Indicator.<br/>Indicates that the core is in Configuration mode.<br/>1 = indicates that the core is in Configuration mode<br/>0 = indicates that the core is not in Configuration mode</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

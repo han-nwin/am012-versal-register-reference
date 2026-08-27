@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+<title>PORTSC_20 (USB_XHCI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___usb_xhci.html")>USB_XHCI Module</a> &gt; PORTSC_20 (USB_XHCI) Register</p><h1>PORTSC_20 (USB_XHCI) Register</h1>
+<h2>PORTSC_20 (USB_XHCI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>PORTSC_20</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000420</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FE200420</span> (USB2_XHCI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x000002A0</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Port Status and Control</td></tr>
+</table>
+<p>For a description of this standard USB register, see the eXtensible Host Controller Interface for Universal Serial Bus (USB) Specification</p>
+<h2>PORTSC_20 (USB_XHCI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>DR</td><td class="center">30</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Device removable</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">29:28</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved</td></tr>
+<tr valign=top><td>WOE</td><td class="center">27</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Wake on over-current enable</td></tr>
+<tr valign=top><td>WDE</td><td class="center">26</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Wake on disconnect enable</td></tr>
+<tr valign=top><td>WCE</td><td class="center">25</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Wake on connect enable</td></tr>
+<tr valign=top><td>CAS</td><td class="center">24</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Cold attach status</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">23</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Port config error change</td></tr>
+<tr valign=top><td>PLC</td><td class="center">22</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Port link state change</td></tr>
+<tr valign=top><td>PRC</td><td class="center">21</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Port reset change</td></tr>
+<tr valign=top><td>OCC</td><td class="center">20</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Over-current change</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">19</td><td class="tooltip3rr grayback">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center grayback">0x0</td><td class=grayback>Warm port reset change</td></tr>
+<tr valign=top><td>PEC</td><td class="center">18</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Port enable/disable change</td></tr>
+<tr valign=top><td>CSC</td><td class="center">17</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Connect status change</td></tr>
+<tr valign=top><td>LWS</td><td class="center">16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Port link state write strobe</td></tr>
+<tr valign=top><td>PIC</td><td class="center">15:14</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Port indicator control</td></tr>
+<tr valign=top><td>PORTSPEED</td><td class="center">13:10</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Port speed</td></tr>
+<tr valign=top><td>PP</td><td class="center"> 9</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Port power</td></tr>
+<tr valign=top><td>PLS</td><td class="center"> 8:5</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x5</td><td>Port link state</td></tr>
+<tr valign=top><td>PR</td><td class="center"> 4</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Port reset</td></tr>
+<tr valign=top><td>OCA</td><td class="center"> 3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Over-current Active</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 2</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved</td></tr>
+<tr valign=top><td>PED</td><td class="center"> 1</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Port enable/disable</td></tr>
+<tr valign=top><td>CCS</td><td class="center"> 0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Current connect status</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

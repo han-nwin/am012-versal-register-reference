@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<title>agent_iccc0_llc_shdw_pipe_status (CPM5_L2_CFG) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_l2_cfg.html")>CPM5_L2_CFG Module</a> &gt; agent_iccc0_llc_shdw_pipe_status (CPM5_L2_CFG) Register</p><h1>agent_iccc0_llc_shdw_pipe_status (CPM5_L2_CFG) Register</h1>
+<h2>agent_iccc0_llc_shdw_pipe_status (CPM5_L2_CFG) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>agent_iccc0_llc_shdw_pipe_status</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x00000061D8</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCC061D8</span> (CPM5_L20_CSR)<br/><span class="hex center">0x00FCC861D8</span> (CPM5_L21_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00003FFF</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>This register reports incoming request activity and resource availability for fulfilling those requests.</td></tr>
+</table>
+<p>This register reports incoming request activity and resource availability for fulfilling those requests.  Insight into pipeline stalls may be gleaned by polling this register and looking for chronically active request sources that do not have resource availability.</p>
+<h2>agent_iccc0_llc_shdw_pipe_status (CPM5_L2_CFG) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>UNSD_63_42</td><td class="center">63:42</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved</td></tr>
+<tr valign=top><td>QREQS</td><td class="center">41:32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Vector showing qualified request status to the LLC from various sources.<br/>These are active requests quailified by resource availability.<br/>Only when all required resources for a particular request source are 1 will the filtered request status be 1 (if the unfiltered request status is 1).&lt;blockquote>[9] evt<br/>[8] extsnp<br/>[7] tagupdate<br/>[6] flush_req<br/>[5] rd_sprt1<br/>[4] rd_sprt0<br/>[3] retry_rd<br/>[2] wr_sprt1<br/>[1] wr_sprt0<br/>[0] retry_wr&lt;/blockquote></td></tr>
+<tr valign=top><td>UNSD_31_26</td><td class="center">31:26</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved</td></tr>
+<tr valign=top><td>REQS</td><td class="center">25:16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Vector showing request status to the LLC from various sources.&lt;blockquote>[9] evt<br/>[8] extsnp<br/>[7] tagupdate<br/>[6] flush_req<br/>[5] rd_sprt1<br/>[4] rd_sprt0<br/>[3] retry_rd<br/>[2] wr_sprt1<br/>[1] wr_sprt0<br/>[0] retry_wr&lt;/blockquote></td></tr>
+<tr valign=top><td>UNSD_15</td><td class="center">15</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved</td></tr>
+<tr valign=top><td>PS</td><td class="center">14</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>TAC pipeline stall signal status.<br/>All incoming requests to lookup arbiter are held off while this signal is active, regardless of resource availability.</td></tr>
+<tr valign=top><td>RSRCS</td><td class="center">13:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x3FFF</td><td>Vector showing the availability status of the various resources of the LLC.&lt;blockquote>[13] acem_ar<br/>[12] chim_ar<br/>[11] chim_aww<br/>[10] mprt_aww&nbsp;&nbsp;[9] mprt_ar&nbsp;&nbsp;[8] missq_wr&nbsp;&nbsp;[7] missq_rd&nbsp;&nbsp;[6] dac_cmd&nbsp;&nbsp;[5] dac_wctl&nbsp;&nbsp;[4] tac&nbsp;&nbsp;[3] retry&nbsp;&nbsp;[2] wrsp&nbsp;&nbsp;[1] evict&nbsp;&nbsp;[0] atomics&lt;/blockquote></td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

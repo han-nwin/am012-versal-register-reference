@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>SUPPLY_TH_UPPER_n (PMC_SYSMON_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___pmc_sysmon_csr.html")>PMC_SYSMON_CSR Module</a> &gt; SUPPLY_TH_UPPER_n (PMC_SYSMON_CSR) Register</p><h1>SUPPLY_TH_UPPER_n (PMC_SYSMON_CSR) Register</h1>
+<h2>SUPPLY_TH_UPPER_n (PMC_SYSMON_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>SUPPLY_TH_UPPER_n</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000001C80</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1271C80</span> (PMC_SYSMON_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>160 Upper Threshold Voltage Alarm Registers for Supplies 0 to 159</td></tr>
+</table>
+<p></p>
+<h2>SUPPLY_TH_UPPER_n (PMC_SYSMON_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:19</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>val_ro</td><td class="center">18:16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Power supply upper threshold value:<br/>00x: Supply, exponent = -15<br/>01x: Unipolar mode, expondent = -16<br/>10x: Bipolar mode, exponent = -16<br/>11x: Supply extened mode, exponent = -14<br/>xx1: Signed<br/>xx0: Unsigned</td></tr>
+<tr valign=top><td>val</td><td class="center">15:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>When a SUPPLYn meaurement is greater than the [val] bit field and the alarm is enabled by a bit in the ALARM_REGx (0 to 4) register, then:<br/>* The associated bit in the ALARM_FLAGx (0 to 4) register will be set = 1<br/>* The output port alarm [n/32] will be set = 1<br/>* The ISR.ALARM [n/32] will be set<br/>* An interrupt may be generated.<br/>Note: Additionally a PMBus undervoltage fault will be indicated and an SMBALERT may be generated.<br/>Format: Modified floating point when concatenated {val_ro, val}, signed or unsigned.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

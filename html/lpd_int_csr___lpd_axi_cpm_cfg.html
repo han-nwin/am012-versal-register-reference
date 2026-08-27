@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<title>LPD_AXI_CPM_CFG (LPD_INT_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___lpd_int_csr.html")>LPD_INT_CSR Module</a> &gt; LPD_AXI_CPM_CFG (LPD_INT_CSR) Register</p><h1>LPD_AXI_CPM_CFG (LPD_INT_CSR) Register</h1>
+<h2>LPD_AXI_CPM_CFG (LPD_INT_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>LPD_AXI_CPM_CFG</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x00000C0000</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FE6C0000</span> (LPD_INT_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000016</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Timeout, Idle, and Reset control: LPD switch to CPM4 multiplexer attached to CPM4 APB programming interface ports (AXI ProgIF)</td></tr>
+</table>
+<p>Alternate register name: ps_cpm_cfg_axi</p>
+<h2>LPD_AXI_CPM_CFG (LPD_INT_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:5</td><td class="tooltip3rr grayback">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>Sw_Reset</td><td class="center"> 4</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Reset for ePort (active-Low):<br/>0: Port held in reset mode<br/>1: Port reset de-asserted<br/>Note: Put the port connection into its idle state before asserting reset.<br/>Note: Field name reference: raw_rst_n</td></tr>
+<tr valign=top><td>Idle_Req</td><td class="center"> 3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Send idle/isolation and wakeup request to the ePort:<br/>0: Send wake-up request<br/>1: Send idle and isolation request<br/>Note: Field name reference: power_idlereq</td></tr>
+<tr valign=top><td>Idle_Ack</td><td class="center"> 2</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Idle request acknowledgement from ePort:<br/>0: Idle state request not detected<br/>1: Idle state request detected or the port is transitioning between idle and active.<br/>Note: This bit is High from the time the idle request is made until the idle state is obtained. The [idle_ack] and [idle] bits can be monitored to determine the exact statue of the port.<br/>Note: Field name reference: power_idleack</td></tr>
+<tr valign=top><td>Idle</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Idle status of ePort:<br/>0: port is active<br/>1: port is inactive<br/>Note: When inactive, a transaction to the programming interface address range will return the address decode error signal, DECERR.<br/>Note: Field name reference: power_idle</td></tr>
+<tr valign=top><td>Timeout_En</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Enable timeout counter:<br/>0: disable counter<br/>1: enable counter<br/>Note: The timeout counter must be enabled to generate a timeout interrupt.<br/>Note: Field name reference: mainexten</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

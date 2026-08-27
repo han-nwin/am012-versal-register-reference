@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<title>LPD_IOP_SLCR_SECURE Module</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> > LPD_IOP_SLCR_SECURE Module</p><h1>LPD_IOP_SLCR_SECURE Module</h1>
+<h2>LPD_IOP_SLCR_SECURE Module Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Module Type</th><td width=80% class=noborder>LPD_IOP_SLCR_SECURE Module</td></tr>
+<tr valign=top><th width=20% class=sumparam>Modules of this Type</th><td width=80% class=noborder>LPD_IOP_SLCR_SECURE</td></tr>
+<tr valign=top><th class=sumparam>Base Addresses</th><td class=noborder>
+<span class="hex center">0x00FF0A0000</span> (LPD_IOP_SLCR_SECURE)</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>LPD IOP System-level Control Registers (secure) (aka LPD_IOU_SECURE_SLCR)</td></tr>
+</table>
+<h2>LPD_IOP_SLCR_SECURE Module Register Summary</h2>
+<table>
+<tr valign=top><th width=20%>Register Name</th><th width=10%>Offset Address</th><th width=10%>Width</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=40%>Description</th></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_iop_slcr_secure___iop_axi_wprtcn_gem0.html")>IOP_AXI_WPRTCN_GEM0</a></td><td class="hex center">0x0000000000</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>AXI Write Protection Type Select for GEM0</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_iop_slcr_secure___iop_axi_rprtcn_gem0.html")>IOP_AXI_RPRTCN_GEM0</a></td><td class="hex center">0x0000000004</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>AXI Read Protection Type Select for GEM0</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_iop_slcr_secure___iop_axi_wprtcn_gem1.html")>IOP_AXI_WPRTCN_GEM1</a></td><td class="hex center">0x0000000010</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>AXI Write Protection Type Select for GEM1</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_iop_slcr_secure___iop_axi_rprtcn_gem1.html")>IOP_AXI_RPRTCN_GEM1</a></td><td class="hex center">0x0000000014</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>AXI Read Protection Type Select for GEM1</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_iop_slcr_secure___iop_axi_usb_2.html")>IOP_AXI_USB_2</a></td><td class="hex center">0x0000000020</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>USB2 Trustzone.This register is resetted by POR reset only.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_iop_slcr_secure___apb_ctrl.html")>APB_CTRL</a></td><td class="hex center">0x0000000040</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>APB Programming Interface Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_iop_slcr_secure___apb_isr.html")>APB_ISR</a></td><td class="hex center">0x0000000044</td><td class="center"> 1</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x00000000</td><td>APB Interrupt Status</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_iop_slcr_secure___apb_imr.html")>APB_IMR</a></td><td class="hex center">0x0000000048</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000001</td><td>APB Interrupt Mask</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_iop_slcr_secure___apb_ier.html")>APB_IER</a></td><td class="hex center">0x000000004C</td><td class="center"> 1</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>APB Interrupt Enable</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_iop_slcr_secure___apb_idr.html")>APB_IDR</a></td><td class="hex center">0x0000000050</td><td class="center"> 1</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>APB Interrupt Disable</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("lpd_iop_slcr_secure___tzprot.html")>TZProt</a></td><td class="hex center">0x000000007C</td><td class="center"> 1</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x00000000</td><td>Write protection for IOP AXI controller Access Registers</td></tr>
+</table>
+<p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

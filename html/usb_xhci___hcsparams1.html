@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<title>HCSPARAMS1 (USB_XHCI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___usb_xhci.html")>USB_XHCI Module</a> &gt; HCSPARAMS1 (USB_XHCI) Register</p><h1>HCSPARAMS1 (USB_XHCI) Register</h1>
+<h2>HCSPARAMS1 (USB_XHCI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>HCSPARAMS1</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000004</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FE200004</span> (USB2_XHCI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x01000440</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Structural Parameters 1</td></tr>
+</table>
+<p>For register definitions, refer to the xHCI specification.</p>
+<h2>HCSPARAMS1 (USB_XHCI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>MAXPORTS</td><td class="center">31:24</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Number of Ports (MaxPorts)<br/>Specifies the number of High-Speed USB Bus-Instances.</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">23:19</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved</td></tr>
+<tr valign=top><td>MAXINTRS</td><td class="center">18:8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x4</td><td>Number of Interrupters (MaxIntrs)<br/>Specifies the maximum number of interrupts supported</td></tr>
+<tr valign=top><td>MAXSLOTS</td><td class="center"> 7:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x40</td><td>Number of device slots (MaxSlots)<br/>Specifies the maximum number of devices supported.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

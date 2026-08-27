@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+<title>Flash_Cmd_Ctrl (OSPI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___ospi.html")>OSPI Module</a> &gt; Flash_Cmd_Ctrl (OSPI) Register</p><h1>Flash_Cmd_Ctrl (OSPI) Register</h1>
+<h2>Flash_Cmd_Ctrl (OSPI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Flash_Cmd_Ctrl</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000090</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1010090</span> (OSPI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Flash Command Control</td></tr>
+</table>
+<p>Alternate register name: flash_cmd_ctrl_reg</p>
+<h2>Flash_Cmd_Ctrl (OSPI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>cmd_opcode</td><td class="center">31:24</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Command Opcode: The command opcode field should be setup before triggering the command. For example, 0x20 maps to SubSector Erase. Writing to the execute field (bit 0) of this register launches the command. NOTE: Using this approach to issue commands to the device will make use of the instruction type of the device instruction configuration register.<br/>Note: Field name reference: cmd_opcode_fld</td></tr>
+<tr valign=top><td>enb_read_data</td><td class="center">23</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Read Data Enable: Set to 1 if the command specified in the command opcode field (bits 31:24) requires read data bytes to be received from the device.<br/>Note: Field name reference: enb_read_data_fld</td></tr>
+<tr valign=top><td>num_rd_data_bytes</td><td class="center">22:20</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Number of Read Data Bytes: Up to 8 data bytes may be read using this command. Set to 0 for 1 byte and 7 for 8 bytes.<br/>Note: Field name reference: num_rd_data_bytes_fld</td></tr>
+<tr valign=top><td>enb_comd_addr</td><td class="center">19</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Command Address Enable: Set to 1 if the command specified in bits 31:24 requires an address. This should be setup before triggering the command via writing a 1 to the execute field.<br/>Note: Field name reference: enb_comd_addr_fld</td></tr>
+<tr valign=top><td>enb_mode_bit</td><td class="center">18</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Mode Bit Enable: Set to 1 to ensure the mode bits as defined in the Mode Bit Configuration register are sent following the address bytes.<br/>Note: Field name reference: enb_mode_bit_fld</td></tr>
+<tr valign=top><td>num_addr_bytes</td><td class="center">17:16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Number of Address Bytes. Set to the number of address bytes required:<br/>00: 1 address byte<br/>01: 2 address bytes<br/>10: 3 address bytes<br/>11: 4 address bytes<br/>Note: Writing to this register triggers the Flash command.<br/>Note: The address is programmed in the Flash_Cmd_Addr register and must be programmed before triggering the Flash command.<br/>Note: Field name reference: num_addr_bytes_fld</td></tr>
+<tr valign=top><td>enb_write_data</td><td class="center">15</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Write Data Enable: Set to 1 if the command specified in the command opcode field requires write data bytes to be sent to the device.<br/>Note: Field name reference: enb_write_data_fld</td></tr>
+<tr valign=top><td>num_wr_data_bytes</td><td class="center">14:12</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Number of Write Data Bytes: Up to 8 Data bytes may be written using this command Set to 0 for 1 byte, 7 for 8 bytes.<br/>Note: Field name reference: num_wr_data_bytes_fld</td></tr>
+<tr valign=top><td>num_dummy_cycles</td><td class="center">11:7</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Number of Dummy cycles: Set to the number of dummy cycles required. This should be setup before triggering the command via the execute field of this register.<br/>Note: Field name reference: num_dummy_cycles_fld</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 6:3</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved<br/>Note: Field name reference: flash_cmd_ctrl_resv1_fld</td></tr>
+<tr valign=top><td>stig_mem_bank_en</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>STIG Memory Bank enable bit.<br/>Note: Field name reference: stig_mem_bank_en_fld</td></tr>
+<tr valign=top><td>cmd_exec_status</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Command execution in progress.<br/>Note: Field name reference: cmd_exec_status_fld</td></tr>
+<tr valign=top><td>cmd_exec</td><td class="center"> 0</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Execute the command.<br/>Note: Field name reference: cmd_exec_fld</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

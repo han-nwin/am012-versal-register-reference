@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+<head>
+<title>TIMEOUT_ISR (LPD_INT_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___lpd_int_csr.html")>LPD_INT_CSR Module</a> &gt; TIMEOUT_ISR (LPD_INT_CSR) Register</p><h1>TIMEOUT_ISR (LPD_INT_CSR) Register</h1>
+<h2>TIMEOUT_ISR (LPD_INT_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>TIMEOUT_ISR</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000000</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FE600000</span> (LPD_INT_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Register Module Programming Interface Error and Timeout Interrupts Status (ePorts)</td></tr>
+</table>
+<p>Timeout event interrupt for the switch connection to the APB and AXI programming interfaces listed. 0: no timeout event 1: timeout occurred Note: This is a sticky register that holds the value of the interrupt until cleared by a value of 1 (WTC). Note: This register also includes the address decode error interrupt. Alternate register name: IR_STATUS</p>
+<h2>TIMEOUT_ISR (LPD_INT_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>OCM_SW_AXI_XRAM</td><td class="center">31</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on data interface to Accelerator RAM (XRAM)<br/>Note: Field name reference: if_intlpd_ocm2_axi_T_mainTimeOut</td></tr>
+<tr valign=top><td>CPM_PS_APB_DPC</td><td class="center">30</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on register module for Display Port Controller<br/>Note: Field name reference: if_intlpd_hsdp_apb_T_mainTimeOut</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">29</td><td class="tooltip3rr grayback">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">28</td><td class="tooltip3rr grayback">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">27</td><td class="tooltip3rr grayback">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">26</td><td class="tooltip3rr grayback">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">25</td><td class="tooltip3rr grayback">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">24</td><td class="tooltip3rr grayback">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>LPD_APB_IPI</td><td class="center">23</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>IPI APB<br/>Note: Field name reference: LPD_IPI_APB_T_mainTimeOut</td></tr>
+<tr valign=top><td>LPD_AXI_RPU1</td><td class="center">22</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on configuration interface to RPU 1<br/>Note: Field name reference: if_intlpd_rpu1_axi_T_mainTimeOut</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">21</td><td class="tooltip3rr grayback">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">20</td><td class="tooltip3rr grayback">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">19</td><td class="tooltip3rr grayback">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">18</td><td class="tooltip3rr grayback">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>LPD_AXI_IOP</td><td class="center">17</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on data interface from LPD switch to LPD_IOP switch.<br/>Note: Field name reference: if_intlpd_intiou_axi_T_mainTimeOut</td></tr>
+<tr valign=top><td>LPD_AXI_NOC</td><td class="center">16</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on data interface from LPD_OCM switch to a NOC channel<br/>Note: Field name reference: if_ps_pmc_rpu_axi0_T_mainTimeOut</td></tr>
+<tr valign=top><td>CPM_PS_AXI_NOC</td><td class="center">15</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on data interface from the<br/>CPM_PS switch to a NOC channel.<br/>Note: Field name reference: if_ps_pmc_pcie_axi0_T_mainTimeOut</td></tr>
+<tr valign=top><td>LPD_AXI_PMC</td><td class="center">14</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on data interface from LPD switch to PMC switch<br/>Note: Field name reference: if_ps_pmc_axi0_T_mainTimeOut</td></tr>
+<tr valign=top><td>PS_AXI_CPM</td><td class="center">13</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on data interface for PS-CPM switch to the CPM interconnect<br/>Note: Field name reference: if_ps_cpm_pcie_axi_T_mainTimeOut</td></tr>
+<tr valign=top><td>LPD_AXI_CPM_CFG</td><td class="center">12</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on data interface for LPD switch to CPM4 APB switch<br/>Note: Field name reference: if_ps_cpm_cfg_axi_T_mainTimeOut</td></tr>
+<tr valign=top><td>LPD_AXI_RPU0</td><td class="center">10</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on configuration interface for RPU 0. See bit 22 for RPU1.<br/>Note: Field name reference: if_intlpd_rpu0_axi_T_mainTimeOut</td></tr>
+<tr valign=top><td>OCM_SW_AXI_OCM</td><td class="center"> 9</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on data interface for LPD_AXI_OCM<br/>Note: Field name reference: if_intlpd_ocm_axi_T_mainTimeOut</td></tr>
+<tr valign=top><td>CPM_PS_AXI_FPD</td><td class="center"> 8</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on<br/>data interface for CPM_PS_AXI_FPD<br/>Note: Field name reference: if_intlpd_intfpd_pcie_axi_T_mainTimeOut</td></tr>
+<tr valign=top><td>LPD_AXI_FPD</td><td class="center"> 7</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on data interface for LPD_AXI_FPD<br/>Note: Field name reference: if_intlpd_intfpd_axi_T_mainTimeOut</td></tr>
+<tr valign=top><td>LPD_APB_CPM_CSR</td><td class="center"> 6</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on register module for CPM4_CSR<br/>Note: Field name reference: if_intlpd_cpmpcsr_apb_T_mainTimeOut</td></tr>
+<tr valign=top><td>OCM_SW_AXI_PL</td><td class="center"> 5</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on data interface for LPD_AXI_PL<br/>Note: Field name reference: if_intlpd_afifslpd_axi_T_mainTimeOut</td></tr>
+<tr valign=top><td>LPD_APB_SYSTEM</td><td class="center"> 4</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on register modules: DPC APB, CRL APB, SLCR APB, SLCR SECURE<br/>Note: Field name reference: LPD_SLCR_CRL_APB_T_mainTimeOut</td></tr>
+<tr valign=top><td>LPD_APB_PROCESSOR</td><td class="center"> 3</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on register modules: RPU_DUAL_CSR, OCM_CSR, and XRAM_SLCR.<br/>Note: Field name reference: LPD_OCM_RPU_APB_T_mainTimeOut</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 2</td><td class="tooltip3rr grayback">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>LPD_APB_DMA_PLAXI</td><td class="center"> 1</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Timeout on register modules: PL_AXI_LPD and LPD_DMA_CH[0:7].<br/>Note: Field name reference: LPD_AFIFM_ADMA_APB_T_mainTimeOut</td></tr>
+<tr valign=top><td>APB_Error</td><td class="center"> 0</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>APB Address decode error on the register module LPD_INT_CSR<br/>Note: Field name reference: addr_decode_err</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

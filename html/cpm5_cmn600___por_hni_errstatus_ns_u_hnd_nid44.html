@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+<title>por_hni_errstatus_NS_u_hnd_nid44 (CPM5_CMN600) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_cmn600.html")>CPM5_CMN600 Module</a> &gt; por_hni_errstatus_NS_u_hnd_nid44 (CPM5_CMN600) Register</p><h1>por_hni_errstatus_NS_u_hnd_nid44 (CPM5_CMN600) Register</h1>
+<h2>por_hni_errstatus_NS_u_hnd_nid44 (CPM5_CMN600) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>por_hni_errstatus_NS_u_hnd_nid44</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000557110</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FC557110</span> (CPM5_CMN)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Functions as the non-secure error status register.</td></tr>
+</table>
+<p></p>
+<h2>por_hni_errstatus_NS_u_hnd_nid44 (CPM5_CMN600) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">63:32</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>AV</td><td class="center">31</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Address register valid; writes to this bit are ignored if any of the UE, DE, or CE bits are set to 1, and the highest priority are not cleared to 0 in the same write; write a 1 to clear 1b1: Address is valid; por_hni_erraddr_NS contains a physical address for that recorded error 1b0: Address is not valid</td></tr>
+<tr valign=top><td>V</td><td class="center">30</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Register valid; writes to this bit are ignored if any of the UE, DE, or CE bits are set to 1, and are not cleared to 0 in the same write; write a 1 to clear 1b1: At least one error recorded; register is valid 1b0: No errors recorded</td></tr>
+<tr valign=top><td>UE</td><td class="center">29</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Uncorrected errors; writes to this bit are ignored if the OF bit is set to 1, and is not cleared to 0 in the same write; write a 1 to clear 1b1: At least one error detected that is not corrected and is not deferred to a slave 1b0: No uncorrected errors detected</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">28</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>OF</td><td class="center">27</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Overflow; asserted when multiple errors of the highest priority type are detected; write a 1 to clear 1b1: More than one error detected 1b0: Only one error of the highest priority type detected as described by UE/DE/CE fields</td></tr>
+<tr valign=top><td>MV</td><td class="center">26</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>por_hni_errmisc_NS valid; writes to this bit are ignored if any of the UE, DE, or CE bits are set to 1, and the highest priority are not cleared to 0 in the same write; write a 1 to clear 1b1: Miscellaneous registers are valid 1b0: Miscellaneous registers are not valid</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">25</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>CE</td><td class="center">24</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Corrected errors; writes to this bit are ignored if the OF bit is set to 1, and is not cleared to 0 in the same write; write a 1 to clear 1b1: At least one transient corrected error recorded 1b0: No corrected errors recorded</td></tr>
+<tr valign=top><td>DE</td><td class="center">23</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Deferred errors; writes to this bit are ignored if the OF bit is set to 1, and is not cleared to 0 in the same write; write a 1 to clear 1b1: At least one error is not corrected and is deferred 1b0: No errors deferred</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">22:0</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

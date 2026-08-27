@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>FAR_SFR (CFRAME_REG) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cframe_reg.html")>CFRAME_REG Module</a> &gt; FAR_SFR (CFRAME_REG) Register</p><h1>FAR_SFR (CFRAME_REG) Register</h1>
+<h2>FAR_SFR (CFRAME_REG) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>FAR_SFR</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000020</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F12D0020</span> (CFRAME00_REG)<br/><span class="hex center">0x00F12D2020</span> (CFRAME01_REG)<br/><span class="hex center">0x00F12D4020</span> (CFRAME02_REG)<br/><span class="hex center">0x00F12D6020</span> (CFRAME03_REG)<br/><span class="hex center">0x00F12D8020</span> (CFRAME04_REG)<br/><span class="hex center">0x00F12DA020</span> (CFRAME05_REG)<br/><span class="hex center">0x00F12DC020</span> (CFRAME06_REG)<br/><span class="hex center">0x00F12DE020</span> (CFRAME07_REG)<br/><span class="hex center">0x00F12E0020</span> (CFRAME08_REG)<br/><span class="hex center">0x00F12E2020</span> (CFRAME09_REG)<br/><span class="hex center">0x00F12E4020</span> (CFRAME10_REG)<br/><span class="hex center">0x00F12E6020</span> (CFRAME11_REG)<br/><span class="hex center">0x00F12E8020</span> (CFRAME12_REG)<br/><span class="hex center">0x00F12EA020</span> (CFRAME13_REG)<br/><span class="hex center">0x00F12EC020</span> (CFRAME14_REG)<br/><span class="hex center">0x00F12EE020</span> (CFRAME_BCAST_REG)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>128</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">wo<span class="tooltiptext2rr">Write-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Single Frame Address Register</td></tr>
+</table>
+<p>This register is used only during read, the FRCNT is assumed to be one frame length. This register writes directly to FAR, so it is write only. (previously known as FAR_RFR).</p>
+<h2>FAR_SFR (CFRAME_REG) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">127:23</td><td class="tooltip3rr grayback">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>BLOCKTYPE</td><td class="center">22:20</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>BLOCKTYPE</td></tr>
+<tr valign=top><td>FRAME_ADDR</td><td class="center">19:0</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Selects a frame within a major column.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

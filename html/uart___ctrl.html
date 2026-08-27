@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+<title>CTRL (UART) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___uart.html")>UART Module</a> &gt; CTRL (UART) Register</p><h1>CTRL (UART) Register</h1>
+<h2>CTRL (UART) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>CTRL</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000030</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF000030</span> (UART0)<br/><span class="hex center">0x00FF010030</span> (UART1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000300</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Control Register</td></tr>
+</table>
+<p>Alternate register name: UARTCR</p>
+<h2>CTRL (UART) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:16</td><td class="tooltip3rr grayback">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved, do not modify, read as zero.</td></tr>
+<tr valign=top><td>CTSEn</td><td class="center">15</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>CTS hardware flow control enable. If this bit is set to 1, CTS hardware flow control is enabled. Data<br/>is only transmitted when the nUARTCTS signal is asserted.</td></tr>
+<tr valign=top><td>RTSEn</td><td class="center">14</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>RTS hardware flow control enable. If this bit is set to 1, RTS hardware flow control is enabled. Data<br/>is only requested when there is space in the receive FIFO for it to be received.</td></tr>
+<tr valign=top><td>Out2</td><td class="center">13</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This bit is the complement of the UART Out2 (nUARTOut2) modem status output. That is, when the<br/>bit is programmed to a 1, the output is 0. For DTE this can be used as Ring Indicator (RI).</td></tr>
+<tr valign=top><td>Out1</td><td class="center">12</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This bit is the complement of the UART Out1 (nUARTOut1) modem status output. That is, when the<br/>bit is programmed to a 1 the output is 0. For DTE this can be used as Data Carrier Detect (DCD).</td></tr>
+<tr valign=top><td>RTS</td><td class="center">11</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Request to send. This bit is the complement of the UART request to send, nUARTRTS, modem<br/>status output. That is, when the bit is programmed to a 1 then nUARTRTS is LOW.</td></tr>
+<tr valign=top><td>DTR</td><td class="center">10</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Data transmit ready. This bit is the complement of the UART data transmit ready, nUARTDTR,<br/>modem status output. That is, when the bit is programmed to a 1 then nUARTDTR is LOW.</td></tr>
+<tr valign=top><td>RXE</td><td class="center"> 9</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Receive enable. If this bit is set to 1, the receive section of the UART is enabled. Data reception<br/>occurs for either UART signals or SIR signals depending on the setting of the SIREN bit. When the<br/>UART is disabled in the middle of reception, it completes the current character before stopping.</td></tr>
+<tr valign=top><td>TXE</td><td class="center"> 8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Transmit enable. If this bit is set to 1, the transmit section of the UART is enabled. Data transmission<br/>occurs for either UART signals, or SIR signals depending on the setting of the SIREN bit. When the<br/>UART is disabled in the middle of transmission, it completes the current character before stopping.</td></tr>
+<tr valign=top><td>LBE</td><td class="center"> 7</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Loopback enable. If this bit is set to 1 and the SIREN bit is set to 1 and the SIRTEST bit in the Test<br/>Control Register, UARTTCR on page 4-5 is set to 1, then the nSIROUT path is inverted, and fed<br/>through to the SIRIN path. The SIRTEST bit in the test register must be set to 1 to override the<br/>normal half-duplex SIR operation. This must be the requirement for accessing the test registers<br/>during normal operation, and SIRTEST must be cleared to 0 when loopback testing is finished. This<br/>feature reduces the amount of external coupling required during system test.<br/>If this bit is set to 1, and the SIRTEST bit is set to 0, the UARTTXD path is fed through to the<br/>UARTRXD path.<br/>In either SIR mode or UART mode, when this bit is set, the modem outputs are also fed through to<br/>the modem inputs.<br/>This bit is cleared to 0 on reset, to disable loopback.</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 6:1</td><td class="tooltip3rr grayback">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved, do not modify, read as zero.</td></tr>
+<tr valign=top><td>UARTEN</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>UART enable:<br/>0 = UART is disabled. If the UART is disabled in the middle of transmission or reception, it<br/>completes the current character before stopping.<br/>1 = the UART is enabled. Data transmission and reception occurs for either UART signals or SIR<br/>signals depending on the setting of the SIREN bit.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

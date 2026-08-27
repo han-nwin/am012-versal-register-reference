@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<title>intcpm_addrremap (CPM4_INT_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm4_int_csr.html")>CPM4_INT_CSR Module</a> &gt; intcpm_addrremap (CPM4_INT_CSR) Register</p><h1>intcpm_addrremap (CPM4_INT_CSR) Register</h1>
+<h2>intcpm_addrremap (CPM4_INT_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>intcpm_addrremap</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000080000</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCBC0000</span> (CPM4_INT_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000016</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>These registers control the Isolation and Reset of NIUs corresponding to CPM to PCIe Address Re-map interface</td></tr>
+</table>
+<p></p>
+<h2>intcpm_addrremap (CPM4_INT_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:5</td><td class="tooltip3rr grayback">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>raw_rst_n</td><td class="center"> 4</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>0: reset the NIU corresponding to the ePort<br/>1: reset is released<br/>Note: Ensure that when the reset is asserted, the respective destination(s) also get reset to ensure error free flow once reset gets released.</td></tr>
+<tr valign=top><td>power_idlereq</td><td class="center"> 3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>0: no effect<br/>1: initiate a ePort isolation request</td></tr>
+<tr valign=top><td>power_idleack</td><td class="center"> 2</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>0: idle request has not been detected<br/>1: idle request has been detected<br/>Note: An NIU reset needs to be enabled to clear this bit.</td></tr>
+<tr valign=top><td>power_idle</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>0: destination(s) have not been isolated<br/>1: destination(s) have been isolated<br/>Note: Reset needs to be asserted to clear this bit.</td></tr>
+<tr valign=top><td>mainexten</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>ePort Timeout counter control:<br/>0: disable counting (ePort will not time out for an incomplete transaction)<br/>1 enables to start counting 2K clock cycles (4k edges) before reporting a timeout interrupt</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

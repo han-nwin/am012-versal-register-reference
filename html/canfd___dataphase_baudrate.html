@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>DataPhase_BaudRate (CANFD) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___canfd.html")>CANFD Module</a> &gt; DataPhase_BaudRate (CANFD) Register</p><h1>DataPhase_BaudRate (CANFD) Register</h1>
+<h2>DataPhase_BaudRate (CANFD) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>DataPhase_BaudRate</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000088</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF060088</span> (CANFD0)<br/><span class="hex center">0x00FF070088</span> (CANFD1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>17</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Data Phase Baud Rate Prescaler</td></tr>
+</table>
+<p>The following boundary conditions are imposed on sum of measured loop delay and TDC Offset: Measured loop delay + TDCOFF < 3 bit times in the data phase Ensure that the boundary condition is respected while programming Offset and data phase bit rate. In case this sum exceeds 127 CAN clock periods, the maximum value of 127 CAN clock periods is used by core for transmitter delay compensation. NOTE: If loop delay is < 1 data phase bit time, then TDC/SSP method is not needed. Software Driver name: XCANFD_F_BRPR Alternate register name: Data_Phase_Baud_Rate_Prescaler_Register</p>
+<h2>DataPhase_BaudRate (CANFD) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>TDC</td><td class="center">16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Transmitter Delay Compensation (TDC) Enable<br/>1 = enables TDC function as specified in the CAN FD standard<br/>0 = TDC is disabled<br/>This bit can be written only when CEN bit in SRR is 0.</td></tr>
+<tr valign=top><td>TDCOFF</td><td class="center">13:8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Transmitter Delay Compensation Offset<br/>This offset is specified in CAN clock cycles and is added to the measured transmitter delay to place the Secondary Sample Point (SSP) at appropriate position (for example, set this to half data bit time in terms of CAN clock cycles to place SSP in the middle of the data bit).<br/>This bit can be written only when CEN bit in SRR is 0.</td></tr>
+<tr valign=top><td>DP</td><td class="center"> 7:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Data Phase Baud Rate Prescaler<br/>These bits indicate the prescaler value for Data Bit Timing as specified in the CAN FD standard.<br/>The actual value is one more than the value written to the register.<br/>This bit can be written only when CEN bit in SRR is 0.<br/>Note: Field name reference: DP_BRP</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

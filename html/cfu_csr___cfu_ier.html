@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+<title>CFU_IER (CFU_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cfu_csr.html")>CFU_CSR Module</a> &gt; CFU_IER (CFU_CSR) Register</p><h1>CFU_IER (CFU_CSR) Register</h1>
+<h2>CFU_IER (CFU_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>CFU_IER</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000008</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F12B0008</span> (CFU_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Interrupt Enable Register. A write of to this location will unmask the interrupt. (IMR: 0)</td></tr>
+</table>
+<p></p>
+<h2>CFU_IER (CFU_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:10</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved for future use</td></tr>
+<tr valign=top><td>usr_gts_event</td><td class="center"> 9</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>IER for fabric GTS event. GTS tri-state all PL HDIO</td></tr>
+<tr valign=top><td>usr_gsr_event</td><td class="center"> 8</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>IER for fabric GSR event. GSR clear entire fabric user visible state</td></tr>
+<tr valign=top><td>slverr</td><td class="center"> 7</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>IER for APB slverr. (out of range address)</td></tr>
+<tr valign=top><td>decomp_error</td><td class="center"> 6</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>IER for decompression errors. At decompress rising edge, CFU AXI wfifo is not empty. While decompress=1, there is unexpected AXI read or none-stream AXI write, at decompress falling edge, there is residue inside decompression engine.</td></tr>
+<tr valign=top><td>bad_cfi_packet</td><td class="center"> 5</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>IER for bad CFI packet from stream keyhole aperture, or r/w to reserved space, or write to FDRO space, or read to SFR space, or read to stream space, read CFRAME reg in the middle of FDRI, or none-stream and none-FDRI access in the middle of FDRI.</td></tr>
+<tr valign=top><td>axi_align_error</td><td class="center"> 4</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>IER for axi alignment error (x32 expect word addr 0, 1, 2, 3.<br/>x64 expect dword address 0, 1)</td></tr>
+<tr valign=top><td>cfi_row_error</td><td class="center"> 3</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>IER for accessing out of range row</td></tr>
+<tr valign=top><td>crc32_error</td><td class="center"> 2</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>IER for bitstream crc32 error</td></tr>
+<tr valign=top><td>crc8_error</td><td class="center"> 1</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>IER for bitstream packet header crc8 error</td></tr>
+<tr valign=top><td>seu_endofcalib</td><td class="center"> 0</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>IER for seu_endofcalib. This is AND of all cframe seu_endofcalib, may used by Safety</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

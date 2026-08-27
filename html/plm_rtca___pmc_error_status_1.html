@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+<title>PMC_ERROR_STATUS_1 (PLM_RTCA) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___plm_rtca.html")>PLM_RTCA Module</a> &gt; PMC_ERROR_STATUS_1 (PLM_RTCA) Register</p><h1>PMC_ERROR_STATUS_1 (PLM_RTCA) Register</h1>
+<h2>PMC_ERROR_STATUS_1 (PLM_RTCA) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>PMC_ERROR_STATUS_1</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000154</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F2014154</span> (PLM_RTCA)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Value of PMC_ERR1_STATUS stored before status is cleared.</td></tr>
+</table>
+<p></p>
+<h2>PMC_ERROR_STATUS_1 (PLM_RTCA) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>SSIT_ERR5</td><td class="center">31</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>SSIT Error from Slave SLR3. (Only used in Master SLR)</td></tr>
+<tr valign=top><td>SSIT_ERR4</td><td class="center">30</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>SSIT Error from Slave SLR2. (Only used in Master SLR)</td></tr>
+<tr valign=top><td>SSIT_ERR3</td><td class="center">29</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>SSIT Error from Slave SLR1. (Only used in Master SLR)</td></tr>
+<tr valign=top><td>NPI_ROOT</td><td class="center">28</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>NPI Root Error.</td></tr>
+<tr valign=top><td>PL3</td><td class="center">27</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>User defined PL generic error.</td></tr>
+<tr valign=top><td>PL2</td><td class="center">26</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>User defined PL generic error.</td></tr>
+<tr valign=top><td>PL1</td><td class="center">25</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>User defined PL generic error.</td></tr>
+<tr valign=top><td>PL0</td><td class="center">24</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>User defined PL generic error.</td></tr>
+<tr valign=top><td>PL_SMON_NCR</td><td class="center">23</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Sysmon Non-Correctable Error.</td></tr>
+<tr valign=top><td>PL_SMON_CR</td><td class="center">22</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Sysmon Correctable Error.</td></tr>
+<tr valign=top><td>GT_NCR</td><td class="center">21</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>GT Non-Correctable Error.</td></tr>
+<tr valign=top><td>GT_CR</td><td class="center">20</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>GT Correctable Error.</td></tr>
+<tr valign=top><td>DDRMC_MC_NCR</td><td class="center">19</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>DDRMC MC Non-Correctable ECC Error.</td></tr>
+<tr valign=top><td>DDRMC_MC_CR</td><td class="center">18</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>DDRMC MC Correctable ECC Error.</td></tr>
+<tr valign=top><td>AIE_NCR</td><td class="center">17</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>AI Engine Non-Correctable Error.</td></tr>
+<tr valign=top><td>AIE_CR</td><td class="center">16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>AI Engine Correctable Error.</td></tr>
+<tr valign=top><td>MMCM</td><td class="center">15</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>MMCM Lock Error.</td></tr>
+<tr valign=top><td>NOC_USER</td><td class="center">14</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>NoC User Error.</td></tr>
+<tr valign=top><td>NOC_TYPE1_NCR</td><td class="center">13</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>NoC Type1 Non-Correctable Error.</td></tr>
+<tr valign=top><td>NOC_TYPE1_CR</td><td class="center">12</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>NoC Type1 Correctable Error.</td></tr>
+<tr valign=top><td>DDRMC_MB_NCR</td><td class="center">11</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>DDRMC MB Non-Correctable ECC Error.</td></tr>
+<tr valign=top><td>DDRMC_MB_CR</td><td class="center">10</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>DDRMC MB Correctable ECC Error.</td></tr>
+<tr valign=top><td>PSM_NCR</td><td class="center"> 9</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>OR of the PSM system error registers for un-correctable errors.</td></tr>
+<tr valign=top><td>PSM_CR</td><td class="center"> 8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>OR of the PSM system error registers for correctable errors.</td></tr>
+<tr valign=top><td>CFRAME</td><td class="center"> 7</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>CFRAME Error.</td></tr>
+<tr valign=top><td>CFU</td><td class="center"> 6</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>CFU Error.</td></tr>
+<tr valign=top><td>GSW_NCR</td><td class="center"> 5</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>General Software Non-Correctable Error. (Set by any processors after Boot)</td></tr>
+<tr valign=top><td>GSW_CR</td><td class="center"> 4</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>General Software Correctable Error. (Set by any processors after Boot)</td></tr>
+<tr valign=top><td>FW_NCR</td><td class="center"> 3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>PMC Firmware Boot Non-Correctable Error. (Set by PLM during firmware execution during Boot)</td></tr>
+<tr valign=top><td>FW_CR</td><td class="center"> 2</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>PMC Firmware Boot Correctable Error. (Set by PLM during firmware execution during Boot)</td></tr>
+<tr valign=top><td>BOOT_NCR</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>PMC Boot Non-Correctable Error. (Set by ROM code during ROM execution during Boot)</td></tr>
+<tr valign=top><td>BOOT_CR</td><td class="center"> 0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>PMC Boot Correctable Error. (Set by ROM code during ROM execution during Boot)</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

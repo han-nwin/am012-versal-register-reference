@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<title>MISC_CNTRL (PSM_LOCAL) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___psm_local.html")>PSM_LOCAL Module</a> &gt; MISC_CNTRL (PSM_LOCAL) Register</p><h1>MISC_CNTRL (PSM_LOCAL) Register</h1>
+<h2>MISC_CNTRL (PSM_LOCAL) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>MISC_CNTRL</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000804</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FFC88804</span> (PSM_LOCAL)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x7C000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Misc control register</td></tr>
+</table>
+<p></p>
+<h2>MISC_CNTRL (PSM_LOCAL) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>CPM5_LPD</td><td class="center">30</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Enables Isolation of the CPM5-LPD interface signals except the ones that are controlled by CPM_LPD_DFX bit (1=Isolated)</td></tr>
+<tr valign=top><td>CPM5_GT_DFX</td><td class="center">29</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Enables Isolation of the CPM5-GT Interface that includes some Clock, Resets and Controls that may have to be unisolated while the rest of the interface stays in isolation. This one must be in non-isolation mode when the non-dfx version of this signal is also in non-isolation mode.<br/>(1=Isolated)</td></tr>
+<tr valign=top><td>CPM5_GT</td><td class="center">28</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Enables Isolation of the CPM5-GT interface signals except the ones that are controlled by CPM_GT_DFX bit (1=Isolated)</td></tr>
+<tr valign=top><td>CPM5_PL_DFX</td><td class="center">27</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Enables Isolation of the CPM5-PL Interface that includes some Clock, Resets and Controls that may have to be unisolated while the rest of the interface stays in isolation. This one must be in non-isolation mode when the non-dfx version of this signal is also in non-isolation mode.<br/>(1=Isolated)</td></tr>
+<tr valign=top><td>CPM5_PL</td><td class="center">26</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Enables Isolation of the CPM5-PL interface signals except the ones that are controlled by CPM_PL_DFX bit (1=Isolated)</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

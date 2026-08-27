@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+<title>PCSR_PCR (XRAM_SLCR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___xram_slcr.html")>XRAM_SLCR Module</a> &gt; PCSR_PCR (XRAM_SLCR) Register</p><h1>PCSR_PCR (XRAM_SLCR) Register</h1>
+<h2>PCSR_PCR (XRAM_SLCR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>PCSR_PCR</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000004</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF950004</span> (XRAM_SLCR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x0000003C</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Programming control register for XRAM PCSR</td></tr>
+</table>
+<p>Programming any field in this register needs the corresponding fields PCSR_MASK bit to be set to 1</p>
+<h2>PCSR_PCR (XRAM_SLCR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>MEM_CLEAR_TRIGGER_3_to_1</td><td class="center">31:29</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This register is meaningful only when the register, MEM_CLR_UNISON is set to 0. If MEM_CLR_UNISON is set to 0, the memory groups 3 to 1 are controlled using this register.<br/>Following is the mapping:<br/>MEM_CLEAR_TRIGGER_3_to_1[3] - Setting a value of 1 triggers memory clear on mem group 3<br/>MEM_CLEAR_TRIGGER_3_to_1[2] - Setting a value of 1 triggers memory clear on mem group 2<br/>MEM_CLEAR_TRIGGER_3_to_1[1] - Setting a value of 1 triggers memory clear on mem group 1<br/>Please see the MEM_CLEAR_TRIGGER_0 field for controlling the mem group 0</td></tr>
+<tr valign=top><td>BISR_CLR</td><td class="center">28</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Program this register with a value of 1 clears BISR_TEST_DATA</td></tr>
+<tr valign=top><td>BISR_TRIGGER</td><td class="center">27</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Program this register with a value of 1<br/>triggers the memory repair function of the Tessent MBIST controller. This register should only be set after the repair data has been written to the BISR_CACHE_DATA register(s).</td></tr>
+<tr valign=top><td>SLVERREN</td><td class="center">19</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Program this register with a value of 1 to enable slave error generation during address decode failure.<br/>0: SLVERR is disabled. For the requested address: Writes are ignored. Read returns 0.<br/>1: SLVERR is enabled. For the requested address, SLVERR is asserted. Writes are ignored and read returns 0.</td></tr>
+<tr valign=top><td>MEM_CLEAR_TRIGGER_0</td><td class="center">18</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Program this register with a value of 1 to trigger the MBIST clear operation. If the register, MEM_CLR_UNISON is set to 1, this will serve as a single trigger to clear all the memory groups. If MEM_CLR_UNISON is set to 0, this will serve as a trigger to the memory group 0 and the remaining 3 groups are controlled by MEM_CLEAR_TRIGGER_3_to_1</td></tr>
+<tr valign=top><td>FABRICEN</td><td class="center"> 9</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This field controls the isolation of the PL interface. All inputs from fabric are enabled when this is programmed to a value of 1 and disabled/isolated when it is 0.</td></tr>
+<tr valign=top><td>ODISABLE</td><td class="center"> 5:2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0xF</td><td>This field is used to disable any PL AXI interface of interest. Programming a value of 1 disables the inteface. Below is the mapping of the bits.<br/>[0]: Disables the PL AXI0 interface<br/>[1]: Disables the PL AXI1 interface<br/>[2]: Disables the PL AXI2 interface<br/>[3]: Disables the PL AXI Lite interface</td></tr>
+<tr valign=top><td>PCOMPLETE</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Normal user-mode operation post-configuration when this is programmed to a value of 1. Configuration is pending when this is 0.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

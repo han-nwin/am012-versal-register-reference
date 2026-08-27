@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+<title>FPD_SLCR_SECURE Module</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> > FPD_SLCR_SECURE Module</p><h1>FPD_SLCR_SECURE Module</h1>
+<h2>FPD_SLCR_SECURE Module Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Module Type</th><td width=80% class=noborder>FPD_SLCR_SECURE Module</td></tr>
+<tr valign=top><th width=20% class=sumparam>Modules of this Type</th><td width=80% class=noborder>FPD_SLCR_SECURE</td></tr>
+<tr valign=top><th class=sumparam>Base Addresses</th><td class=noborder>
+<span class="hex center">0x00FD690000</span> (FPD_SLCR_SECURE)</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>FPD System Control Registers (secure)</td></tr>
+</table>
+<h2>FPD_SLCR_SECURE Module Register Summary</h2>
+<table>
+<tr valign=top><th width=20%>Register Name</th><th width=10%>Offset Address</th><th width=10%>Width</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=40%>Description</th></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___apb_ctrl.html")>APB_CTRL</a></td><td class="hex center">0x0000000004</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>General control register for the FP Domain SLCR</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___apb_isr.html")>APB_ISR</a></td><td class="hex center">0x0000000008</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Interrupt Status Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___apb_imr.html")>APB_IMR</a></td><td class="hex center">0x000000000C</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000001</td><td>Interrupt Mask Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___apb_ier.html")>APB_IER</a></td><td class="hex center">0x0000000010</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Interrupt Enable Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___apb_idr.html")>APB_IDR</a></td><td class="hex center">0x0000000014</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Interrupt Disable Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___itr.html")>itr</a></td><td class="hex center">0x0000000018</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Interrupt Trigger Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___apu_dual_tz.html")>APU_DUAL_TZ</a></td><td class="hex center">0x0000000104</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000001</td><td>Security Setting for APU_DUAL_CSR APB Programming Interface</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___fpd_xmpu_tz.html")>FPD_XMPU_TZ</a></td><td class="hex center">0x0000000108</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000001</td><td>Security Setting for FPD_XMPU Programming Interface</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___fpd_slcr_tz.html")>FPD_SLCR_TZ</a></td><td class="hex center">0x000000010C</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000001</td><td>Security Setting for FPD_SLCR Programming Interface</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___crf_tz.html")>CRF_TZ</a></td><td class="hex center">0x0000000110</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000001</td><td>Security Setting for CRF Programming Interface</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___pl_axi_fpd_tz.html")>PL_AXI_FPD_TZ</a></td><td class="hex center">0x0000000114</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000001</td><td>Security Setting for PL_AXI_FPD Interface Transactions</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___pl_acelite_fpd_tz.html")>PL_ACELITE_FPD_TZ</a></td><td class="hex center">0x0000000118</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000001</td><td>Security Setting for PL_ACELITE_FPD Interface Transactions</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___fpd_cci_tz.html")>FPD_CCI_TZ</a></td><td class="hex center">0x000000011C</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000001</td><td>Security Setting for FPD_CCI Programming Interface</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___fpd_smmu_tz.html")>FPD_SMMU_TZ</a></td><td class="hex center">0x0000000120</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000001</td><td>Security Setting for FPD_SMMU Programming Interface</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_slcr_secure___wprot.html")>WProt</a></td><td class="hex center">0x0000000FF8</td><td class="center"> 1</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x00000000</td><td>Write Protection Enable for TZ Registers</td></tr>
+</table>
+<p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

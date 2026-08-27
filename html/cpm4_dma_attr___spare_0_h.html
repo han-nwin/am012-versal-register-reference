@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>Spare_0_H (CPM4_DMA_ATTR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm4_dma_attr.html")>CPM4_DMA_ATTR Module</a> &gt; Spare_0_H (CPM4_DMA_ATTR) Register</p><h1>Spare_0_H (CPM4_DMA_ATTR) Register</h1>
+<h2>Spare_0_H (CPM4_DMA_ATTR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Spare_0_H</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000074</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCA70074</span> (CPM4_DMA_ATTR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Reserved spare register field for future use. This field provides the upper bits of a spare register space and does not have any defined functional behavior in the current design.</td></tr>
+</table>
+<p>This register should only be written to during reset of the PCIe block Alternate register name: attr_dma_spare_0_h</p>
+<h2>Spare_0_H (CPM4_DMA_ATTR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>attr</td><td class="center">31:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Bits,Field,Recommended setting,Description<br/>[31:26],system_id[5:0],6h0,System ID csr.<br/>Value that will be read from the dma global system_id register if the system_id_ovr attribute bit is set. System ID csr[15:6] defined in next attr_dma_spare_1_l register.<br/>[25],Reserved,1h0,Reserved<br/>[24],pasid_en,1h0,Enable PASID for DMA<br/>[23:16],Reserved,8h0,Reserved<br/>[15],xdma_byp_eng_flr_done,Mode,QDMA set to 0x1.<br/>XDMA: set to 0x0.<br/>Ignores XDMA engines for flr_done.<br/>[14],Reserved,1h0,Reserved<br/>[13],mdma_sw_ctxt_clr_all,1b1,""QDMA only.<br/>If set,<br/>Clear the descriptor hardware context and credit context ctxt when the descriptor software context is cleared.""[12:9],xdma_c2h_axi_wr_cache[3:0],4h0,XDMA only. Specifies the awcache[3:0] for C2H3 writebacks to AXI MM.<br/>[8:5],xdma_c2h_axi_wr_cache[3:0],4h0,XDMA only. Specifies the awcache[3:0] for C2H2 writebacks to AXI MM.<br/>[4:1],xdma_c2h_axi_wr_cache[3:0],4h0,XDMA only. Specifies the awcache[3:0] for C2H1 writebacks to AXI MM.<br/>[0],xdma_c2h_axi_wr_cache[3],1h0,XDMA only. Specifies the awcache[3] for C2H0 writebacks to AXI MM. Awcache[2:0] is defined in attr_dma_spare_0_l attribute register.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

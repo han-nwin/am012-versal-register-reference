@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>Transfer_Size (PMC_I2C) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___pmc_i2c.html")>PMC_I2C Module</a> &gt; Transfer_Size (PMC_I2C) Register</p><h1>Transfer_Size (PMC_I2C) Register</h1>
+<h2>Transfer_Size (PMC_I2C) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Transfer_Size</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000014</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1000014</span> (PMC_I2C)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder> 8</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Transfer Size</td></tr>
+</table>
+<p>Number of Data Bytes Transferred. The register meaning depends on the operating mode. [MS] [RW] bits: Master transmitter mode: number of data bytes still not transmitted minus one. Master receiver mode: number of data bytes that are still expected to be received. Slave transmitter mode: number of bytes remaining in the FIFO after the master terminates the transfer. Slave receiver mode: number of valid data bytes in the FIFO. Note: This register is cleared by the [CLR_FIFO] bit in the control register. Alternate register name: Transfer_size_reg0</p>
+<h2>Transfer_Size (PMC_I2C) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>Transfer_Size</td><td class="center"> 7:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Number of Bytes transferred:<br/>Range is 0 to FFh (0 to 255 bytes)</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

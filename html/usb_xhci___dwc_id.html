@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>DWC_ID (USB_XHCI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___usb_xhci.html")>USB_XHCI Module</a> &gt; DWC_ID (USB_XHCI) Register</p><h1>DWC_ID (USB_XHCI) Register</h1>
+<h2>DWC_ID (USB_XHCI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>DWC_ID</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000C120</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FE20C120</span> (USB2_XHCI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x5533330A</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Global DWC USB3 controller identification register.</td></tr>
+</table>
+<p>This is a read-only register that contains the release number of the core.</p>
+<h2>DWC_ID (USB_XHCI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>ctrl</td><td class="center">31:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x5533330A</td><td>DWC USB3 controller identification register.<br/>- DWC[31:16] indicates Core Identification Number. 0x5533 is ASCII for U3 (DWC_usb3).<br/>- DWC[15:0] indicates the release number. Current Release is 3.30a.<br/>Software uses this register to configure release-specific features in the driver.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

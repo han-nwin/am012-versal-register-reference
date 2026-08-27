@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>TxEvent_FIFO_Status (CANFD) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___canfd.html")>CANFD Module</a> &gt; TxEvent_FIFO_Status (CANFD) Register</p><h1>TxEvent_FIFO_Status (CANFD) Register</h1>
+<h2>TxEvent_FIFO_Status (CANFD) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>TxEvent_FIFO_Status</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x00000000A0</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF0600A0</span> (CANFD0)<br/><span class="hex center">0x00FF0700A0</span> (CANFD1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>14</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Tx Event Buffer Status</td></tr>
+</table>
+<p>Alternate register name: TX_Event_FIFO_Status_Register</p>
+<h2>TxEvent_FIFO_Status (CANFD) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>FL</td><td class="center">13:8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Fill Level (0-32). Number of stored message in TX Event FIFO starting from [TXE_RI] bit in this register.<br/>For example, if [RXE_FL] = 5 and [TXE_RI] = 3 then the TX Event FIFO has five messages starting from Read Index 3 (Start address 0x2018).<br/>Note: [TXE_FL] is maintained if SW_Reset [CEN] bit is cleared.<br/>Note: [TXE_FL] gets reset to 0 if soft or hard reset is asserted.<br/>Software Driver name: FL</td></tr>
+<tr valign=top><td>IRI</td><td class="center"> 7</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Increment Read Index by 1. With each software write setting this bit as 1, the controller increments Read index [RI] by 1 and updates the fill level; decrements by 1.<br/>If FILL level is 0, setting this bit has no effect.<br/>Note: The FILL level might remain unchanged when [IRI] is written if the controller is just finishing a successful transmission and incrementing internal write index.<br/>Note: This bit always read as 0.<br/>Software Driver name: IRI</td></tr>
+<tr valign=top><td>RI</td><td class="center"> 4:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Read Index. Range is 0 to 31d.<br/>Each time [IRI] bit is set = 1, the controller increments [RI] by 1 (provided FILL level is not 0) and maintains it for software to access next available Message. Next Message start location is defined by [RI]:<br/>0: start location is 0x2000<br/>1: start location is 0x2008<br/>etc<br/>1F: start location is 0x20F8<br/>Note: [RI] value is maintained when [CEN] bit is cleared = 0.<br/>Note: [RI] gets reset to 0 if a software or POR reset is asserted.<br/>Software Driver name: RI</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

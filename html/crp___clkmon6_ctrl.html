@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+<title>CLKMON6_CTRL (CRP) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___crp.html")>CRP Module</a> &gt; CLKMON6_CTRL (CRP) Register</p><h1>CLKMON6_CTRL (CRP) Register</h1>
+<h2>CLKMON6_CTRL (CRP) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>CLKMON6_CTRL</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x00000002CC</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F12602CC</span> (CRP)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>11</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000400</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>ClkMon Control, Channel 6</td></tr>
+</table>
+<p>Select the base clock using [BaseClk_Sel]. Select the clock to monitor using the [Mon_Sel]. Enable the clock monitor with [Enable] and set either [Start_Continuous] or [Start_Single] = 1. Alternate register name: CHKR6_CTRL</p>
+<h2>CLKMON6_CTRL (CRP) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>Idle_State</td><td class="center">10</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>ClkMon state:<br/>0: active<br/>1: idle<br/>Note: Read this bit when both start bits are = 0.</td></tr>
+<tr valign=top><td>Start_Single</td><td class="center"> 9</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Trigger ClkMon to monitor the selected clock once:<br/>0: disabled<br/>1: trigger one monitoring event<br/>Note: This bit is self-clearing.</td></tr>
+<tr valign=top><td>Start_Continuous</td><td class="center"> 8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Trigger ClkMon to repeatedly monitor the selected clock:<br/>0: disable; stop continous clock monitoring<br/>1: enable continous clock monitoring</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 7</td><td class="tooltip3rr grayback">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>BaseClk_Sel</td><td class="center"> 6</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Select the base clock source:<br/>0: REF_CLK pin<br/>1: PMC_IRO_CLK<br/>Note: Field name reference: clkb_mux_ctrl</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 5</td><td class="tooltip3rr grayback">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>Mon_Sel</td><td class="center"> 4:1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Select the clock to monitor:<br/>LPD Clocks:<br/>0000: RPU_REF_CLK<br/>0001: LPD_TOPSW_CLK<br/>0010: LPD_LSBUS_CLK<br/>0011: LPD_SWDT_REF_CLK<br/>0100: LPD_DMA_REF_CLK<br/>0101: PSM_REF_CLK<br/>FPD Clocks:<br/>0110: APU0_REF_CLK (divided by 4)<br/>0111: APU1_REF_CLK (divided by 4)<br/>1000: FPD_TOPSW_CLK<br/>1001: FPD_LSBUS_CLK<br/>1010: FPD_SWDT_CLK<br/>PMC Clocks:<br/>1011: PMC_IRO_CLK<br/>1100: PMC_LSBUS_CLK<br/>1101: NOC_REF_CLK (divided by 4)<br/>1110: NPI_REF_CLK<br/>1111: REF_CLK pin<br/>Note: Field name reference: clka_mux_ctrl</td></tr>
+<tr valign=top><td>Enable</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>ClkMon enable:<br/>0: disable<br/>1: enable</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

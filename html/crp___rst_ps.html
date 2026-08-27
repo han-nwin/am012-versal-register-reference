@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+<title>RST_PS (CRP) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___crp.html")>CRP Module</a> &gt; RST_PS (CRP) Register</p><h1>RST_PS (CRP) Register</h1>
+<h2>RST_PS (CRP) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>RST_PS</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000031C</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F126031C</span> (CRP)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder> 8</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000046</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>PMC, PS, and PL Subsystem Resets</td></tr>
+</table>
+<p></p>
+<h2>RST_PS (CRP) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>PMC_POR</td><td class="center"> 7</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Internal POR control:<br/>0: de-assert reset<br/>1: assert reset<br/>Note: This bit resets the PMC and, thus, the entire device with an internal POR.<br/>Note: When this reset bit is written with a 1, this register will get cleared to 0 by the Internal POR. Anytime software reads this bit, it will be 0.<br/>Note: This bit is only reset during an internal or external POR.</td></tr>
+<tr valign=top><td>PS_POR</td><td class="center"> 6</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Causes a POR reset to the PS. This must be deasserted prior to [PS_SRST].<br/>Note: This bit is only reset during a POR.</td></tr>
+<tr valign=top><td>PL_POR</td><td class="center"> 5</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This register will cause a POR reset to the PL. It will restart the init sequence to the PL which must complete before the PL is ready to be configured. The register PMC.PMC_GLOBAL.PL_STATUS will show if both conditions are being met. (This bit is only reset during a POR)</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 4</td><td class="tooltip3rr grayback">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center grayback">0x0</td><td class=grayback>RESERVED</td></tr>
+<tr valign=top><td>PMC_SRST</td><td class="center"> 3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Cause a PMC sytem reset. Once the reset is asserted, this register will get cleared and the next time software can read it, it will be back to 0</td></tr>
+<tr valign=top><td>PS_SRST</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Cause a PS SRST (Must be released in a different APB write then the PS_POR. It must also be done after PS_POR)</td></tr>
+<tr valign=top><td>PL_SRST</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Skips init sequence and does not requires house cleaning. Resets CFU and PL, all global signals to the PL will be asserted and PL will need to be reconfigured.</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 0</td><td class="tooltip3rr grayback">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center grayback">0x0</td><td class=grayback>RESERVED</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

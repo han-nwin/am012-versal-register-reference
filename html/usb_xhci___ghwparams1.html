@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+<title>GHWPARAMS1 (USB_XHCI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___usb_xhci.html")>USB_XHCI Module</a> &gt; GHWPARAMS1 (USB_XHCI) Register</p><h1>GHWPARAMS1 (USB_XHCI) Register</h1>
+<h2>GHWPARAMS1 (USB_XHCI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>GHWPARAMS1</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000C144</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FE20C144</span> (USB2_XHCI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x0222493B</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Global Hardware Parameters Reg 1</td></tr>
+</table>
+<p>Hardware details of the controller; read-only register.</p>
+<h2>GHWPARAMS1 (USB_XHCI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>ghwparams1_31</td><td class="center">31</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Doesn't provide xHCI Debug Capability</td></tr>
+<tr valign=top><td>ghwparams1_30</td><td class="center">30</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>the User ID register, General Purpose Input/Output ports, and SOF toggle and counter ports are available</td></tr>
+<tr valign=top><td>ghwparams1_29</td><td class="center">29</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved1</td></tr>
+<tr valign=top><td>ghwparams1_28</td><td class="center">28</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Inidcates that the RAM clock and the Bus clock are not synchronous to each other</td></tr>
+<tr valign=top><td>ghwparams1_27</td><td class="center">27</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Inidcates that the MAC clock and the RAM clock are not synchronous to each other</td></tr>
+<tr valign=top><td>ghwparams1_26</td><td class="center">26</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Inidcates that the MAC clock and the PHY clock are not synchronous to each other</td></tr>
+<tr valign=top><td>ghwparams1_25_24</td><td class="center">25:24</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x2</td><td>Indicates that the device supports hibernation</td></tr>
+<tr valign=top><td>ghwparams1_23</td><td class="center">23</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates that the RAM is a 2-Port RAM</td></tr>
+<tr valign=top><td>ghwparams1_22_21</td><td class="center">22:21</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>the number of RAMs</td></tr>
+<tr valign=top><td>ghwparams1_20_15</td><td class="center">20:15</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x4</td><td>Indicates the number of event buffers in device mode.<br/>Each Event Buffer will also have a separate interrupt.</td></tr>
+<tr valign=top><td>ghwparams1_14_12</td><td class="center">14:12</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x4</td><td>The Address Space port width of the master and slave bus interfaces</td></tr>
+<tr valign=top><td>ghwparams1_11_9</td><td class="center">11:9</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x4</td><td>Request/Response Info port width of the master and slave bus interfaces</td></tr>
+<tr valign=top><td>ghwparams1_8_6</td><td class="center"> 8:6</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x4</td><td>Data Info port width of the master and slave bus interfaces</td></tr>
+<tr valign=top><td>ghwparams1_5_3</td><td class="center"> 5:3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x7</td><td>One less than the Burst port width of the master and slave bus interfaces</td></tr>
+<tr valign=top><td>ghwparams1_2_0</td><td class="center"> 2:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x3</td><td>One less than the ID port width of the master bus interface.<br/>For ID width of 4, this register bit reads back as 3</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

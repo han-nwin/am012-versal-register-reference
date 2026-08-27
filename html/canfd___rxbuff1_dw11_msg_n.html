@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<title>RxBuff1_DW11_Msg_n (CANFD) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___canfd.html")>CANFD Module</a> &gt; RxBuff1_DW11_Msg_n (CANFD) Register</p><h1>RxBuff1_DW11_Msg_n (CANFD) Register</h1>
+<h2>RxBuff1_DW11_Msg_n (CANFD) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>RxBuff1_DW11_Msg_n</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000004134</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF064134</span> (CANFD0)<br/><span class="hex center">0x00FF074134</span> (CANFD1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>64 dw_11 regs for RxBuffer_1 msgs 0 to 63 at 0x4134, 0x417C, etc (0x48 step)</td></tr>
+</table>
+<p>For CANFD frames, DW 11 includes data bytes 44, 45, 46, 47. (DW 11 not used for CAN) Note: First DW 11 register is at offset 0x4134. Second DW 11 register is at 0x417C; the address stepping is 0x048. Software Driver name: RF1_RB_DW11 Original Bit Field Engineering Name: Data_bytes40</p>
+<h2>RxBuff1_DW11_Msg_n (CANFD) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>DB44</td><td class="center">31:24</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Data Byte 44<br/>Software Driver name: DB44<br/>Note: Field name reference: Data_bytes44</td></tr>
+<tr valign=top><td>DB45</td><td class="center">23:16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Data Byte 45<br/>Software Driver name: DB45<br/>Note: Field name reference: Data_bytes45</td></tr>
+<tr valign=top><td>DB46</td><td class="center">15:8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Data Byte 46<br/>Software Driver name: DB46<br/>Note: Field name reference: Data_bytes46</td></tr>
+<tr valign=top><td>DB47</td><td class="center"> 7:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Data Byte 47<br/>Software Driver name: DB47<br/>Note: Field name reference: Data_bytes47</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

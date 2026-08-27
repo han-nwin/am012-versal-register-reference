@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+<title>CRF Module</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> > CRF Module</p><h1>CRF Module</h1>
+<h2>CRF Module Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Module Type</th><td width=80% class=noborder>CRF Module</td></tr>
+<tr valign=top><th width=20% class=sumparam>Modules of this Type</th><td width=80% class=noborder>CRF</td></tr>
+<tr valign=top><th class=sumparam>Base Addresses</th><td class=noborder>
+<span class="hex center">0x00FD1A0000</span> (CRF)</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>FPD Clock and Resets Controllers</td></tr>
+</table>
+<h2>CRF Module Register Summary</h2>
+<table>
+<tr valign=top><th width=20%>Register Name</th><th width=10%>Offset Address</th><th width=10%>Width</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=40%>Description</th></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___err_ctrl.html")>ERR_CTRL</a></td><td class="hex center">0x0000000000</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Address Decode Error Signal Enable</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___apb_isr.html")>APB_ISR</a></td><td class="hex center">0x0000000004</td><td class="center"> 1</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x00000000</td><td>Interrupt Status</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___apb_imr.html")>APB_IMR</a></td><td class="hex center">0x0000000008</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000001</td><td>Interrupt Mask</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___apb_ier.html")>APB_IER</a></td><td class="hex center">0x000000000C</td><td class="center"> 1</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>Interrupt Enable</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___apb_idr.html")>APB_IDR</a></td><td class="hex center">0x0000000010</td><td class="center"> 1</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>Interrupt Disable</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___wprot.html")>WPROT</a></td><td class="hex center">0x000000001C</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>CRF Write Protection Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___apll_ctrl.html")>APLL_CTRL</a></td><td class="hex center">0x0000000040</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00024809</td><td>FPD PLL Clock Control (APLL)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___apll_cfg.html")>APLL_CFG</a></td><td class="hex center">0x0000000044</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x02000000</td><td>FPD PLL Clock Configuration (APLL)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___apll_status.html")>APLL_STATUS</a></td><td class="hex center">0x0000000050</td><td class="center"> 8</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000004</td><td>Status of the APLL</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___apll_to_xpd_ctrl.html")>APLL_TO_XPD_CTRL</a></td><td class="hex center">0x0000000100</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000100</td><td>APLL Output to LPD/PMC Divisor</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___fpd_topsw_ctrl.html")>FPD_TOPSW_CTRL</a></td><td class="hex center">0x0000000104</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x02000200</td><td>FPD Main Switch Clock Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___fpd_lsbus_ctrl.html")>FPD_LSBUS_CTRL</a></td><td class="hex center">0x0000000108</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x02000800</td><td>FPD Low Speed Bus Clock Control; LSBUS_CLK for the Aux and Aux APB interconnect switches</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___apu_ctrl.html")>APU_CTRL</a></td><td class="hex center">0x000000010C</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x02000200</td><td>APU Reference Clock Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___dbg_trace_ctrl.html")>DBG_TRACE_CTRL</a></td><td class="hex center">0x0000000110</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000500</td><td>FPD Trace Debug Clock Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___dbg_fpd_ctrl.html")>DBG_FPD_CTRL</a></td><td class="hex center">0x0000000114</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x02000300</td><td>FPD Debug Clock Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___safety_chk.html")>SAFETY_CHK</a></td><td class="hex center">0x0000000150</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Safety Check Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___rst_apu.html")>RST_APU</a></td><td class="hex center">0x0000000300</td><td class="center">16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00003C0F</td><td>APU CPUs and MPCore Resets</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___rst_dbg_fpd.html")>RST_DBG_FPD</a></td><td class="hex center">0x000000030C</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>SoC Debug Reset Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___rst_fpd_swdt.html")>RST_FPD_SWDT</a></td><td class="hex center">0x0000000314</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>FPD System Watchdog Timer Reset Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("crf___rst_sysmon.html")>RST_SYSMON</a></td><td class="hex center">0x0000000318</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>FPD SysMon Reset Control</td></tr>
+</table>
+<p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

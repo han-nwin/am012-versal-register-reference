@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+<title>CONFIG (PMC_SYSMON_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___pmc_sysmon_csr.html")>PMC_SYSMON_CSR Module</a> &gt; CONFIG (PMC_SYSMON_CSR) Register</p><h1>CONFIG (PMC_SYSMON_CSR) Register</h1>
+<h2>CONFIG (PMC_SYSMON_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>CONFIG</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000100</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1270100</span> (PMC_SYSMON_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Configure I2C/PMBus Interface and Define Averaging</td></tr>
+</table>
+<p>Alternate register name: CONFIG0</p>
+<h2>CONFIG (PMC_SYSMON_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:28</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>temp_average</td><td class="center">27:24</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>The number of temperature samples to be averaged for each new measurement returned in the registers. Computed as the mean of the configured number of consecutive samples. Sample rate is correspondingly reduced.<br/>0: No averaging. Full sample rate.<br/>1: Average 2 samples. Full sample rate /2.<br/>2: Average 4 samples. Full sample rate /4.<br/>4: Average 8 samples. Full sample rate /8.<br/>8: Average 16 samples. Full sample rate /16.<br/>All other values are illegal configurations. See also EN_AVG_REGn.</td></tr>
+<tr valign=top><td>Threshold_Select</td><td class="center">23</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Selects whether the lower over-temperature and device-temperature alarm thresholds are compared against the maximum or minimum device temperature for the purpose of temperature alarm generation. Also selects whether the maximum or minimum device temperature is used to determine the temporal minimum device temperature.<br/>0: Compare lower temperature thresholds OT_TEMP_TH_LOWER and DEVICE_TEMP_TH_LOWER against DEVICE_TEMP_MIN. DEVICE_TEMP_MIN_MIN is the temporal minimum of DEVICE_TEMP_MIN.<br/>1: Compare lower temperature thresholds OT_TEMP_TH_LOWER and DEVICE_TEMP_TH_LOWER against DEVICE_TEMP_MAX. DEVICE_TEMP_MIN_MIN is the temporal minimum of DEVICE_TEMP_MAX.<br/>Note: Field name reference: reserved2</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">22</td><td class="tooltip3rr grayback">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved<br/>Note: Field name reference: temp_alarm_window_en</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">21:18</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>average</td><td class="center">17:14</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>The number of supply voltage samples to be averaged for each new measurement returned in the SUPPLYn registers. Computed as the mean of the configured number of consecutive samples. Sample rate is correspondingly reduced.<br/>0: No averaging. Full sample rate.<br/>1: Average 2 samples. Full sample rate /2.<br/>2: Average 4 samples. Full sample rate /4.<br/>4: Average 8 samples. Full sample rate /8.<br/>8: Average 16 samples. Full sample rate /16.<br/>All other values are illegal configurations. See also EN_AVG_REGn.</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">13:10</td><td class="tooltip3rr grayback">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved<br/>Note: Field name reference: reserved1</td></tr>
+<tr valign=top><td>i2c_not_pmbus</td><td class="center"> 9</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Route the SMBus addressed traffic:<br/>0: PMBus<br/>1: I2C Command Interface</td></tr>
+<tr valign=top><td>pmbus_unrestricted</td><td class="center"> 8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>De-restrict (enable) all PMBus commands when set. Arbitrary register access commands (MFR_SELECT_REG and MFR_ACCESS_REG) are disabled and treated as invalid commands when clear.</td></tr>
+<tr valign=top><td>pmbus_enable</td><td class="center"> 7</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Enable the PMBus / I2C command interface when set. When cleared the SMBus wires SCL/SDA/SMBALERT# are tri-stated, inputs from SCL/SDA are blocked and the APB interface to/from I2C/PMBus is disabled.</td></tr>
+<tr valign=top><td>pmbus_address</td><td class="center"> 6:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>SMBus commands matching this destination address will be routed to the interface selected by CONFIG [i2c_not_pmbus] bit.<br/>Note: Do not set this to the standard reserved addresses listed in the Reserved and pre-assigned SMBus addresses table in the SMBus specification or the reserved addresses listed in AM006.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

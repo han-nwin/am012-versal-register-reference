@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<title>DATA (UART) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___uart.html")>UART Module</a> &gt; DATA (UART) Register</p><h1>DATA (UART) Register</h1>
+<h2>DATA (UART) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>DATA</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000000</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF000000</span> (UART0)<br/><span class="hex center">0x00FF010000</span> (UART1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Data Register</td></tr>
+</table>
+<p>Alternate register name: UARTDR</p>
+<h2>DATA (UART) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:12</td><td class="tooltip3rr grayback">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved.</td></tr>
+<tr valign=top><td>OE</td><td class="center">11</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Overrun error. This bit is set to 1 if data is received and the receive FIFO is already full.<br/>This is cleared to 0 once there is an empty space in the FIFO and a new character can be written to it.</td></tr>
+<tr valign=top><td>BE</td><td class="center">10</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Break error. This bit is set to 1 if a break condition was detected, indicating that the received data input<br/>was held LOW for longer than a full-word transmission time (defined as start, data, parity and stop bits).<br/>In FIFO mode, this error is associated with the character at the top of the FIFO. When a break occurs,<br/>only one 0 character is loaded into the FIFO. The next character is only enabled after the receive data<br/>input goes to a 1 (marking state), and the next valid start bit is received.</td></tr>
+<tr valign=top><td>PE</td><td class="center"> 9</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Parity error. When set to 1, it indicates that the parity of the received data character does not match the<br/>parity that the EPS and SPS bits in the Line Control Register, UARTLCR_H select.<br/>In FIFO mode, this error is associated with the character at the top of the FIFO.</td></tr>
+<tr valign=top><td>FE</td><td class="center"> 8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Framing error. When set to 1, it indicates that the received character did not have a valid stop bit (a valid stop bit is 1).<br/>In FIFO mode, this error is associated with the character at the top of the FIFO.</td></tr>
+<tr valign=top><td>DATA</td><td class="center"> 7:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Receive / Transmit data character</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

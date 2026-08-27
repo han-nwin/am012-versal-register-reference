@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+<title>IMR1 (PMC_SYSMON_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___pmc_sysmon_csr.html")>PMC_SYSMON_CSR Module</a> &gt; IMR1 (PMC_SYSMON_CSR) Register</p><h1>IMR1 (PMC_SYSMON_CSR) Register</h1>
+<h2>IMR1 (PMC_SYSMON_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>IMR1</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000054</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1270054</span> (PMC_SYSMON_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x0000F3FF</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Mask for Interrupt Signal 1</td></tr>
+</table>
+<p>Interrupt Signal 1 Mask Bits (read-only): 0: unmasked interrupt (enabled) 1: masked interrupt (disabled) Note: Refer to the ISR register for more information. Alternate register name: REG_IMR1</p>
+<h2>IMR1 (PMC_SYSMON_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>NEW_DATA3</td><td class="center">15</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>New Data Detected Reg 3</td></tr>
+<tr valign=top><td>NEW_DATA2</td><td class="center">14</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>New Data Detected Reg 2</td></tr>
+<tr valign=top><td>NEW_DATA1</td><td class="center">13</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>New Data Detected Reg 1</td></tr>
+<tr valign=top><td>NEW_DATA0</td><td class="center">12</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>New Data Detected Reg 0</td></tr>
+<tr valign=top><td>TEMP</td><td class="center"> 9</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Device-Temperature Limit</td></tr>
+<tr valign=top><td>OT</td><td class="center"> 8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Over-Temperature Limit</td></tr>
+<tr valign=top><td>ALARM7</td><td class="center"> 7</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Alarm 7</td></tr>
+<tr valign=top><td>ALARM6</td><td class="center"> 6</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Alarm 6</td></tr>
+<tr valign=top><td>ALARM5</td><td class="center"> 5</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Alarm 5</td></tr>
+<tr valign=top><td>ALARM4</td><td class="center"> 4</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Alarm 4</td></tr>
+<tr valign=top><td>ALARM3</td><td class="center"> 3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Alarm 3</td></tr>
+<tr valign=top><td>ALARM2</td><td class="center"> 2</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Alarm 2</td></tr>
+<tr valign=top><td>ALARM1</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Alarm 1</td></tr>
+<tr valign=top><td>ALARM0</td><td class="center"> 0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Alarm 0</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>DataPhase_BitTiming (CANFD) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___canfd.html")>CANFD Module</a> &gt; DataPhase_BitTiming (CANFD) Register</p><h1>DataPhase_BitTiming (CANFD) Register</h1>
+<h2>DataPhase_BitTiming (CANFD) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>DataPhase_BitTiming</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000008C</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF06008C</span> (CANFD0)<br/><span class="hex center">0x00FF07008C</span> (CANFD1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>20</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Data Phase Bit Timing</td></tr>
+</table>
+<p>Software Driver name: XCANFD_F_BTR Alternate register name: Data_Phase_Bit_Timing_Register</p>
+<h2>DataPhase_BitTiming (CANFD) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>DP_SJW</td><td class="center">19:16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Data Phase Synchronization Jump Width<br/>Indicates the Synchronization Jump Width as specified in the CAN FD standard for Data Bit Timing.<br/>The actual value is one more than the value written to the register.<br/>This bit can be written only when CEN bit in SRR is 0.</td></tr>
+<tr valign=top><td>DP_TS2</td><td class="center">11:8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Data Phase Time Segment 2<br/>Indicates the Phase Segment 2 as specified in the CAN FD standard for Data Bit Timing.<br/>The actual value is one more than the value written to the register.<br/>This bit can be written only when CEN bit in SRR is 0.</td></tr>
+<tr valign=top><td>DP_TS1</td><td class="center"> 4:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Data Phase Time Segment 1<br/>Indicates the Sum of Propagation Segment and Phase Segment 1 as specified in the CAN FD standard for Data Bit Timing.<br/>The actual value is one more than the value written to the register.<br/>This bit can be written only when CEN bit in SRR is 0.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+<title>PSM_ERROR_STATUS_1 (PLM_RTCA) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___plm_rtca.html")>PLM_RTCA Module</a> &gt; PSM_ERROR_STATUS_1 (PLM_RTCA) Register</p><h1>PSM_ERROR_STATUS_1 (PLM_RTCA) Register</h1>
+<h2>PSM_ERROR_STATUS_1 (PLM_RTCA) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>PSM_ERROR_STATUS_1</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000015C</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F201415C</span> (PLM_RTCA)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Value of PSM_ERR1_STATUS stored before status is cleared.</td></tr>
+</table>
+<p></p>
+<h2>PSM_ERROR_STATUS_1 (PLM_RTCA) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>RSRV_ERR6</td><td class="center">31</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved Error.</td></tr>
+<tr valign=top><td>RSRV_ERR5</td><td class="center">30</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved Error.</td></tr>
+<tr valign=top><td>RSRV_ERR4</td><td class="center">29</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved Error.</td></tr>
+<tr valign=top><td>XRAM_NCR</td><td class="center">28</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>XRAM Non-Correctable error. (Only applicable in devices that have XRAM)</td></tr>
+<tr valign=top><td>XRAM_CR</td><td class="center">27</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>XRAM Correctable error. (Only applicable in devices that have XRAM)</td></tr>
+<tr valign=top><td>PSM_TO</td><td class="center">26</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>PSM Interconnect Timeout Errors.<br/>Collected from:<br/>Interconnect mission errors for PSM_LOCAL slave or PSM_GLOBAL slave or MDM slave or LPD interconnect or PSM master.<br/>Interconnect latent errors for PSM_LOCAL slave or PSM_GLOBAL slave or MDM slave or LPD interconnect or PSM master.<br/>Timeout errors at the slaves connected to the PSM interconnect.</td></tr>
+<tr valign=top><td>FPD_TO</td><td class="center">25</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>FPD Interconnect Timeout errors.<br/>Collected from:<br/>Coresight debug trace alarms.<br/>Timeout errors at the slaves connected to the FPD interconnect.<br/>Address decode error.<br/>Data parity errors on the interfaces connected to the FPD interconnect.</td></tr>
+<tr valign=top><td>LPD_TO</td><td class="center">24</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>LPD Interconnect Timeout errors.<br/>Collected from:<br/>Timeout errors at the slaves connected to the LPD interconnect.<br/>Address decode error.<br/>Interconnect mission errors for the slaves connected to the LPD interconnect.</td></tr>
+<tr valign=top><td>PSM_PAR</td><td class="center">23</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Data parity errors from the interfaces connected to the PSM interconnect.</td></tr>
+<tr valign=top><td>IOP_PAR</td><td class="center">22</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>LPD IO Peripheral Unit Parity Error.</td></tr>
+<tr valign=top><td>FPD_PAR</td><td class="center">21</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Data parity errors from the interfaces connected to the FPD interconnect.</td></tr>
+<tr valign=top><td>LPD_PAR</td><td class="center">20</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Data parity errors from the interfaces connected to the LPD interconnect.</td></tr>
+<tr valign=top><td>FPD_APB</td><td class="center">19</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>FPD APB Errors from:<br/>PL_AXI_FPD_CSR register module<br/>PL_AXILITE_FPD_CSR register module<br/>FPD_SLCR register module<br/>FPD_SLCR_SECURE register module<br/>CRF register module</td></tr>
+<tr valign=top><td>LPD_APB</td><td class="center">18</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>LPD APB Errors from:<br/>IPI register module<br/>USB2_CSR register module<br/>CRL register module<br/>PL_AXI_LPD_CSR register module<br/>LPD_IOP_SLCR register module<br/>LPD_IOP_SLCR_SECURE register module<br/>LPD_SLCR register module<br/>LPD_SLCR_SECURE register module</td></tr>
+<tr valign=top><td>CPM_NCR</td><td class="center">17</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>CPM Non-Correctable Error.</td></tr>
+<tr valign=top><td>CPM_CR</td><td class="center">16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>CPM Correctable Error.</td></tr>
+<tr valign=top><td>RPLL_LOCK</td><td class="center">15</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>RPLL Lock Errors. The error can be unmasked after the PLL is locked to alert when the PLL loses lock.</td></tr>
+<tr valign=top><td>APLL_LOCK</td><td class="center">14</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>APLL Lock Errors. The error can be unmasked after the PLL is locked to alert when the PLL loses lock.</td></tr>
+<tr valign=top><td>GIC_ECC</td><td class="center">13</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>APU GIC ECC Error, a Non-Correctable ECC error occurred in any ECC-protected RAM.</td></tr>
+<tr valign=top><td>GIC_AXI</td><td class="center">12</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>APU GIC AXI Error by the AXI4 master port, such as SLVERR or DECERR</td></tr>
+<tr valign=top><td>RPU_CCF</td><td class="center">11</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>RPU Common Cause Failures ORed together. The CCF Error register with the masking capability has to reside in the RPU.</td></tr>
+<tr valign=top><td>RPU_LS</td><td class="center">10</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>RPU Lockstep Errors from R5_0. The Lockstep error is not initialized until RPU clock is enabled; therefore, error outcomes are masked by default and are expected to be unmasked after processor clock is enabled and before its reset is released.</td></tr>
+<tr valign=top><td>RPU</td><td class="center"> 9</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>ECC Errors during a RPU memory access. Floating-point operation exceptions. RPU REG APB error.</td></tr>
+<tr valign=top><td>L2_ECC</td><td class="center"> 8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Non-Correctable ECC Error during APU L2 Cache access.</td></tr>
+<tr valign=top><td>OCM_ECC</td><td class="center"> 7</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Non-Correctable ECC Error during an OCM access.</td></tr>
+<tr valign=top><td>PSM_NCR</td><td class="center"> 6</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>PSM Non-Correctable</td></tr>
+<tr valign=top><td>PSM_CR</td><td class="center"> 5</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>PSM Correctable</td></tr>
+<tr valign=top><td>MB_FATAL</td><td class="center"> 4</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Or of MB Fatal1, Fatal2, Fatal3 Error</td></tr>
+<tr valign=top><td>PSM_B_NCR</td><td class="center"> 3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>PSM Firmware Non-Correctable Error</td></tr>
+<tr valign=top><td>PSM_B_CR</td><td class="center"> 2</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>PSM Firmware Correctable Error</td></tr>
+<tr valign=top><td>PS_SW_NCR</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>PS Software Non-Correctable Error</td></tr>
+<tr valign=top><td>PS_SW_CR</td><td class="center"> 0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>PS Software Correctable Error</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

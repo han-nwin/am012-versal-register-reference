@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>SW_RST (SD_eMMC) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___sd_emmc.html")>SD_eMMC Module</a> &gt; SW_RST (SD_eMMC) Register</p><h1>SW_RST (SD_eMMC) Register</h1>
+<h2>SW_RST (SD_eMMC) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>SW_RST</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000002F</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F104002F</span> (SD_eMMC0)<br/><span class="hex center">0x00F105002F</span> (SD_eMMC1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder> 8</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>This register is used to program the software reset for data, command and for all</td></tr>
+</table>
+<p>Software Driver name: XSDPS_SW_RST Alternate register name: reg_softwarereset</p>
+<h2>SW_RST (SD_eMMC) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>swreset_for_dat</td><td class="center"> 2</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Only part of data circuit is reset. The following registers and bits are cleared by this bit:<br/>Buffer Data Port Register: Buffer is cleared and Initialized.<br/>Present State register:<br/>Buffer read Enable,<br/>Buffer write Enable,<br/>Read Transfer Active,<br/>Write Transfer Active,<br/>DAT Line Active,<br/>Command Inhibit (DAT).<br/>Block Gap Control register:<br/>Continue Request,<br/>Stop At Block Gap Request.<br/>Normal Interrupt Status register:<br/>Buffer Read Ready,<br/>Buffer Write Ready,<br/>Block Gap Event,<br/>Transfer Complete.<br/>0 Work,<br/>1 Reset</td></tr>
+<tr valign=top><td>swreset_for_cmd</td><td class="center"> 1</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Command Control Reset:<br/>0: run (not reset)<br/>1: reset<br/>Note: The resets only the command control logic and these register bits: reg_presentstate [presentstate_inhibitcmd] and reg_normalintrsts [normalintrsts_cmdcomplete].</td></tr>
+<tr valign=top><td>swreset_for_all</td><td class="center"> 0</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Controller Reset for All:<br/>0: run (not reset)<br/>1: reset<br/>Note: Affects the entire controller except for the card detection circuit.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

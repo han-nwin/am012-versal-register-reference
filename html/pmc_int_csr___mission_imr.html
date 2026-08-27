@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+<title>MISSION_IMR (PMC_INT_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___pmc_int_csr.html")>PMC_INT_CSR Module</a> &gt; MISSION_IMR (PMC_INT_CSR) Register</p><h1>MISSION_IMR (PMC_INT_CSR) Register</h1>
+<h2>MISSION_IMR (PMC_INT_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>MISSION_IMR</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000006C</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F133006C</span> (PMC_INT_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x3FEFFBFF</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>iPort Resilience Fault Mission Interrupt Mask</td></tr>
+</table>
+<p>Interrupt Mask Bits (read-only): 0: unmasked interrupt (enabled) 1: masked interrupt (disabled) Note: Refer to the MISSION_ISR register for more information. Alternate register name: INT_PMC_MISSION_IMR</p>
+<h2>MISSION_IMR (PMC_INT_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:30</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved</td></tr>
+<tr valign=top><td>if_intpmc_intpmciou_axi_power_mainMissionInt</td><td class="center">29</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: IOU Switch Slave AXI</td></tr>
+<tr valign=top><td>pmc_rtc_apb_power_mainMissionInt</td><td class="center">28</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: RTC APB</td></tr>
+<tr valign=top><td>pmc_globalreg_apb_power_mainMissionInt</td><td class="center">27</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: PMC Global APB</td></tr>
+<tr valign=top><td>PMC_RST_INTCNTL_APB_power_mainMissionInt</td><td class="center">26</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: INTPMC_CONFIG APB, CRP APB</td></tr>
+<tr valign=top><td>pmc_dpc_power_mainMissionInt</td><td class="center">25</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Masters: DPC AXI</td></tr>
+<tr valign=top><td>sysmon_apb_power_mainMissionInt</td><td class="center">24</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: AMSROOT APB</td></tr>
+<tr valign=top><td>ps_pmc_axi0_power_mainMissionInt</td><td class="center">23</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Masters: PS Master AXI</td></tr>
+<tr valign=top><td>pmc_sysmonroot_power_mainMissionInt</td><td class="center">22</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Masters: AMSROOT AXI</td></tr>
+<tr valign=top><td>pmc_ppu1_power_mainMissionInt</td><td class="center">21</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Masters: PPU AXI</td></tr>
+<tr valign=top><td>pmc_pmcdma1_power_mainMissionInt</td><td class="center">19</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Masters: PMCDMA1 AXI</td></tr>
+<tr valign=top><td>pmc_pmcdma0_power_mainMissionInt</td><td class="center">18</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Masters: PMCDMA0 AXI</td></tr>
+<tr valign=top><td>pmc_jtag_power_mainMissionInt</td><td class="center">17</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Masters: DAP AXI</td></tr>
+<tr valign=top><td>pmc_iou_power_mainMissionInt</td><td class="center">16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Masters IOU Switch Master AXI</td></tr>
+<tr valign=top><td>noc_pmc_axi0_power_mainMissionInt</td><td class="center">15</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Masters: NOC Master AXI</td></tr>
+<tr valign=top><td>if_pmc_ps_axi0_power_mainMissionInt</td><td class="center">14</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: PS Slave AXI</td></tr>
+<tr valign=top><td>if_pmc_noc_axi0_power_mainMissionInt</td><td class="center">13</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Masters: NOC Slave AXI</td></tr>
+<tr valign=top><td>if_intpmc_sbi_axi_power_mainMissionInt</td><td class="center">12</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: SBI AXI</td></tr>
+<tr valign=top><td>if_intpmc_ppu1mdmshd_axi_power_mainMissionInt</td><td class="center">11</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: PPU MDM SHD AXI</td></tr>
+<tr valign=top><td>if_intpmc_pmcocm_axi_power_mainMissionInt</td><td class="center"> 9</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: PRAM AXI</td></tr>
+<tr valign=top><td>if_intpmc_npi_axi_power_mainMissionInt</td><td class="center"> 8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: NPI AXI</td></tr>
+<tr valign=top><td>if_intpmc_cfustream_axi_power_mainMissionInt</td><td class="center"> 7</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: CFU AXI</td></tr>
+<tr valign=top><td>efuse_apb_power_mainMissionInt</td><td class="center"> 6</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask<br/>for Slaves: EFUSE APB</td></tr>
+<tr valign=top><td>cfu_apb_power_mainMissionInt</td><td class="center"> 5</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: CFU APB</td></tr>
+<tr valign=top><td>SECURE_APB_power_mainMissionInt</td><td class="center"> 4</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: AES APB, ECDSA RSA APB, SHA APB, TRNG APB, PMCDMA0 APB, PMCDMA1 APB</td></tr>
+<tr valign=top><td>PPU_APB_power_mainMissionInt</td><td class="center"> 3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission interrupt mask for Slaves: PRAMCFG APB, PPURAM APB, PPU TMR TRACE APB</td></tr>
+<tr valign=top><td>PMC_Power_mainMissionInt</td><td class="center"> 2</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Masters: DBG ATM APB</td></tr>
+<tr valign=top><td>PMC_LSBUS_REF_CLK_APB_power_mainMissionInt</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: BBRAM APB, PMC ANALOG APB, SBI APB</td></tr>
+<tr valign=top><td>DEBUG_APB_power_mainMissionInt</td><td class="center"> 0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Interconnect Mission Interrupt mask for Slaves: DAP APB, TAP APB</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

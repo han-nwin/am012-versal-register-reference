@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>AXISTEN_IF_RQ_STRADDLE (CPM5_PCIE_ATTR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_pcie_attr.html")>CPM5_PCIE_ATTR Module</a> &gt; AXISTEN_IF_RQ_STRADDLE (CPM5_PCIE_ATTR) Register</p><h1>AXISTEN_IF_RQ_STRADDLE (CPM5_PCIE_ATTR) Register</h1>
+<h2>AXISTEN_IF_RQ_STRADDLE (CPM5_PCIE_ATTR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>AXISTEN_IF_RQ_STRADDLE</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000044</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCE08044</span> (CPM5_PCIE0_ATTR)<br/><span class="hex center">0x00FCE88044</span> (CPM5_PCIE1_ATTR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>AXI Stream Enhanced Interface Enable RQ Straddle Enable: 00b = max 1 packet/beat, 01b = max 2 packets/beat, 10b = max 4 packets/beat, 11b = reserved<br/>00b: <br/>User must always align a SOP to bit 0.<br/>01b: SOPs must be aligned with bit 0 and bit 256 on 512-bit interface.<br/>SOPs must be aligned with bits 0, 256, 512, or 768 on the 1024-bit interface. The first SOP in a beat must always be aligned with bit 0, unless there is an EOP before it.<br/>On the 1024-bit interface, the SOP tokens must be contiguous, with no gaps (for example, if the first packet ends before bit 256, there must be either an SOP at bit 256 or the rest of the beat must be empty).<br/>10b: <br/>(1024-bit interface only): SOPs must be aligned with bits 0, 256, 512, or 768 on the 1024-bit interface.<br/>The first SOP in a beat must always be aligned with bit 0, unless there is an EOP before it. On the 1024-bit interface, the SOP tokens must be contiguous, with no gaps (for example, if the first packet ends before bit 256, there must be either an SOP at bit 256 or the rest of the beat must be empty).</td></tr>
+</table>
+<p>This register should only be written to during reset of the PCIe block</p>
+<h2>AXISTEN_IF_RQ_STRADDLE (CPM5_PCIE_ATTR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>attr</td><td class="center"> 1:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>AXI Stream Enhanced Interface Enable RQ Straddle Enable: 00b = max 1 packet/beat, 01b = max 2 packets/beat, 10b = max 4 packets/beat, 11b = reserved<br/>00b: <br/>User must always align a SOP to bit 0.<br/>01b: SOPs must be aligned with bit 0 and bit 256 on 512-bit interface.<br/>SOPs must be aligned with bits 0, 256, 512, or 768 on the 1024-bit interface. The first SOP in a beat must always be aligned with bit 0, unless there is an EOP before it.<br/>On the 1024-bit interface, the SOP tokens must be contiguous, with no gaps (for example, if the first packet ends before bit 256, there must be either an SOP at bit 256 or the rest of the beat must be empty).<br/>10b: <br/>(1024-bit interface only): SOPs must be aligned with bits 0, 256, 512, or 768 on the 1024-bit interface.<br/>The first SOP in a beat must always be aligned with bit 0, unless there is an EOP before it. On the 1024-bit interface, the SOP tokens must be contiguous, with no gaps (for example, if the first packet ends before bit 256, there must be either an SOP at bit 256 or the rest of the beat must be empty).</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

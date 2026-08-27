@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+<title>STATUS (DPC_AURORA_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___dpc_aurora_csr.html")>DPC_AURORA_CSR Module</a> &gt; STATUS (DPC_AURORA_CSR) Register</p><h1>STATUS (DPC_AURORA_CSR) Register</h1>
+<h2>STATUS (DPC_AURORA_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>STATUS</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000000</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF9C0000</span> (DPC_AURORA)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Aurora Status Register</td></tr>
+</table>
+<p>By default, invalid address requests are ignored. However, a maskable interrupt exists. By enabling this slverr_enable invalid address requests cause a slverr to occur. Alternate register name: AURORA_STATUS</p>
+<h2>STATUS (DPC_AURORA_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:18</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reseved for future use</td></tr>
+<tr valign=top><td>rx_bw_stat</td><td class="center">17</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Rx Bandwidth status his bit is applicable only when 'Enable Receive Bandwidth Counter' in Aurora Control Register is set to '1'. Rx Bandwidth status When high indicates that Receive Frame Counter value is valid for Bandwidth measurement.</td></tr>
+<tr valign=top><td>tx_bw_stat</td><td class="center">16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Tx bandwidth status. applicable only when 'Enable Transmit Bandwidth Counter' in Aurora Control Register is set to '1'. When high indicates that Transmit Frame Counter value is valid for Bandwidth measurement.</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">15:11</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reseved for future use</td></tr>
+<tr valign=top><td>rx_reset_pb_stat</td><td class="center">10</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>When high indicates that rx_reset_pb is held high</td></tr>
+<tr valign=top><td>tx_reset_pb_stat</td><td class="center"> 9</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>When high indicates that tx_reset_pb is held high</td></tr>
+<tr valign=top><td>hard_err_det</td><td class="center"> 8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Hard error detect. When set to 1, indicates full condition detected on Async FIFO performing domain transfer. It is recommended to reset the bridge on detecting a FIFO overrun error</td></tr>
+<tr valign=top><td>soft_err_det</td><td class="center"> 7</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Soft error detect. When set to 1, indicates soft error has been detected in receive decoding</td></tr>
+<tr valign=top><td>pol_chng_det</td><td class="center"> 6</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Polarity change detect. When set to 1, indicates polarity inversion was set to GT</td></tr>
+<tr valign=top><td>tx_link_stat</td><td class="center"> 5</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Transmit link status. When set to 1, indicates Tx lane up</td></tr>
+<tr valign=top><td>rx_link_stat</td><td class="center"> 4</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Receive link status. When set to 1, indicates Rx channel bonding is achieved</td></tr>
+<tr valign=top><td>rx_blksyn_stat</td><td class="center"> 3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Receive block sync status. When set to 1, indicates Rx block sync lock is achieved</td></tr>
+<tr valign=top><td>gt_receive_rdy</td><td class="center"> 2</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>GT Receive ready. Aurora Rx controller will be held in reset when phy_ready is 0</td></tr>
+<tr valign=top><td>gt_transmit_rdy</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>GT Transmit ready. Aurora Tx controller will be held in reset when phy_ready is 0</td></tr>
+<tr valign=top><td>bridge_stat</td><td class="center"> 0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Bridge Status. When set to 1, indicates both Tx and Rx link initialization is complete</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

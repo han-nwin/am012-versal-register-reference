@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>GT_MUX (CPM5_SLCR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_slcr.html")>CPM5_SLCR Module</a> &gt; GT_MUX (CPM5_SLCR) Register</p><h1>GT_MUX (CPM5_SLCR) Register</h1>
+<h2>GT_MUX (CPM5_SLCR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>GT_MUX</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000200</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCDD0200</span> (CPM5_SLCR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000003</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>GT Mux Configuration Mode Register.</td></tr>
+</table>
+<p>This register should not be modified while PCIe or HSDP is being used.</p>
+<h2>GT_MUX (CPM5_SLCR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>pcie1_gt_outclk_mode</td><td class="center"> 9</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>GT clock source for PCIe1 bufgt dividers<br/>0 - gt_outclk<br/>1 - gt_rxoutclk</td></tr>
+<tr valign=top><td>pcie0_gt_outclk_mode</td><td class="center"> 8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>GT clock source for PCIe0 bufgt dividers<br/>0 - gt_outclk<br/>1 - gt_rxoutclk</td></tr>
+<tr valign=top><td>cfg_mode</td><td class="center"> 2:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x3</td><td>Select for mux that connects HSDP or PCIe traffic to GT.<br/>000 -<br/>PCIe0 x16 lane configuration to all four GT quads<br/>001 -<br/>PCIe1 x8 lane configuration to GT quad2,quad3 and HSDP on link0,quad0,channel0 to GT quad0,channel0.<br/>010 -<br/>HSDP on link1,quad2,channel8 to GT quad2,channel0 and PCIe0 x8 lane configuration to GT quad0,quad1.<br/>011 -<br/>HSDP operation enabled on both GT links. PS may drive either link. No PCIe operation permitted. This is the hardware default to allow HSDP operation on any link from the PS. To enable PCIe operation, software must write to this register and change the value to one of the other encodings of this field<br/>100 -<br/>PCIe x8 lane configuration on both links. PCIe0 x8 to GT quad0,quad1 and PCIe1 x8 to GT quad2,quad3.<br/>101 -<br/>Reserved<br/>110 -<br/>GT Func test Mode via PL<br/>111 -<br/>Debug Mode where PCIe0 lanes 0-7 are looped back to PCIe1 lanes 0-7.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>PL_USER_SPARE (CPM4_PCIE0_ATTR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm4_pcie0_attr.html")>CPM4_PCIE0_ATTR Module</a> &gt; PL_USER_SPARE (CPM4_PCIE0_ATTR) Register</p><h1>PL_USER_SPARE (CPM4_PCIE0_ATTR) Register</h1>
+<h2>PL_USER_SPARE (CPM4_PCIE0_ATTR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>PL_USER_SPARE</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000318</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCA50318</span> (CPM4_PCIE0_ATTR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>bit 0: 1b: In Polling.Active, allow transition to Polling.Cfg even if all lanes that detected Receiver, did not, exit Electrical Idle. 0b: Spec compliant behavior.<br/>Bit 1: 1b: In Recovery.Speed, Disable transition to Detect if phy_status not asserted in 1ms. 0b: Spec Compliant behavior.<br/>Bit 2: 1b: For Upstream Port only. At Gen3 speed in Recovery RcvrCfg, when changing speed to Gen4, will transmit 8GT EQ TS2 Ordered Sets. 0b: TS2 are transmitted<br/>Bit 3: 1b: For Upstream Port only. In Rec.RcvrCfg Tx TS2 Symbol 4 bit 6 (incrrectly) reflects Rx de-emphasis (Symbol4 bit 6) in TS2. 0b:<br/>In Rec.RcvrCfg Tx TS2 Symbol 4 bit 6 is set to 0b.<br/>Bit 4: 1b: Enables Gen4 (pre 0.7 spec) new EIEOS (both Rx, Tx). 0b: Original 8G EIEOS behavior on Tx &amp; Rx.<br/>Bit 5(chicken bit): 1b: Enabled highest common supported speed based decision making in R.Speed.<br/>Bit 6(chicken bit): set to zero to increase the RX deskew FIFO depth from 8-12 entries, cahnge back to 8 entries when set to one.<br/>Bit 7 (chicken bit): When set to zero will sanple sync header only when start block is high, when set to zero sync header is passed on as is from PIPE interface.<br/>Bit 8 (chicken bit): When set to zero will reset the cnt_ff in osdcommon on ltssm state transitions.<br/>Bit 9 (chicken bit): When set to zero polarity reset on linkdown ltssm state transitions.<br/>Bit 10: Reserved<br/>Bit 11: Chicken bit for stop new request fix<br/>Bit 12: Chicken bit for Gen2 deemph restore<br/>Bit 11: Stop new request fix<br/>Bit 13: Chicken bit used for Need to exit for ECO PCIe V2.0(SI# 948565)<br/>Bit 14: Chicken bit for quiese garantee bit ECO for PCIe V2.0<br/>(SI# 948564)<br/>Bit 15: Chicken bit for skp rcvd all changes to skp rcvd any lane ECO Pcie V2.0 (SI# 948565)</td></tr>
+</table>
+<p>This register should only be written to during reset of the PCIe block</p>
+<h2>PL_USER_SPARE (CPM4_PCIE0_ATTR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>attr</td><td class="center">15:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>bit 0: 1b: In Polling.Active, allow transition to Polling.Cfg even if all lanes that detected Receiver, did not, exit Electrical Idle. 0b: Spec compliant behavior.<br/>Bit 1: 1b: In Recovery.Speed, Disable transition to Detect if phy_status not asserted in 1ms. 0b: Spec Compliant behavior.<br/>Bit 2: 1b: For Upstream Port only. At Gen3 speed in Recovery RcvrCfg, when changing speed to Gen4, will transmit 8GT EQ TS2 Ordered Sets. 0b: TS2 are transmitted<br/>Bit 3: 1b: For Upstream Port only. In Rec.RcvrCfg Tx TS2 Symbol 4 bit 6 (incrrectly) reflects Rx de-emphasis (Symbol4 bit 6) in TS2. 0b:<br/>In Rec.RcvrCfg Tx TS2 Symbol 4 bit 6 is set to 0b.<br/>Bit 4: 1b: Enables Gen4 (pre 0.7 spec) new EIEOS (both Rx, Tx). 0b: Original 8G EIEOS behavior on Tx &amp; Rx.<br/>Bit 5(chicken bit): 1b: Enabled highest common supported speed based decision making in R.Speed.<br/>Bit 6(chicken bit): set to zero to increase the RX deskew FIFO depth from 8-12 entries, cahnge back to 8 entries when set to one.<br/>Bit 7 (chicken bit): When set to zero will sanple sync header only when start block is high, when set to zero sync header is passed on as is from PIPE interface.<br/>Bit 8 (chicken bit): When set to zero will reset the cnt_ff in osdcommon on ltssm state transitions.<br/>Bit 9 (chicken bit): When set to zero polarity reset on linkdown ltssm state transitions.<br/>Bit 10: Reserved<br/>Bit 11: Chicken bit for stop new request fix<br/>Bit 12: Chicken bit for Gen2 deemph restore<br/>Bit 11: Stop new request fix<br/>Bit 13: Chicken bit used for Need to exit for ECO PCIe V2.0(SI# 948565)<br/>Bit 14: Chicken bit for quiese garantee bit ECO for PCIe V2.0<br/>(SI# 948564)<br/>Bit 15: Chicken bit for skp rcvd all changes to skp rcvd any lane ECO Pcie V2.0 (SI# 948565)</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

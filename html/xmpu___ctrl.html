@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<title>CTRL (XMPU) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___xmpu.html")>XMPU Module</a> &gt; CTRL (XMPU) Register</p><h1>CTRL (XMPU) Register</h1>
+<h2>CTRL (XMPU) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>CTRL</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000000</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FD390000</span> (FPD_XMPU)<br/><span class="hex center">0x00FF980000</span> (OCM_XMPU)<br/><span class="hex center">0x00F12F0000</span> (PMC_XMPU)<br/><span class="hex center">0x00FF930000</span> (XRAM_XMPU0)<br/><span class="hex center">0x00FF934000</span> (XRAM_XMPU1)<br/><span class="hex center">0x00FF938000</span> (XRAM_XMPU2)<br/><span class="hex center">0x00FF93C000</span> (XRAM_XMPU3)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000003</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>XMPU Control Register</td></tr>
+</table>
+<p></p>
+<h2>CTRL (XMPU) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:5</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>AlignCfg</td><td class="center"> 3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Region Alignment, value fixed at 0.<br/>0: Aligned to 4kB page (12 address bits). Read-only.<br/>1: 1MB aligned</td></tr>
+<tr valign=top><td>HideAllowed</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Set to 1 to generate HIDE error response. Default 0.<br/>If a transaction check fails, when this bit is:<br/>0: Arteris generates error response to initiator<br/>1: Arteris hides error response and generates OK response to initiator</td></tr>
+<tr valign=top><td>DefWrAllowed</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Default Write Allowed. If a write transaction address and SMID miss in the Region List, then:<br/>0: generate error on the transaction with a Write Permission Violation.<br/>1: allowed the transaction, regardless of security level.<br/>This applies transaction to addres not in the Region list.</td></tr>
+<tr valign=top><td>DefRdAllowed</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Default Read Allowed. If a read transaction address and system management ID (SMID) miss in the Region List, then:<br/>0: Error with a Read Permission Violation.<br/>1: allowed the transaction, regardless of security level.<br/>This applies transaction to addres not in the Region list.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

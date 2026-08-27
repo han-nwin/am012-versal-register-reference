@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+<title>CTRL (DPC_AURORA_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___dpc_aurora_csr.html")>DPC_AURORA_CSR Module</a> &gt; CTRL (DPC_AURORA_CSR) Register</p><h1>CTRL (DPC_AURORA_CSR) Register</h1>
+<h2>CTRL (DPC_AURORA_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>CTRL</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000008</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF9C0008</span> (DPC_AURORA)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00001008</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Aurora control register</td></tr>
+</table>
+<p>Alternate register name: AURORA_CTRL</p>
+<h2>CTRL (DPC_AURORA_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:14</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved</td></tr>
+<tr valign=top><td>inv_polarity</td><td class="center">13</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Inverse Polarity bit is applicable only when 'Enable Auto Polarity Check' bit is set to '0' i.e. disabled. Inverse Polarity bit allows for configuration control over Transceiver rxpolarity input. 'Inverse Polarity' is by default set to '0', but can be used to override 'Auto Polarity Check'. Inverse Polarity can be used when cable polarity is guaranteed to be proper and polarity inversion is due to any on-board connection routing conditions.</td></tr>
+<tr valign=top><td>auto_polarity_en</td><td class="center">12</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Auto Polarity Check allows to identify and correct polarity inversion condition created due to a reversed cable connections or reversed on-board connection routing conditions. Auto Polarity Check is by default enabled. It is recommended that any cable unplug or plugging operation to be performed only under reset condition.</td></tr>
+<tr valign=top><td>gt_rx_bit_swap</td><td class="center">11</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>When set to 1, swaps the received Rx data by swapping bits 31:0 to 0:31 and sending 2nd beat first and first beat second to Aurora</td></tr>
+<tr valign=top><td>gt_tx_bit_swap</td><td class="center">10</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>When set to 1, swaps the internal Tx data by swapping bits 63:0 to 0:63</td></tr>
+<tr valign=top><td>tx_bw_cntr_en</td><td class="center"> 9</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Transmit Bandwidth Counter can be used to determine bandwidth over the link for fixed time period. This bit will be self-clearing on the next cycle. When Set '1', will reset Transmit Frame Count, and will enable the counter for next 100,000,000 clock cycles [or bandwidth count] of APB clock. On expiry of bandwidth count, 'Tx Bandwidth Status' bit in Aurora Status register will be set to '1' and the Transmit Frame Counter will hold the frame count value.</td></tr>
+<tr valign=top><td>rx_bw_cntr_en</td><td class="center"> 8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Receive Bandwidth Counter can be used to determine bandwidth over the link for fixed time period. This bit will be self-clearing on the next cycle. When Set '1', will reset Receive Frame Count, and will enable the counter for next 100,000,000 clock cycles [or bandwidth count] of APB clock. On expiry of bandwidth count, 'Rx Bandwidth Status' bit in Aurora Status register will be set to '1' and the Receive Frame Counter will hold the frame count value.</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 7:4</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved</td></tr>
+<tr valign=top><td>do_cb</td><td class="center"> 3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Reserved</td></tr>
+<tr valign=top><td>tx_logic_reset</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>TX_PB_RESET. When set to 1, will reset trasmit logic of Aurora. This bit is self clearing on expiry of receive reset initialization count</td></tr>
+<tr valign=top><td>rx_logic_reset</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>RX_PB_RESET. When set to 1, will reset receive logic of Aurora. This bit is self clearing on expiry of receive reset initialization count</td></tr>
+<tr valign=top><td>init_reset</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>When set to 1, resets all status counters in APB register domain, resets Aurora bridge logic by asserting tx_reset_pb, rx_reset_pb and also resets transceivers by asserting pcie_perst_n. When set to 0, generates a pulse which triggers initialization reset sequencing operations. On completion of initialization reset sequence, Bridge Stauts bit in Aurora Status register is set to 1</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

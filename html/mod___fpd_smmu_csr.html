@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>FPD_SMMU_CSR Module</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> > FPD_SMMU_CSR Module</p><h1>FPD_SMMU_CSR Module</h1>
+<h2>FPD_SMMU_CSR Module Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Module Type</th><td width=80% class=noborder>FPD_SMMU_CSR Module</td></tr>
+<tr valign=top><th width=20% class=sumparam>Modules of this Type</th><td width=80% class=noborder>FPD_SMMU_CSR</td></tr>
+<tr valign=top><th class=sumparam>Base Addresses</th><td class=noborder>
+<span class="hex center">0x00FD5F0000</span> (FPD_SMMU_CSR)</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>FPD System Memory Management Unit (CSRs) (aka SMMU_CSR)</td></tr>
+</table>
+<h2>FPD_SMMU_CSR Module Register Summary</h2>
+<table>
+<tr valign=top><th width=20%>Register Name</th><th width=10%>Offset Address</th><th width=10%>Width</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=40%>Description</th></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_smmu_csr___apb_ctrl.html")>APB_CTRL</a></td><td class="hex center">0x0000000000</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>APB Programming Interface Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_smmu_csr___apb_misc_isr.html")>APB_MISC_ISR</a></td><td class="hex center">0x0000000010</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>APB and Misc Interrupt Status</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_smmu_csr___apb_misc_imr.html")>APB_MISC_IMR</a></td><td class="hex center">0x0000000014</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x8000001F</td><td>APB and Misc Interrupt Mask</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_smmu_csr___apb_misc_ier.html")>APB_MISC_IER</a></td><td class="hex center">0x0000000018</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Interrupt Enable Register. A write of 1 to this location will unmask the interrupt</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_smmu_csr___apb_misc_idr.html")>APB_MISC_IDR</a></td><td class="hex center">0x000000001C</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Interrupt Disable Register. A write of 1 to this location will mask the interrupt</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_smmu_csr___misc.html")>MISC</a></td><td class="hex center">0x0000000054</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Miscellaneous signals</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("fpd_smmu_csr___pl_at.html")>PL_AT</a></td><td class="hex center">0x0000000060</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Miscellaneous signals</td></tr>
+</table>
+<p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

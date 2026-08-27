@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<title>DLL_Observe_L (OSPI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___ospi.html")>OSPI Module</a> &gt; DLL_Observe_L (OSPI) Register</p><h1>DLL_Observe_L (OSPI) Register</h1>
+<h2>DLL_Observe_L (OSPI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>DLL_Observe_L</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x00000000BC</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F10100BC</span> (OSPI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>DLL Observable, Lower</td></tr>
+</table>
+<p>Alternate register name: dll_observable_lower_reg</p>
+<h2>DLL_Observe_L (OSPI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>dll_observable_lower_dll_lock_inc</td><td class="center">31:24</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Holds the state of the cumulative dll_lock_inc register.<br/>Note: Field name reference: dll_observable_lower_dll_lock_inc_fld</td></tr>
+<tr valign=top><td>dll_observable_lower_dll_lock_dec</td><td class="center">23:16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Holds the state of the cumulative dll_lock_dec register.<br/>Note: Field name reference: dll_observable_lower_dll_lock_dec_fld</td></tr>
+<tr valign=top><td>dll_observable_lower_loopback_lock</td><td class="center">15</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>This bit indicates that lock of loopback is done.<br/>Note: Field name reference: dll_observable_lower_loopback_lock_fld</td></tr>
+<tr valign=top><td>dll_observable_lower_lock_value</td><td class="center">14:8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reports the DLL encoder value from the master DLL to the slave DLLs.<br/>Note: Field name reference: dll_observable_lower_lock_value_fld</td></tr>
+<tr valign=top><td>dll_observable_lower_unlock_counter</td><td class="center"> 7:3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reports the number of increments or decrements required for the master DLL to complete the locking process.<br/>Note: Field name reference: dll_observable_lower_unlock_counter_fld</td></tr>
+<tr valign=top><td>dll_observable_lower_lock_mode</td><td class="center"> 2:1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Defines the mode in which the DLL has achieved the lock.<br/>Note: Field name reference: dll_observable_lower_lock_mode_fld</td></tr>
+<tr valign=top><td>dll_observable_lower_dll_lock</td><td class="center"> 0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates status of DLL.<br/>Note: Field name reference: dll_observable_lower_dll_lock_fld</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

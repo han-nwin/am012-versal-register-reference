@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+<title>por_cxla_aux_ctl_u_cxrh_nid72 (CPM4_CMN600) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm4_cmn600.html")>CPM4_CMN600 Module</a> &gt; por_cxla_aux_ctl_u_cxrh_nid72 (CPM4_CMN600) Register</p><h1>por_cxla_aux_ctl_u_cxrh_nid72 (CPM4_CMN600) Register</h1>
+<h2>por_cxla_aux_ctl_u_cxrh_nid72 (CPM4_CMN600) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>por_cxla_aux_ctl_u_cxrh_nid72</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000920A08</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FC920A08</span> (CPM4_CMN)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x220000000180</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Functions as the auxiliary control register for CXLA.</td></tr>
+</table>
+<p></p>
+<h2>por_cxla_aux_ctl_u_cxrh_nid72 (CPM4_CMN600) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">63:47</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>crdgnt_cycle_count_th</td><td class="center">46:44</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x2</td><td>Maximum number of cycles that need to be elapsed since the end of previous TLP to send a credit grant message 3b000: 32 cycles 3b001: 64 cycles 3b010: 128 cycles 3b011: 256 cycles</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">43</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>crdgnt_crd_count_th</td><td class="center">42:40</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x2</td><td>Maximum number of credits that need to be accumulated to send a credit grant message 3b000: 16 credits 3b001: 32 credits 3b010: 64 credits 3b011: 128 credits</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">39</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>misc_timeout_th</td><td class="center">38:36</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Maximum number of cycles a MISC message packed into a TLP waits to complete/end the TLP; applies for message packing 3b000: same as idle_timeout_th 3b001: 4 cycles 3b010: 8 cycles 3b011: 16 cycles 3b100: 32 cycles</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">35</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>snp_timeout_th</td><td class="center">34:32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Maximum number of cycles a SNP message packed into a TLP waits to complete/end the TLP; applies for message packing 3b000: same as idle_timeout_th 3b001: 4 cycles 3b010: 8 cycles 3b011: 16 cycles 3b100: 32 cycles</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>reqdat_timeout_th</td><td class="center">30:28</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Maximum number of cycles a REQDAT message packed into a TLP waits to complete/end the TLP; applies for message packing 3b000: same as idle_timeout_th 3b001: 4 cycles 3b010: 8 cycles 3b011: 16 cycles 3b100: 32 cycles</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">27</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>snprsp_timeout_th</td><td class="center">26:24</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Maximum number of cycles a SNPRSP message packed into a TLP waits to complete/end the TLP; applies for message packing 3b000: same as idle_timeout_th 3b001: 4 cycles 3b010: 8 cycles 3b011: 16 cycles 3b100: 32 cycles</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">23</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>snpdat_timeout_th</td><td class="center">22:20</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Maximum number of cycles a SNPDAT message packed into a TLP waits to complete/end the TLP; applies for message packing 3b000: same as idle_timeout_th 3b001: 4 cycles 3b010: 8 cycles 3b011: 16 cycles 3b100: 32 cycles</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">19</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>reqrsp_timeout_th</td><td class="center">18:16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Maximum number of cycles a REQRSP message packed into a TLP waits to complete/end the TLP; applies for message packing 3b000: same as idle_timeout_th 3b001: 4 cycles 3b010: 8 cycles 3b011: 16 cycles 3b100: 32 cycles</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">15</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>rspdat_timeout_th</td><td class="center">14:12</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Maximum number of cycles a RSPDAT message packed into a TLP waits to complete/end the TLP; applies for message packing 3b000: same as idle_timeout_th 3b001: 4 cycles 3b010: 8 cycles 3b011: 16 cycles 3b100: 32 cycles</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">11</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>idle_timeout_th</td><td class="center">10:8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Maximum number of idle cycles a TLP waits for a message to pack to complete/end the TLP; applies for message packing 3b000: 4 cycles 3b001: 8 cycles 3b010: 16 cycles 3b011: 32 cycles</td></tr>
+<tr valign=top><td>tlp_timeout_en</td><td class="center"> 7</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Enables TLP timeout based on thresholds set for each message type; doesnt apply for idle timeout; applies for message packing</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 6:1</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>cg_disable</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disables CXLA architectural clock gates</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+<head>
+<title>por_hnf_aux_ctl_u_hnf_nid36 (CPM5_CMN600) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_cmn600.html")>CPM5_CMN600 Module</a> &gt; por_hnf_aux_ctl_u_hnf_nid36 (CPM5_CMN600) Register</p><h1>por_hnf_aux_ctl_u_hnf_nid36 (CPM5_CMN600) Register</h1>
+<h2>por_hnf_aux_ctl_u_hnf_nid36 (CPM5_CMN600) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>por_hnf_aux_ctl_u_hnf_nid36</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000404A08</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FC404A08</span> (CPM5_CMN)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x11C4C1000000002</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Functions as the auxiliary control register for HN-F.</td></tr>
+</table>
+<p></p>
+<h2>por_hnf_aux_ctl_u_hnf_nid36 (CPM5_CMN600) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">63:57</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>hnf_ord_stash_datapull_en</td><td class="center">56</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Enables stash datapull for ordered write stash requests</td></tr>
+<tr valign=top><td>hnf_shared_intv_disable</td><td class="center">55</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disables snoop requests to CHIB RN-F with shared copy</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">54:53</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>hnf_slc_lru_dualmode_insert_value</td><td class="center">52:51</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x3</td><td>Insertion value for Dual mode eLRU NOTE: Default is 2b11.</td></tr>
+<tr valign=top><td>hnf_slc_lru_staticmode_insert_value</td><td class="center">50:49</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x2</td><td>Insertion value for Static mode eLRU NOTE: Default is 2b10.</td></tr>
+<tr valign=top><td>hnf_slc_lru_slcsrc_insert_value</td><td class="center">48:47</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Insertion value if SLC source bit is set NOTE: Default is 2b00.</td></tr>
+<tr valign=top><td>hnf_slc_lru_sel_cnt_value</td><td class="center">46:45</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x2</td><td>Selection counter value for eLRU to determine which group policy is more effective 2b00: Sel counter is like an 8-bit range; upper limit is 255; middle point is 128 2b01: Sel counter is like a 9-bit range; upper limit is 511; middle point is 256 2b10: Sel counter is like a 10-bit range; upper limit is 1023; middle point is 512 2b11: Sel counter is like an 11-bit range; upper limit is 2047; middle point is 1024 NOTE: Default is 10-bit with counter reset to a value of 512.</td></tr>
+<tr valign=top><td>hnf_slc_lru_set_groups</td><td class="center">44:43</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Number of sets in monitor group for enhance LRU 2b00: 16 2b01: 32 2b10: 64 2b11: 128 NOTE: Default is 32 sets per monitor group. If cache size is small (128KB or less), there would be only one set per group.</td></tr>
+<tr valign=top><td>hnf_slc_lru_victim_disable</td><td class="center">42</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Disable enhanced LRU based victim selection for SLC 1b0: SLC victim selection is based on eLRU. 1b1: SLC victim selection is based on LFSR. NOTE: Victim selection for SF is always LFSR-based.</td></tr>
+<tr valign=top><td>hnf_slc_victim_qos_high</td><td class="center">41</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>SLC victim QoS behavior for SN write request 1b0: Each victim inherits the QoS value of the request which caused it 1b1: All victims use high QoS class (14)</td></tr>
+<tr valign=top><td>hnf_sf_snp_vec_disable</td><td class="center">40</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disables SF snoop vector when set</td></tr>
+<tr valign=top><td>hnf_stash_datapull_disable</td><td class="center">39</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disables HN-F stash data pull support when set</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">38:37</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>hnf_cu_excl_opt_en</td><td class="center">36</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>CleanUnique exclusive optimization enable</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">35:34</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>hnf_excl_snp_fwd_en</td><td class="center">33</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Snoop forwarding with exclusives enable</td></tr>
+<tr valign=top><td>hnf_rd_excl_opt_en</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>ReadNotSharedDirty exclusive optimization enable</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:17</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>hnf_poison_intr_en</td><td class="center">16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Enables reporting an interrupt by HN-F when poison is detected at SLC</td></tr>
+<tr valign=top><td>hnf_dct_disable</td><td class="center">15</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disables DCT when set</td></tr>
+<tr valign=top><td>wlu_alloc_on_hit</td><td class="center">14</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Forces WLU requests to allocate if the line hit in SLC</td></tr>
+<tr valign=top><td>sf_disable</td><td class="center">13</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disables SF</td></tr>
+<tr valign=top><td>cg_disable</td><td class="center">12</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disables HN-F architectural clock gates</td></tr>
+<tr valign=top><td>slc_por_init_disable</td><td class="center">11</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disables SLC and SF initialization on Reset</td></tr>
+<tr valign=top><td>frz_mon_on_ovfl</td><td class="center">10</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Freezes the exclusive monitors</td></tr>
+<tr valign=top><td>dis_seqreq_coll</td><td class="center"> 9</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>reserved</td></tr>
+<tr valign=top><td>dis_likelysh</td><td class="center"> 8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disables Likely Shared based allocations</td></tr>
+<tr valign=top><td>hnf_stash_disable</td><td class="center"> 7</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disables HN-F stash support</td></tr>
+<tr valign=top><td>dis_snp_once</td><td class="center"> 6</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>When set, disables SnpOnce and converts to SnpShared</td></tr>
+<tr valign=top><td>non_sh_no_alloc</td><td class="center"> 5</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disables SLC allocation for non-shareable cacheable transactions when set</td></tr>
+<tr valign=top><td>io_read_no_alloc</td><td class="center"> 4</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>When set, disables ReadOnce and ReadNoSnp allocation in SLC from RN-Is</td></tr>
+<tr valign=top><td>rev_qos_pool_alloc</td><td class="center"> 3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Reverses QoS pool allocation algorithm</td></tr>
+<tr valign=top><td>no_wu_alloc</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Disables WriteUnique/WriteLineUnique allocations in SLC when set</td></tr>
+<tr valign=top><td>hnf_honor_ewa</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>When set, postpones completion for writes where EWA=0 in the request until HN-F receives completion from MC or SBSX</td></tr>
+<tr valign=top><td>hnf_only_mode</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Enables HN-F only mode; disables SLC and SF when set</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

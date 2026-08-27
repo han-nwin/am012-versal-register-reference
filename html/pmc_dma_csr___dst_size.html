@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>DST_SIZE (PMC_DMA_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___pmc_dma_csr.html")>PMC_DMA_CSR Module</a> &gt; DST_SIZE (PMC_DMA_CSR) Register</p><h1>DST_SIZE (PMC_DMA_CSR) Register</h1>
+<h2>DST_SIZE (PMC_DMA_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>DST_SIZE</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000804</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F11C0804</span> (PMC_DMA0_CSR)<br/><span class="hex center">0x00F11D0804</span> (PMC_DMA1_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>DMA transfer payload for DMA stream-> memory data transfer</td></tr>
+</table>
+<p>Writing to this register starts a DMA transfer of length [size], moving data from the stream interface to memory [addr]. The register write puts the transfer request into the DST command FIFO. Reading this register will show the initial payload size; after the DMA has started, this field will be dynamically updated by the DST DMA unit to show the remaining payload size that the DMA must still complete. Whenever a BRESP is returned from the interconnect, the [size] value will decrement by 1. The update of this field applies to the head of the command FIFO only (the command being processed by the DMA). If two commands are written to the DMA, the readback will reflect the status of the first command until it is completed. At that time, the readback will update to reflect the status of the second command. If [size] is programmed to 0, and the DMA is started, the DONE interrupt and [mem_done] interrupt status bit will be asserted.</p>
+<h2>DST_SIZE (PMC_DMA_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:29</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>RESERVED. Return 0 when read. Writes ignored.</td></tr>
+<tr valign=top><td>size</td><td class="center">28:2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This field is used to specify the number of 32-bit words that the DMA module will transfer from stream to memory; the transfer size can be a multiple of a 32-bit word.</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 1:0</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

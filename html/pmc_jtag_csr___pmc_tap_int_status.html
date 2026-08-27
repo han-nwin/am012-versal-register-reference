@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<title>PMC_TAP_INT_STATUS (PMC_JTAG_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___pmc_jtag_csr.html")>PMC_JTAG_CSR Module</a> &gt; PMC_TAP_INT_STATUS (PMC_JTAG_CSR) Register</p><h1>PMC_TAP_INT_STATUS (PMC_JTAG_CSR) Register</h1>
+<h2>PMC_TAP_INT_STATUS (PMC_JTAG_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>PMC_TAP_INT_STATUS</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000000C</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F11A000C</span> (PMC_JTAG_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder> 6</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Interrupt status register for PMC_TAP errors</td></tr>
+</table>
+<p></p>
+<h2>PMC_TAP_INT_STATUS (PMC_JTAG_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>SLVERR</td><td class="center"> 5</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>A value of 1 in this register indicates that the slave error occurred. Program a value of 1 to clear this status.</td></tr>
+<tr valign=top><td>TAMPER_DETECT</td><td class="center"> 4</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>A value of 1 in this register means that<br/>tamper activity is detected. Write 1 to this field for clearing the status</td></tr>
+<tr valign=top><td>ENUM_DETECT</td><td class="center"> 3</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>A value of 1 in this register means that DPC detected enumerate command.<br/>Write 1 to this field for clearing the status.</td></tr>
+<tr valign=top><td>JRDBK_ERR</td><td class="center"> 2</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>A value of 1 in this register meants that an error occurred during the JRDBK instruction.<br/>This happens when there is no valid data from the slave boot interface at the time of shifting it out on TDO.<br/>Write 1 to this field for clearing the status.</td></tr>
+<tr valign=top><td>JCFG_ERR</td><td class="center"> 1</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>A value of 1 in this register means that an error occurred during JCONFIG instruction. This error happens when the slave boot interface is not ready to accept the data from the TAP.<br/>Write 1 to this field for clearing the status.</td></tr>
+<tr valign=top><td>TOGGLE_DETECT</td><td class="center"> 0</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>A value of 1 in this register means that an unwanted toggle is detected by the TAP controller on TDI/TCK/TMS.<br/>Write 1 to this field for clearing the status.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

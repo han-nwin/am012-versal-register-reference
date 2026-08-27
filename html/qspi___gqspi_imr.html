@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+<title>GQSPI_IMR (QSPI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___qspi.html")>QSPI Module</a> &gt; GQSPI_IMR (QSPI) Register</p><h1>GQSPI_IMR (QSPI) Register</h1>
+<h2>GQSPI_IMR (QSPI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>GQSPI_IMR</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000110</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1030110</span> (QSPI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000FBE</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Interrupt Masks</td></tr>
+</table>
+<p>Reads will return the status of the interrupt mask: 0: not masked (interrupt enabled) 1: masked interrupt (interrupt disabled) Writes are ignored. Software Driver name: XGQSPIPS_IMR_OFFSET Alternate register name: GQSPI_IMASK</p>
+<h2>GQSPI_IMR (QSPI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:12</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>RX_FIFO_EMPTY</td><td class="center">11</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>RxFIFO Empty<br/>Software Driver name: XGQSPIPS_IMR_RX_EMPTY_MASK</td></tr>
+<tr valign=top><td>Gen_FIFO_full</td><td class="center">10</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>FIFO full<br/>Software Driver name: XGQSPIPS_IMR_GF_FULL_MASK</td></tr>
+<tr valign=top><td>Gen_FIFO_not_full</td><td class="center"> 9</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Generic FIFO not full<br/>Software Driver name: XGQSPIPS_IMR_GF_NF_MASK</td></tr>
+<tr valign=top><td>TX_FIFO_EMPTY</td><td class="center"> 8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>TxFIFO Empty<br/>Software Driver name: XGQSPIPS_IMR_TX_EMPTY_MASK</td></tr>
+<tr valign=top><td>Gen_FIFO_Empty</td><td class="center"> 7</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Generic FIFO Empty<br/>Software Driver name: XGQSPIPS_IMR_GF_EMPTY_MASK</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 6</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>RX_FIFO_full</td><td class="center"> 5</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>RxFIFO full<br/>Software Driver name: XGQSPIPS_IMR_RXFULL_MASK</td></tr>
+<tr valign=top><td>RX_FIFO_not_empty</td><td class="center"> 4</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>RxFIFO not empty<br/>Software Driver name: XGQSPIPS_IMR_RXNEMPTY_MASK</td></tr>
+<tr valign=top><td>TX_FIFO_full</td><td class="center"> 3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>TxFIFO full<br/>Software Driver name: XGQSPIPS_IMR_TXFULL_MASK</td></tr>
+<tr valign=top><td>TX_FIFO_not_full</td><td class="center"> 2</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>TxFIFO not full<br/>Software Driver name: XGQSPIPS_IMR_TX_NF_MASK</td></tr>
+<tr valign=top><td>Poll_Time_Expire</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Poll Time out counter expire<br/>Software Driver name: XGQSPIPS_IMR_POLL_TOE_MASK</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 0</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<title>PRSR (DBG_R50_DBG) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___dbg_r50_dbg.html")>DBG_R50_DBG Module</a> &gt; PRSR (DBG_R50_DBG) Register</p><h1>PRSR (DBG_R50_DBG) Register</h1>
+<h2>PRSR (DBG_R50_DBG) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>PRSR</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000314</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F0A00314</span> (DBG_RPU0_DBG)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000001</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Device Powerdown and Reset Status Register</td></tr>
+</table>
+<p></p>
+<h2>PRSR (DBG_R50_DBG) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>Sticky_reset_status</td><td class="center"> 3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Sticky reset status bit. Thisbit is cleared on read.<br/>0 = the processor has not been reset since the last time this register was read.<br/>1 = the processor has been reset since the last time this register was read.<br/>This sticky bit is set to 1 when nRESETm is asserted. This bit is reset to 0 by PRESETDBGmn.</td></tr>
+<tr valign=top><td>Reset_status</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Reset status bit:<br/>0 = the processor is not held in reset<br/>1 = the processor isheld in reset.<br/>This bit reads 1 when nRESETm is asserted.</td></tr>
+<tr valign=top><td>Sticky_power_down_status</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Indicates if the core power domain has been powered down since the PRCR was last read.<br/>0 = the CPU has not been powered down since the last read.<br/>1 = the CPU has been powered down since the last read.<br/>If this bit is 1:<br/>. The contents of the core domain debug registers have been lost and must be reprogrammed.<br/>. Debug-APB transactions that access core domain debug registers receive an error response.<br/>This bit is cleared to 0 on a read.</td></tr>
+<tr valign=top><td>Power_down_status</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Indicates the status of the core power domain:<br/>0 = the CPU is powered-down, that is, it is in Dormant or Shutdown mode. Core-domain debug registers cannot be accessed.<br/>1 = the CPU is powered-up, that is, it is in Run or Standby mode. All debug registers can be accessed.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

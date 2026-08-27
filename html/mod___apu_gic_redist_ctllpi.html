@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+<title>APU_GIC_REDIST_CTLLPI Module</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> > APU_GIC_REDIST_CTLLPI Module</p><h1>APU_GIC_REDIST_CTLLPI Module</h1>
+<h2>APU_GIC_REDIST_CTLLPI Module Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Module Type</th><td width=80% class=noborder>APU_GIC_REDIST_CTLLPI Module</td></tr>
+<tr valign=top><th width=20% class=sumparam>Modules of this Type</th><td width=80% class=noborder>APU_GIC_REDIST_CTLLPI_0, APU_GIC_REDIST_CTLLPI_1</td></tr>
+<tr valign=top><th class=sumparam>Base Addresses</th><td class=noborder>
+<span class="hex center">0x00F9080000</span> (APU_GIC_REDIST_CTLLPI_0)<br/><span class="hex center">0x00F90A0000</span> (APU_GIC_REDIST_CTLLPI_1)</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>APU GIC Redistribution Control</td></tr>
+</table>
+<h2>APU_GIC_REDIST_CTLLPI Module Register Summary</h2>
+<table>
+<tr valign=top><th width=20%>Register Name</th><th width=10%>Offset Address</th><th width=10%>Width</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=40%>Description</th></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_ctlr.html")>GICR_CTLR</a></td><td class="hex center">0x0000000000</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Re-Distributor Control Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_iidr.html")>GICR_IIDR</a></td><td class="hex center">0x0000000004</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0001143B</td><td>Re-Distributor Implementer Identification Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_typer_lower.html")>GICR_TYPER_lower</a></td><td class="hex center">0x0000000008</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>Re-Distributor Type Register (lower)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_typer_upper.html")>GICR_TYPER_upper</a></td><td class="hex center">0x000000000C</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Re-Distributor Type Register (upper)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_waker.html")>GICR_WAKER</a></td><td class="hex center">0x0000000014</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000006</td><td>Power Management Control Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_propbaser_lower.html")>GICR_PROPBASER_lower</a></td><td class="hex center">0x0000000070</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPI Configuration Table Control Register (lower)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_propbaser_upper.html")>GICR_PROPBASER_upper</a></td><td class="hex center">0x0000000074</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPI Configuration Table Control Register (upper)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_pendbaser_lower.html")>GICR_PENDBASER_lower</a></td><td class="hex center">0x0000000078</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPI Pending Table Control Register (lower)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_pendbaser_upper.html")>GICR_PENDBASER_upper</a></td><td class="hex center">0x000000007C</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>LPI Pending Table Control Register (upper)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_pidr4.html")>GICR_PIDR4</a></td><td class="hex center">0x000000FFD0</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000044</td><td>Peripheral ID4 Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_pidr5.html")>GICR_PIDR5</a></td><td class="hex center">0x000000FFD4</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>Peripheral ID5 Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_pidr6.html")>GICR_PIDR6</a></td><td class="hex center">0x000000FFD8</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>Peripheral ID6 Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_pidr7.html")>GICR_PIDR7</a></td><td class="hex center">0x000000FFDC</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>Peripheral ID7 Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_pidr0.html")>GICR_PIDR0</a></td><td class="hex center">0x000000FFE0</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000093</td><td>Peripheral ID0 Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_pidr1.html")>GICR_PIDR1</a></td><td class="hex center">0x000000FFE4</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x000000B4</td><td>Peripheral ID1 Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_pidr2.html")>GICR_PIDR2</a></td><td class="hex center">0x000000FFE8</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0000003B</td><td>Peripheral ID2 Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_pidr3.html")>GICR_PIDR3</a></td><td class="hex center">0x000000FFEC</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>Peripheral ID3 Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_cidr0.html")>GICR_CIDR0</a></td><td class="hex center">0x000000FFF0</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0000000D</td><td>Component ID0 Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_cidr1.html")>GICR_CIDR1</a></td><td class="hex center">0x000000FFF4</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x000000F0</td><td>Component ID1 Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_cidr2.html")>GICR_CIDR2</a></td><td class="hex center">0x000000FFF8</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000005</td><td>Component ID2 Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("apu_gic_redist_ctllpi___gicr_cidr3.html")>GICR_CIDR3</a></td><td class="hex center">0x000000FFFC</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x000000B1</td><td>Component ID3 Register</td></tr>
+</table>
+<p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

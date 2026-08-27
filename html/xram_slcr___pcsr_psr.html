@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+<title>PCSR_PSR (XRAM_SLCR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___xram_slcr.html")>XRAM_SLCR Module</a> &gt; PCSR_PSR (XRAM_SLCR) Register</p><h1>PCSR_PSR (XRAM_SLCR) Register</h1>
+<h2>PCSR_PSR (XRAM_SLCR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>PCSR_PSR</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000008</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF950008</span> (XRAM_SLCR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00010001</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Programming status register for XRAM PCSR</td></tr>
+</table>
+<p></p>
+<h2>PCSR_PSR (XRAM_SLCR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:23</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved. Reads always return 0</td></tr>
+<tr valign=top><td>MEM_CLEAR_PASS_3_to_1</td><td class="center">22:20</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates MBIST clear operation success status for the memory groups 3 to 1. Following is the mapping.<br/>MEM_CLEAR_PASS_3_to_1[3] - A value of 1 means that mem clear on mem group 3 passed<br/>MEM_CLEAR_PASS_3_to_1[2] - A value of 1 means that mem clear on mem group 2 passed<br/>MEM_CLEAR_PASS_3_to_1[1] - A value of 1 means that mem clear on mem group 1 passed</td></tr>
+<tr valign=top><td>MEM_CLEAR_DONE_3_to_1</td><td class="center">19:17</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates MBIST clear operation completion status for the memory groups 3 to 1. Following is the mapping.<br/>MEM_CLEAR_DONE_3_to_1[3] - A value of 1 means that the mem clear on mem group 3 is complete<br/>MEM_CLEAR_DONE_3_to_1[2] - A value of 1 means that the mem clear on mem group 2 is complete<br/>MEM_CLEAR_DONE_3_to_1[1] - A value of 1 means that the mem clear on mem group 1 is complete</td></tr>
+<tr valign=top><td>ISO_PL_XRAM_STATUS</td><td class="center">16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Indicates the PL interface power isolation status. A value of 1 means that the PL-XRAM interface is in power isolation</td></tr>
+<tr valign=top><td>BISR_PASS</td><td class="center">15</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates BISR operation success status. A value of 1 means that the BISR operation is successful.</td></tr>
+<tr valign=top><td>BISR_DONE</td><td class="center">14</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates BISR operation completion status. A value of 1 means that the operation has been completed</td></tr>
+<tr valign=top><td>MEM_CLEAR_PASS_0</td><td class="center"> 7</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates MBIST clear operation success status for the memory group 0. A value of 1 means that the operation is successful.</td></tr>
+<tr valign=top><td>INCAL</td><td class="center"> 3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved. Reads always return 0</td></tr>
+<tr valign=top><td>SCAN_CLEAR_PASS</td><td class="center"> 2</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates scan clear operation success status. A value of 1 means that the operation is successful</td></tr>
+<tr valign=top><td>SCAN_CLEAR_DONE</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates scan-clear operation completion status. A value of 1 means that the operation has been completed</td></tr>
+<tr valign=top><td>PCSRLOCK</td><td class="center"> 0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x1</td><td>Indicates that all configuration and system registers are locked by PCSR_LOCK to prevent writes when asserted. Normal write operation is indicated when this bit reads a value of 0.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

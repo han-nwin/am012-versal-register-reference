@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>Spare_2_L (CPM4_DMA_ATTR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm4_dma_attr.html")>CPM4_DMA_ATTR Module</a> &gt; Spare_2_L (CPM4_DMA_ATTR) Register</p><h1>Spare_2_L (CPM4_DMA_ATTR) Register</h1>
+<h2>Spare_2_L (CPM4_DMA_ATTR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Spare_2_L</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000080</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCA70080</span> (CPM4_DMA_ATTR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Reserved spare register field for future use. This field provides the lower portion of a third spare register space and does not have any defined functional behavior in the current design.</td></tr>
+</table>
+<p>This register should only be written to during reset of the PCIe block Alternate register name: attr_dma_spare_2_l</p>
+<h2>Spare_2_L (CPM4_DMA_ATTR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>attr</td><td class="center">31:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Bits,Field,Recommended setting,Description<br/>[31:21],misc_cap[10:0],11h0,""Used to advertise configured capabilities and version information to software. Accessible in DMA_GLBL2_MISC_CAP register. Bits [31:11] defined in attr_dma_spare_2_h attribute register.<br/>misc_cap[10:2]: Reserved 9h0<br/>misc_cap[1]: FLR ENABLE<br/>misc_cap[0]: MAILBOX_ENABLE""[20],st_rx_msg_if_en,1b0,"" If set, send vdm to the streaming i/f""[19],exp_rom_bar_to_axil,1b0,"" If set, send hits to bar 6 (exp rom) to axi-lite""[18:15],Reserved,4h0,Reserved<br/>[14],trq_timeout_dat,1h0,"" If set, return all 1 for tcp timeout data, else all 0""[13],trq_timeout_rsp,1h0,"" If set, return all slv_err for tcp timeout response, else okay""[12:11],Reserved,2h0,Reserved<br/>[10],axi_slv_brdge_range,1h0,"" Specifies the size of the Bridge slave address aperture on AXI-MM. 1b1: 16M, 1b0: 256M""[9:0],Reserved,10h0,Reserved</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

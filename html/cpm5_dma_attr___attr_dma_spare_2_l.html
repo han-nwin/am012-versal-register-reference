@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>attr_dma_spare_2_l (CPM5_DMA_ATTR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm5_dma_attr.html")>CPM5_DMA_ATTR Module</a> &gt; attr_dma_spare_2_l (CPM5_DMA_ATTR) Register</p><h1>attr_dma_spare_2_l (CPM5_DMA_ATTR) Register</h1>
+<h2>attr_dma_spare_2_l (CPM5_DMA_ATTR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>attr_dma_spare_2_l</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000078</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCE10078</span> (CPM5_DMA0_ATTR)<br/><span class="hex center">0x00FCE90078</span> (CPM5_DMA1_ATTR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>DMA configuration attributes<br/>Bits, Field, Recd Settings, Description<br/>[31:21], misc_cap,<br/>Misc capability registers, register accessible<br/>[20],st_rx_msg_if_en , If set, send vdm to the streaming i/f<br/>[19],exp_rom_bar_to_axil, If set, send hits to bar 6 (exp rom) to axi-lite<br/>[18],pcie_rq_vf_bme_check_dis, If set, bme for vfs will be assumed to be true.<br/>[17],dsc_upd_ovf_dis, If set, disable descriptor overflow detection.<br/>[16],tm_dsc_sts_pidx_en, If set, send out pidx instead of new descriptors available.<br/>[15],dsc_ctxt_is_mm_en, If set, the interface (st or mm) is determined by sw_ctxt.sts.is_mm instead of dsc_sz.<br/>[14],trq_timeout_dat, If set, return all 1 for tcp timeout data, else all 0<br/>[13],trq_timeout_rsp, If set, return all slv_err for tcp timeout response, else okay<br/>[12],dsc_ctxt_err_on_rcp_ur_ca_dis, If set, the context error bit will not be set if a dsc fetch receives an ur_ca error including bme check failure<br/>[11],cfg_mgmt_ep_wr_dis, 1b1: Disable CFG MGMT Write in EP and back to legacy; 1b0: Enable<br/>[10],axi_slv_brdge_range, 1b1: 16M, 1b0: 256M<br/>[9],dsc_ctxt_err_on_rcp_flr_dis, If set, the context error bit will be set if a dsc fetch receives an flr abort<br/>[8],dma_rq_0len_dis, If set, disble 0 length read support.<br/>[7],ign_byp_irq_arm, If set, in bypass mode ignore the irq arm bit<br/>[6],dma_mm_linkdown_reset_dis, If set, do not reset mm engine rrq, wrq fifos<br/>[5],bme_clr_on_usr_flr_done, If set, bme will be cleared if user signals flr done for function.<br/>[4],dma_rst_rc_rdy, If set, assert rc_tready when dma in under reset.<br/>[3],ign_pidx_upd_on_irq_arm, If irq_arm bit is set by trq write, do not update the pidx<br/>[2],use_stm_dsc_format, Makes QDMA work on STM descriptor format<br/>[1],dma_aximm_rsp_clr, Clear aximm rsp count for channel when run bit is asserted.<br/>[0], dsc_qinv_on_err_dis, Invalidate queue on error disable</td></tr>
+</table>
+<p>This register should only be written to during reset of the PCIe block</p>
+<h2>attr_dma_spare_2_l (CPM5_DMA_ATTR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>attr</td><td class="center">31:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>DMA configuration attributes<br/>Bits, Field, Recd Settings, Description<br/>[31:21], misc_cap,<br/>Misc capability registers, register accessible<br/>[20],st_rx_msg_if_en , If set, send vdm to the streaming i/f<br/>[19],exp_rom_bar_to_axil, If set, send hits to bar 6 (exp rom) to axi-lite<br/>[18],pcie_rq_vf_bme_check_dis, If set, bme for vfs will be assumed to be true.<br/>[17],dsc_upd_ovf_dis, If set, disable descriptor overflow detection.<br/>[16],tm_dsc_sts_pidx_en, If set, send out pidx instead of new descriptors available.<br/>[15],dsc_ctxt_is_mm_en, If set, the interface (st or mm) is determined by sw_ctxt.sts.is_mm instead of dsc_sz.<br/>[14],trq_timeout_dat, If set, return all 1 for tcp timeout data, else all 0<br/>[13],trq_timeout_rsp, If set, return all slv_err for tcp timeout response, else okay<br/>[12],dsc_ctxt_err_on_rcp_ur_ca_dis, If set, the context error bit will not be set if a dsc fetch receives an ur_ca error including bme check failure<br/>[11],cfg_mgmt_ep_wr_dis, 1b1: Disable CFG MGMT Write in EP and back to legacy; 1b0: Enable<br/>[10],axi_slv_brdge_range, 1b1: 16M, 1b0: 256M<br/>[9],dsc_ctxt_err_on_rcp_flr_dis, If set, the context error bit will be set if a dsc fetch receives an flr abort<br/>[8],dma_rq_0len_dis, If set, disble 0 length read support.<br/>[7],ign_byp_irq_arm, If set, in bypass mode ignore the irq arm bit<br/>[6],dma_mm_linkdown_reset_dis, If set, do not reset mm engine rrq, wrq fifos<br/>[5],bme_clr_on_usr_flr_done, If set, bme will be cleared if user signals flr done for function.<br/>[4],dma_rst_rc_rdy, If set, assert rc_tready when dma in under reset.<br/>[3],ign_pidx_upd_on_irq_arm, If irq_arm bit is set by trq write, do not update the pidx<br/>[2],use_stm_dsc_format, Makes QDMA work on STM descriptor format<br/>[1],dma_aximm_rsp_clr, Clear aximm rsp count for channel when run bit is asserted.<br/>[0], dsc_qinv_on_err_dis, Invalidate queue on error disable</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

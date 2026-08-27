@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+<title>IRQ_Status (OSPI) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___ospi.html")>OSPI Module</a> &gt; IRQ_Status (OSPI) Register</p><h1>IRQ_Status (OSPI) Register</h1>
+<h2>IRQ_Status (OSPI) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>IRQ_Status</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000040</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1010040</span> (OSPI)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Interrupt Status</td></tr>
+</table>
+<p>The status bits in this register are set when the described event occurs and the interrupt is enabled in the Intr_Enable register. When any of these bits are set, the interrupt output is asserted high. Clear a bit writing a 1 to it; writing 0 has no effect. Alternate register name: irq_status_reg</p>
+<h2>IRQ_Status (OSPI) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:20</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved<br/>Note: Field name reference: irq_stat_resv_fld</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">15</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved<br/>Note: Field name reference: irq_stat_resv1_fld</td></tr>
+<tr valign=top><td>stig_reg_int</td><td class="center">14</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>The controller is ready for getting another STIG request.<br/>Note: Field name reference: stig_req_int_fld</td></tr>
+<tr valign=top><td>poll_exp_int</td><td class="center">13</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>The maximum number of programmed polls cycles is expired<br/>Note: Field name reference: poll_exp_int_fld</td></tr>
+<tr valign=top><td>indrd_sram_full</td><td class="center">12</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Indirect Read Partition overflow: Indirect Read Partition of SRAM is full and unable to immediately complete indirect operation<br/>Note: Field name reference: indrd_sram_full_fld</td></tr>
+<tr valign=top><td>illegal_access_det</td><td class="center"> 5</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Illegal AHB access has been detected. AHB wrapping bursts and the use of SPLIT/RETRY accesses will cause this error interrupt to trigger.<br/>Note: Field name reference: illegal_access_det_fld</td></tr>
+<tr valign=top><td>prot_wr_attempt</td><td class="center"> 4</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Write to protected area was attempted and rejected.<br/>Note: Field name reference: prot_wr_attempt_fld</td></tr>
+<tr valign=top><td>indirect_op_done</td><td class="center"> 2</td><td class="tooltip3rr">wtc<span class="tooltiptext2rr">Readable, write a 1 to clear</span></td><td class="hex center">0x0</td><td>Indirect Operation Complete: Controller has completed last triggered indirect operation<br/>Note: Field name reference: indirect_op_done_fld</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

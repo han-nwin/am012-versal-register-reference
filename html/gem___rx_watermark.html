@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+<title>Rx_Watermark (GEM) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___gem.html")>GEM Module</a> &gt; Rx_Watermark (GEM) Register</p><h1>Rx_Watermark (GEM) Register</h1>
+<h2>Rx_Watermark (GEM) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Rx_Watermark</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000007C</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF0C007C</span> (GEM0)<br/><span class="hex center">0x00FF0D007C</span> (GEM1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>RxFIFO Watermark Levels for Pause Frames</td></tr>
+</table>
+<p>This register contains the high and low watermarks for automatic transmission of pause frames. The watermarks are compared against the internal signal rx_dpram_fill_lvl signal which is readable in the dpram_fill_dbg register; rx_dpram_fill_lvl indicates the number of words used in the Rx SRAM (word length is configuration dependent and may be 4, 8 and 16 bytes). A value of zero in a field disables the corresponding functionality Note: The Pause_Time register controls the pause frame generation depending on the RX SRAM fill level. When the RX SRAM fill level decreases and breaches [rx_low_watermark] value, a request for more data occurs; GEM transmit sends a frame with '0' Pause_time. Pause_time is a 2-byte field in the Ethernet frame. A value of 0 in Pause_Time register indicates the other side to abort pause if its in pause state. If its not in pause state , nothing different happens. Alternate register name: rx_water_mark</p>
+<h2>Rx_Watermark (GEM) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>rx_low_watermark</td><td class="center">31:16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Receive water mark register. If this field is non-zero and the last pause frame transmitted was non-zero then a zero length pause frame is transmitted when the receive SRAM fill level falls below this value.</td></tr>
+<tr valign=top><td>rx_high_watermark</td><td class="center">15:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>If this field is non-zero and the Rx SRAM fill level exceeds this value, then a pause frame is transmitted.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

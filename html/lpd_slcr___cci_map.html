@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+<title>CCI_MAP (LPD_SLCR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___lpd_slcr.html")>LPD_SLCR Module</a> &gt; CCI_MAP (LPD_SLCR) Register</p><h1>CCI_MAP (LPD_SLCR) Register</h1>
+<h2>CCI_MAP (LPD_SLCR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>CCI_MAP</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000A008</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF41A008</span> (LPD_SLCR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>CCI Port Striping Control</td></tr>
+</table>
+<p>Alternate register name: LPD_CCI</p>
+<h2>CCI_MAP (LPD_SLCR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:25</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved</td></tr>
+<tr valign=top><td>addrmap</td><td class="center">24:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Control the interleaving/mapping scheme for the address decoder in the six CCI incoming ports.<br/>Bit [0], Striping Mode Across AXI Output Ports to NoC:<br/>1: Two memory ports, see bit [1]; applies to Bits [1, 5, 9, 13, 17, and 21]<br/>0: All four AXI memory ports: AXI 2, 3, 4, and 5<br/>Note: This field is applied to all 6 address decoders on the incoming ports.<br/>Address Decoder Control for ACE-Lite 0 Port from CPM and TBU3:<br/>Bit [1], Striping Across AXI Outgoing Ports to NoC Interconnect:<br/>* 0: Striping across AXI 2 and AXI 3 only<br/>* 1: Striping across AXI 4 and AXI 5 only<br/>* Note: This bit is only valid when Bit[0] = 1.<br/>Bits [4:2], Byte Stripe Size:<br/>* 000: 4096 bytes<br/>* 001: 2048 bytes<br/>* 010: 1024 bytes<br/>* 011:<br/>512 bytes<br/>* 100:<br/>256 bytes<br/>* 101: 128 bytes<br/>* 110, 111: reserved<br/>Address Decoder Control for ACE-Lite 1 Port from NoC and TBU2:<br/>Bit [5], Striping Across AXI Ports Outgoing Ports to NoC Interconnect<br/>Bits [8:6], Byte Stripe Size<br/>Address Decoder Control for ACE-Lite 2 Port from NoC and TBU1:<br/>Bit [9], Striping Across AXI Ports Outgoing Ports to NoC Interconnect<br/>Bits [12:10], Byte Stripe Size<br/>Address Decoder Control for ACE-Lite 3 Port from LPD and TBU0:<br/>Bit [13], Striping Across AXI Ports Outgoing Ports to NoC Interconnect<br/>Bits [16:14], Byte Stripe Size<br/>Address Decoder Control for ACE 4 Port from APU:<br/>Bit [17], Striping Across AXI Ports Outgoing Ports to NoC Interconnect<br/>Bits [20:18], Byte Stripe Size<br/>Address Decoder Control for ACE 5 Port from PL:<br/>Bit [21], Striping Across AXI Ports Outgoing Ports to NoC Interconnect<br/>Bits [24:22], Byte Stripe Size</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+<head>
+<title>CPM4_CRX Module</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> > CPM4_CRX Module</p><h1>CPM4_CRX Module</h1>
+<h2>CPM4_CRX Module Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Module Type</th><td width=80% class=noborder>CPM4_CRX Module</td></tr>
+<tr valign=top><th width=20% class=sumparam>Modules of this Type</th><td width=80% class=noborder>CPM4_CRX</td></tr>
+<tr valign=top><th class=sumparam>Base Addresses</th><td class=noborder>
+<span class="hex center">0x00FCA00000</span> (CPM4_CRX)</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>CPM4 Clock and Resets Controllers (aka CPM_CRCPM)</td></tr>
+</table>
+<h2>CPM4_CRX Module Register Summary</h2>
+<table>
+<tr valign=top><th width=20%>Register Name</th><th width=10%>Offset Address</th><th width=10%>Width</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=40%>Description</th></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___apb_err.html")>APB_ERR</a></td><td class="hex center">0x0000000000</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Address Decode Error Signal (SLVERR) Enable</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___apb_isr.html")>APB_ISR</a></td><td class="hex center">0x0000000004</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Interrupt Status</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___apb_imr.html")>APB_IMR</a></td><td class="hex center">0x0000000008</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000001</td><td>Interrupt Mask</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___apb_ier.html")>APB_IER</a></td><td class="hex center">0x000000000C</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Interrupt Enable</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___apb_idr.html")>APB_IDR</a></td><td class="hex center">0x0000000010</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Interrupt Disable</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___wprot.html")>WPROT</a></td><td class="hex center">0x0000000030</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>CRF Write Protection Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___cpll_ctrl.html")>CPLL_CTRL</a></td><td class="hex center">0x0000000040</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00004809</td><td>CPM PLL Clock Control (CPLL)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___cpll_cfg.html")>CPLL_CFG</a></td><td class="hex center">0x0000000044</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x02000000</td><td>Helper data. Values are to be looked up in a table from Data Sheet based on FBDIV value</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___cpll_status.html")>CPLL_STATUS</a></td><td class="hex center">0x0000000050</td><td class="center"> 8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000004</td><td>CPLL Status</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___cpm_core_ref_ctrl.html")>CPM_CORE_REF_CTRL</a></td><td class="hex center">0x0000000100</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x02002500</td><td>Enable and Divider controls for cpm_core_clk. All CCB features (CMN, L2, Address Remap) run on this clock</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___cpm_lsbus_ref_ctrl.html")>CPM_LSBUS_REF_CTRL</a></td><td class="hex center">0x0000000104</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x02002500</td><td>Enable and Divider controls for cpm_lsbus_clk. All configuration and interrupt registers run on this clock</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___cpm_dbg_ref_ctrl.html")>CPM_DBG_REF_CTRL</a></td><td class="hex center">0x0000000108</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x02002500</td><td>Enable and Divider controls for cpm_dbg_clk. All SOC Debug features run on this clock</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___safety_chk.html")>SAFETY_CHK</a></td><td class="hex center">0x0000000150</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Safety endpoint connectivity check Register: Safety Requirement to provide a RW register that<br/>will allow S/W to check the connectivity of a connection without impacting the functional path</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___rst_dbg.html")>RST_DBG</a></td><td class="hex center">0x0000000300</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>Reset for SOC Debug Logic</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___rst_pcie_config.html")>RST_PCIE_CONFIG</a></td><td class="hex center">0x0000000304</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>Reset for PCIe configuration Registers (PCIE_ATTRIB*)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___rst_pcie_core0.html")>RST_PCIE_CORE0</a></td><td class="hex center">0x0000000308</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>Reset for PCIe core0</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___rst_pcie_core1.html")>RST_PCIE_CORE1</a></td><td class="hex center">0x000000030C</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>Reset for PCIe core1</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___rst_cmn.html")>RST_CMN</a></td><td class="hex center">0x0000000314</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>Reset for CMN block</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___rst_l2_0.html")>RST_L2_0</a></td><td class="hex center">0x0000000318</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>Reset for L2 block (includes CHI RegSlice and interrupt synchronization)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___rst_l2_1.html")>RST_L2_1</a></td><td class="hex center">0x000000031C</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>Reset for L2 block (includes CHI RegSlice and interrupt synchronization)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___rst_addr_remap.html")>RST_ADDR_REMAP</a></td><td class="hex center">0x0000000320</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>Reset for Address Remap block</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___rst_cpi0.html")>RST_CPI0</a></td><td class="hex center">0x0000000324</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>Reset for CPI0</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cpm4_crx___rst_cpi1.html")>RST_CPI1</a></td><td class="hex center">0x0000000328</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>Reset for CPI1</td></tr>
+</table>
+<p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

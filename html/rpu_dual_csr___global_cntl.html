@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+<title>GLOBAL_CNTL (RPU_DUAL_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___rpu_dual_csr.html")>RPU_DUAL_CSR Module</a> &gt; GLOBAL_CNTL (RPU_DUAL_CSR) Register</p><h1>GLOBAL_CNTL (RPU_DUAL_CSR) Register</h1>
+<h2>GLOBAL_CNTL (RPU_DUAL_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>GLOBAL_CNTL</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000000</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF9A0000</span> (RPU_DUAL_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000050</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Global Control Register for the RPUs</td></tr>
+</table>
+<p>Alternate register name: RPU_GLBL_CNTL</p>
+<h2>GLOBAL_CNTL (RPU_DUAL_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:11</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved for future use</td></tr>
+<tr valign=top><td>GIC_AXPROT</td><td class="center">10</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This bit drives AxPROT[1] of LLPP (Low-Latency Peripheral Port) AXI bus going to GIC.<br/>0 = All R5 transactions to GIC are secure<br/>1 = All R5 transactions to GIC are nonsecure</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 9</td><td class="tooltip3rr grayback">raz<span class="tooltiptext2rr">Read as zero</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved for future use</td></tr>
+<tr valign=top><td>TCM_CLK_CNTL</td><td class="center"> 8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Gate Clocks to TCMs<br/>0 = Clock is not gated to TCMs<br/>1 = Clock is gated to all TCMs (Both R5_0 and R5_1)</td></tr>
+<tr valign=top><td>TCM_WAIT</td><td class="center"> 7</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Insert Wait states in TCM access<br/>0 = No wait state inserted on TCM accessed<br/>1 = Insert single cycle wait on every TCM response (ATCM , B0TCM & B1TCM)</td></tr>
+<tr valign=top><td>TCM_COMB</td><td class="center"> 6</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Combine R5_0 and R5_1 TCM together<br/>0 = Use 128KB TCM with R5_0 and 128KB TCM with R5_1<br/>1 = Combine R5_0 and R5_1 TCM together, 256KB TCM is visible on R5_0</td></tr>
+<tr valign=top><td>TEINIT</td><td class="center"> 5</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Detemines exception handling state at reset<br/>0 = ARM<br/>1 = Thumb</td></tr>
+<tr valign=top><td>SLCLAMP</td><td class="center"> 4</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Output clamping on redundant processor:<br/>0: disabled (not clamped)<br/>1: enabled (outputs are clamped; required for lockstep mode)</td></tr>
+<tr valign=top><td>SLSPLIT</td><td class="center"> 3</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>0 = Both R5s are working in Lockstep (aka Safety) mode<br/>1 = Both R5s are working in Split (aka Performance) mode</td></tr>
+<tr valign=top><td>DBGNOCLKSTOP</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>0 = The CPU can gate its clock entering in standby mode<br/>1 = The CPU does not stop its clocks or assert nCLKSTOPPEDm when entering in standby</td></tr>
+<tr valign=top><td>CFGIE</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Instruction Endianness<br/>0 = Little Endian instruction fetch is used<br/>1 = Big Endian intruction fetch is used</td></tr>
+<tr valign=top><td>CFGEE</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Data Endianness<br/>0 = Byte invariant little-endian data during exception handling<br/>1 = Byte invariant big-endian data during exception handling</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+<title>SECURE_BOOT_STATE (PLM_RTCA) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___plm_rtca.html")>PLM_RTCA Module</a> &gt; SECURE_BOOT_STATE (PLM_RTCA) Register</p><h1>SECURE_BOOT_STATE (PLM_RTCA) Register</h1>
+<h2>SECURE_BOOT_STATE (PLM_RTCA) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>SECURE_BOOT_STATE</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000016C</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F201416C</span> (PLM_RTCA)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Secure Boot State Information from RCU execution of boot.</td></tr>
+</table>
+<p></p>
+<h2>SECURE_BOOT_STATE (PLM_RTCA) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>ROM_DONE</td><td class="center">31</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates if RCU Boot Operations have completed:<br/>0x1 = RCU Boot Operations Complete<br/>0x0 = Not Complete / In Progress</td></tr>
+<tr valign=top><td>SL_TRIGGERED</td><td class="center">30</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates if the Secure Lockdown Process was initiated by the RCU:<br/>0x1 = Secure Lockdown Started<br/>0x0 = Not Started</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">29:10</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>CM_BH_STATUS</td><td class="center"> 9</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates if Differential Power Analysis (DPA) Countermeasures are enabled in the boot image:<br/>0x1 = Enabled<br/>0x0 = Disabled</td></tr>
+<tr valign=top><td>AES_CMKAT_ENABLED</td><td class="center"> 8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates if the DPA Countermeasures KAT was executed by the RCU during boot:<br/>0x1 = KAT Executed<br/>0x0 = Not executed</td></tr>
+<tr valign=top><td>AES_KAT_ENABLED</td><td class="center"> 7</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates if the AES KAT was executed by the RCU during boot:<br/>0x1 = KAT Executed<br/>0x0 = Not executed</td></tr>
+<tr valign=top><td>ECC_KAT_ENABLED</td><td class="center"> 6</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates if the ECC KAT using National Institute of Standards (NIST) P-384 curve was executed by the RCU during boot:<br/>0x1 = KAT Executed<br/>0x0 = Not executed</td></tr>
+<tr valign=top><td>RSA_KAT_ENABLED</td><td class="center"> 5</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates if the RSA KAT was executed by the RCU during boot:<br/>0x1 = KAT Executed<br/>0x0 = Not executed</td></tr>
+<tr valign=top><td>SHA_KAT_ENABLED</td><td class="center"> 4</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates if the SHA-3/384 KAT was executed by the RCU during boot:<br/>0x1 = KAT Executed<br/>0x0 = Not executed</td></tr>
+<tr valign=top><td>DAP_ENABLED</td><td class="center"> 3</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates the status of the Debug Access Port (DAP):<br/>0x1 = DAP Enabled<br/>0x0 = Disabled</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center"> 2</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>DECRYPT_DONE</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates decryption status of PLM and PMC CDO partitions loaded by RCU:<br/>0x1 = Decryption of image complete and successful<br/>0x0 = Not performed or not successful</td></tr>
+<tr valign=top><td>AUTH_DONE</td><td class="center"> 0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Indicates Authentication Status of PLM and PMC CDO partitions loaded by RCU:<br/>0x1 = Authentication of image complete and successful<br/>0x0 = Not performed or not successful</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+<title>PMC_EFUSE_CTRL Module</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> > PMC_EFUSE_CTRL Module</p><h1>PMC_EFUSE_CTRL Module</h1>
+<h2>PMC_EFUSE_CTRL Module Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Module Type</th><td width=80% class=noborder>PMC_EFUSE_CTRL Module</td></tr>
+<tr valign=top><th width=20% class=sumparam>Modules of this Type</th><td width=80% class=noborder>PMC_EFUSE_CTRL</td></tr>
+<tr valign=top><th class=sumparam>Base Addresses</th><td class=noborder>
+<span class="hex center">0x00F1240000</span> (PMC_EFUSE_CTRL)</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>PMC eFuse Controller</td></tr>
+</table>
+<h2>PMC_EFUSE_CTRL Module Register Summary</h2>
+<table>
+<tr valign=top><th width=20%>Register Name</th><th width=10%>Offset Address</th><th width=10%>Width</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=40%>Description</th></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___wr_lock.html")>WR_Lock</a></td><td class="hex center">0x0000000000</td><td class="center">16</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>Register Module Write Lock Control</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___config.html")>Config</a></td><td class="hex center">0x0000000004</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Configuration. Reset by POR only.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___status.html")>Status</a></td><td class="hex center">0x0000000008</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>Status. Reset by POR only.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___efuse_pgm_addr.html")>EFuse_Pgm_Addr</a></td><td class="hex center">0x000000000C</td><td class="center">32</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>eFuse Program Bit Address. Reset by POR only.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___efuse_rd_addr.html")>EFuse_RD_Addr</a></td><td class="hex center">0x0000000010</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>eFuse Read Address. Reset by POR only.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___efuse_rd_data.html")>EFuse_RD_Data</a></td><td class="hex center">0x0000000014</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>eFuse Read Data. Reset by POR only.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___tpgm.html")>TPGM</a></td><td class="hex center">0x0000000018</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Program Strobe Width. Reset by POR only.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___trd.html")>TRD</a></td><td class="hex center">0x000000001C</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000019</td><td>Normal Read Strobe Width. Reset by POR only.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___tsu_h_ps.html")>TSU_H_PS</a></td><td class="hex center">0x0000000020</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x000000FF</td><td>PS to STROBE timing. Reset by POR only.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___tsu_h_ps_cs.html")>TSU_H_PS_CS</a></td><td class="hex center">0x0000000024</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000011</td><td>PS to CS timing. Reset by POR only.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___trdm.html")>TRDM</a></td><td class="hex center">0x0000000028</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0000003A</td><td>Margin Read Strobe Width. Reset by POR only.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___tsu_h_cs.html")>tsu_h_cs</a></td><td class="hex center">0x000000002C</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000016</td><td>CS to STROBE timing. Reset by POR only.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___efuse_isr.html")>EFuse_ISR</a></td><td class="hex center">0x0000000030</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>EFuse Interrupt Status</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___efuse_imr.html")>EFuse_IMR</a></td><td class="hex center">0x0000000034</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x80007FFF</td><td>EFuse Interrupt Mask</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___efuse_ier.html")>EFuse_IER</a></td><td class="hex center">0x0000000038</td><td class="center">32</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>EFuse Interrupt Enable</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___efuse_idr.html")>EFuse_IDR</a></td><td class="hex center">0x000000003C</td><td class="center">32</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>EFuse Interrupt Disable</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("pmc_efuse_ctrl___efuse_cache_load.html")>EFuse_Cache_Load</a></td><td class="hex center">0x0000000040</td><td class="center">32</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>EFuse Cache Load</td></tr>
+</table>
+<p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

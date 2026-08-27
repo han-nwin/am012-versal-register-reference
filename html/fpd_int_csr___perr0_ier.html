@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+<head>
+<title>PERR0_IER (FPD_INT_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___fpd_int_csr.html")>FPD_INT_CSR Module</a> &gt; PERR0_IER (FPD_INT_CSR) Register</p><h1>PERR0_IER (FPD_INT_CSR) Register</h1>
+<h2>PERR0_IER (FPD_INT_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>PERR0_IER</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000068</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FD370068</span> (FPD_INT_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Parity Error Interrupt Enable for Misc Ports</td></tr>
+</table>
+<p>Alternate register name: IR_ENABLE_PERR</p>
+<h2>PERR0_IER (FPD_INT_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:30</td><td class="tooltip3rr grayback">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>FPD_APB_INT_CSR</td><td class="center">29</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to FPD_INT_CSR APB programming interface write data (ePort)<br/>Note: Field name reference: intfpd_config_apb_apb</td></tr>
+<tr valign=top><td>FPD_APB_CCI_CSR</td><td class="center">28</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to CCI APB programming interface write data (ePort)<br/>Note: Field name reference: intfpd_gp_cci_apb</td></tr>
+<tr valign=top><td>FPD_APB_SWDT</td><td class="center">27</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to SWDT APB programming interface write data (ePort)<br/>Note: Field name reference: intfpd_wdt_apb</td></tr>
+<tr valign=top><td>FPD_APB_SMMU</td><td class="center">26</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to SMMU APB programming interface write data (ePort)<br/>Note: Field name reference: intfpd_smmu_apb</td></tr>
+<tr valign=top><td>FPD_APB_CCI_CORE</td><td class="center">25</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to FPD_CCI_CORE APB programming interface write data (ePort)<br/>Note: Field name reference: intfpd_main_cci_apb</td></tr>
+<tr valign=top><td>FPD_APB_SLCR_SECURE</td><td class="center">24</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to SLCR_SECURE APB programming interface write data (ePort)<br/>Note: Field name reference: intfpd_fpdslcrsecure_apb</td></tr>
+<tr valign=top><td>FPD_APB_SLCR</td><td class="center">23</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to SLCR APB programming interface write data (ePort)<br/>Note: Field name reference: intfpd_fpdslcr_apb</td></tr>
+<tr valign=top><td>FPD_APB_PERIPHERAL</td><td class="center">22</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to APB programming interfaces write data (ePort)<br/>Note: Field name reference: intfpd_clkrtdctrlf_apb</td></tr>
+<tr valign=top><td>FPD_APB_APU</td><td class="center">21</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to APU APB programming interface write data (ePort)<br/>Note: Field name reference: intfpd_apu_apb</td></tr>
+<tr valign=top><td>FPD_APB_PLACELITE</td><td class="center">19</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to PL_AXILITE_FPD APB programming interface write data (ePort)<br/>Note: Field name reference: intfpd_afifm2_apb</td></tr>
+<tr valign=top><td>FPD_APB_PLAXI</td><td class="center">18</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to PL_AXI_FPD APB programming interface write data (ePort)<br/>Note: Field name reference: intfpd_afifm0_apb</td></tr>
+<tr valign=top><td>FPD_AXI_SMMU</td><td class="center">17</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to SMMU TCU AXI programming interface write data<br/>Note: Field name reference: intfpd_intfpdtcuprog</td></tr>
+<tr valign=top><td>FPD_AXI_DBG</td><td class="center">16</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to CoreSight AXI interface write data<br/>Note: Field name reference: intfpd_dbg</td></tr>
+<tr valign=top><td>FPD_APB_AFIFS</td><td class="center">15</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to PL AXI interface write data<br/>Note: Field name reference: coresw_afifs_slave</td></tr>
+<tr valign=top><td>FPD_TBU5_NOC</td><td class="center">14</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD TBU5 to NoC channel 2 AXI interface write data<br/>Note: Field name reference: ps_noc_nci_axi1</td></tr>
+<tr valign=top><td>FPD_TBU4_NOC</td><td class="center">13</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD TBU4 to NoC channel 3 AXI interface write data<br/>Note: Field name reference: ps_noc_nci_axi0</td></tr>
+<tr valign=top><td>FPD_AXI_GIC</td><td class="center">12</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD to GIC AXI data interface read data<br/>Note: Field name reference: gicsw1_gic</td></tr>
+<tr valign=top><td>GIC_AXI_FPD</td><td class="center">11</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>GIC to FPD AXI data interface write data<br/>Note: Field name reference: gic_intfpd</td></tr>
+<tr valign=top><td>DBG_AXI_FPD</td><td class="center">10</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>CoreSight to FPD SMMU TBU5 AXI interface read data<br/>Note: Field name reference: dbg_intfpd_axi</td></tr>
+<tr valign=top><td>FPD_CCI5_AXI_NOC</td><td class="center"> 9</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD CCI M5 to NoC channel 3 AXI interface write data<br/>Note: Field name reference: cci_noc_mem5</td></tr>
+<tr valign=top><td>FPD_CCI4_AXI_NOC</td><td class="center"> 8</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD CCI M4 to NoC channel 2 AXI interface write data<br/>Note: Field name reference: cci_noc_mem4</td></tr>
+<tr valign=top><td>FPD_CCI3_AXI_NOC</td><td class="center"> 7</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD CCI M3 to NoC channel 1 AXI interface write data<br/>Note: Field name reference: cci_noc_mem3</td></tr>
+<tr valign=top><td>FPD_CCI2_AXI_NOC</td><td class="center"> 6</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>FPD CCI M2 to NoC channel 0 AXI interface write data<br/>Note: Field name reference: cci_noc_mem2</td></tr>
+<tr valign=top><td>PL_ACE_FPD</td><td class="center"> 5</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PL to FPD CCI ACE interface read data<br/>Note: Field name reference: ace_adb400_cci_data</td></tr>
+<tr valign=top><td>APU_ACE_FPD</td><td class="center"> 4</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>APU to FPD CCI ACE interface read data<br/>Note: Field name reference: ace_apu_data</td></tr>
+<tr valign=top><td>NOC_FPD_TBU5_CCI</td><td class="center"> 3</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>NoC NSU0 to FPD SMMU TBU5 AXI interface read data<br/>Note: Field name reference: noc_ps_nci_axi0</td></tr>
+<tr valign=top><td>NOC_FPD_TBU2_CCI</td><td class="center"> 2</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>NoC to FPD SMMU TBU2 AXI interface read data<br/>Note: Field name reference: noc_ps_cci_axi0</td></tr>
+<tr valign=top><td>PL_ACELITE_FPD</td><td class="center"> 1</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PL to FPD SMMU TBU2 ACE-Lite interface read data<br/>Note: Field name reference: afifm2m_intfpd</td></tr>
+<tr valign=top><td>PL_AXI_FPD</td><td class="center"> 0</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PL to FPD SMMU TBU5 AXI interface read data<br/>Note: Field name reference: afifm0m_intfpd</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

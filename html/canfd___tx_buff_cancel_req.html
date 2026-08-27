@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+<title>Tx_Buff_Cancel_Req (CANFD) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___canfd.html")>CANFD Module</a> &gt; Tx_Buff_Cancel_Req (CANFD) Register</p><h1>Tx_Buff_Cancel_Req (CANFD) Register</h1>
+<h2>Tx_Buff_Cancel_Req (CANFD) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Tx_Buff_Cancel_Req</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000098</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF060098</span> (CANFD0)<br/><span class="hex center">0x00FF070098</span> (CANFD1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rwso<span class="tooltiptext2rr">Read/write, set only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Tx Message Cancellation Request</td></tr>
+</table>
+<p>Cancellation request bits correspond bits in the TRR register. Software writes 1 to indicate cancellation request of corresponding TX ready request in TRR. The controller clears this bit when cancellation request is completed. Software writes to this bit are ignored if [CRnn] bit is 1 or TRR [RRnn] bit is 0. If the buffer is already locked for transmission by Transfer Layer, then the cancellation is performed at the end of transmission cycle irrespective whether frame transmitted successfully or failed; that is, if message is failed due to arbitration loss or any error, then the message is cancelled (no retransmission attempt) and cancellation request is cleared. Along with [RRnn] bit this is cleared. If message is transmitted successfully, then [RRnn] bit clears and cancellation request is cleared anyway. Note: If internal buffer scheduling round is in progress, then cancellation consideration is postponed till it is over. Note: Software can set cancellation requests for multiple buffers in one write to this register. Note: Performing unnecessary cancellation of TX buffers might reduce controller throughput on the CAN bus. Ensure that buffer cancellation is requested only when it is required. Software Driver name: XCANFD_TCR Alternate register name: TX_Buffer_Cancel_Request_Register</p>
+<h2>Tx_Buff_Cancel_Req (CANFD) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>CR31</td><td class="center">31</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 31</td></tr>
+<tr valign=top><td>CR30</td><td class="center">30</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 30</td></tr>
+<tr valign=top><td>CR29</td><td class="center">29</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 29</td></tr>
+<tr valign=top><td>CR28</td><td class="center">28</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 28</td></tr>
+<tr valign=top><td>CR27</td><td class="center">27</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 27</td></tr>
+<tr valign=top><td>CR26</td><td class="center">26</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 26</td></tr>
+<tr valign=top><td>CR25</td><td class="center">25</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 25</td></tr>
+<tr valign=top><td>CR24</td><td class="center">24</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 124</td></tr>
+<tr valign=top><td>CR23</td><td class="center">23</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 23</td></tr>
+<tr valign=top><td>CR22</td><td class="center">22</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 22</td></tr>
+<tr valign=top><td>CR21</td><td class="center">21</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 21</td></tr>
+<tr valign=top><td>CR20</td><td class="center">20</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 20</td></tr>
+<tr valign=top><td>CR19</td><td class="center">19</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 19</td></tr>
+<tr valign=top><td>CR18</td><td class="center">18</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 18</td></tr>
+<tr valign=top><td>CR17</td><td class="center">17</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 17</td></tr>
+<tr valign=top><td>CR16</td><td class="center">16</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 16</td></tr>
+<tr valign=top><td>CR15</td><td class="center">15</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 15</td></tr>
+<tr valign=top><td>CR14</td><td class="center">14</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 14</td></tr>
+<tr valign=top><td>CR13</td><td class="center">13</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 13</td></tr>
+<tr valign=top><td>CR12</td><td class="center">12</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 12</td></tr>
+<tr valign=top><td>CR11</td><td class="center">11</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 11</td></tr>
+<tr valign=top><td>CR10</td><td class="center">10</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 10</td></tr>
+<tr valign=top><td>CR9</td><td class="center"> 9</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 9</td></tr>
+<tr valign=top><td>CR8</td><td class="center"> 8</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 8</td></tr>
+<tr valign=top><td>CR7</td><td class="center"> 7</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 7</td></tr>
+<tr valign=top><td>CR6</td><td class="center"> 6</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 6</td></tr>
+<tr valign=top><td>CR5</td><td class="center"> 5</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 5</td></tr>
+<tr valign=top><td>CR4</td><td class="center"> 4</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 4</td></tr>
+<tr valign=top><td>CR3</td><td class="center"> 3</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 3</td></tr>
+<tr valign=top><td>CR2</td><td class="center"> 2</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 2</td></tr>
+<tr valign=top><td>CR1</td><td class="center"> 1</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 1</td></tr>
+<tr valign=top><td>CR0</td><td class="center"> 0</td><td class="tooltip3rr">rwso<span class="tooltiptext2rr">Read/write, set only</span></td><td class="hex center">0x0</td><td>Cancellation Req 0</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+<title>EDSCR (DBG_A720_DBG) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___dbg_a720_dbg.html")>DBG_A720_DBG Module</a> &gt; EDSCR (DBG_A720_DBG) Register</p><h1>EDSCR (DBG_A720_DBG) Register</h1>
+<h2>EDSCR (DBG_A720_DBG) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>EDSCR</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000088</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F0D00088</span> (DBG_APU0_DBG)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>External Debug Status and Control Register</td></tr>
+</table>
+<p></p>
+<h2>EDSCR (DBG_A720_DBG) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>RXfull</td><td class="center">30</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>DTRRX full.<br/>This bit is RO.</td></tr>
+<tr valign=top><td>TXfull</td><td class="center">29</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>DTRTX full.<br/>This bit is RO.</td></tr>
+<tr valign=top><td>ITO</td><td class="center">28</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>EDITR overrun.<br/>This bit is RO. If the processor is not in Debug state, this bit is UNKNOWN.<br/>ITO is set to 0 on entry to Debug state.</td></tr>
+<tr valign=top><td>RXO</td><td class="center">27</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>DTRRX overrun.<br/>This bit is RO.</td></tr>
+<tr valign=top><td>TXU</td><td class="center">26</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>DTRTX underrun.<br/>This bit is RO.</td></tr>
+<tr valign=top><td>PipeAdv</td><td class="center">25</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Pipeline advance.<br/>Read-only.<br/>Set to 1 every time the processor pipeline retires one or more instructions.<br/>Cleared to 0 by a write to EDRCR. CSPA. The architecture does not define precisely when this bit is set to 1.<br/>It requires only that this happen periodically in Non-debug state to indicate that software execution is progressing.</td></tr>
+<tr valign=top><td>ITE</td><td class="center">24</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>ITR empty.<br/>This bit is RO. If the processor is not in Debug state, this bit is UNKNOWN.<br/>It is always valid in Debug state.</td></tr>
+<tr valign=top><td>INTdis</td><td class="center">23:22</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Interrupt disable.<br/>Disables taking interrupts (including virtual interrupts and System Error interrupts) in Non-Debug state. If external invasive debug is disabled, the value of this field is ignored. If external invasive debug is enabled.<br/>The value of INTdis does not affect whether an interrupt is a WFI wake-up event, but can mask an interrupt as a WFE wake-up event. If EL3 and EL2 are not implemented, INTdis[0] is RO and reads the same value as INTdis[1], meaning only the values 0b00 and 0b11 can be selected.</td></tr>
+<tr valign=top><td>TDA</td><td class="center">21</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Trap debug registers accesses.</td></tr>
+<tr valign=top><td>MA</td><td class="center">20</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Memory access mode.<br/>Controls use of memory-access mode for accessing EDITR and the DCC.<br/>This bit is ignored if in Non-debug state and set to zero on entry to Debug state.</td></tr>
+<tr valign=top><td>NS</td><td class="center">18</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Non-secure status.<br/>Read-only.<br/>When in Debug state, gives the current security state:In Non-debug state, this bit is UNKNOWN.</td></tr>
+<tr valign=top><td>SDD</td><td class="center">16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Secure debug disabled.<br/>This bit is RO. On entry to Debug state:If entering in Secure state, SDD is set to 0. If entering in Non-secure state, SDD is set to the inverse of ExternalSecureInvasiveDebugEnabled(). In Debug state, the value of the SDD bit does not change, even if ExternalSecureInvasiveDebugEnabled() changes. In Non-debug state:SDD returns the inverse of ExternalSecureInvasiveDebugEnabled().<br/>If the authentication signals that control ExternalSecureInvasiveDebugEnabled() change, a context synchronization operation is required to guarantee their effect. This bit is unaffected by the Security state of the processor. If EL3 is not implemented and the implementation is Non-secure, this bit is 1.</td></tr>
+<tr valign=top><td>HDE</td><td class="center">14</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Halting debug mode enable.</td></tr>
+<tr valign=top><td>RW</td><td class="center">13:10</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Exception level register-width status.<br/>Read-only.<br/>In Debug state, each bit gives the current register width status of each EL:However:If not at EL0: RW[0]==RW[1]. If EL2 is not implemented in the current security state: RW[2]==RW[1]. If EL3 is not implemented: RW[3]==RW[2]. In Non-debug state, this field is RAO.</td></tr>
+<tr valign=top><td>EL</td><td class="center"> 9:8</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Exception level.<br/>Read-only.<br/>In Debug state, this gives the current EL of the processor. In Non-debug state, this field is RAZ.</td></tr>
+<tr valign=top><td>A</td><td class="center"> 7</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>System Error interrupt pending.<br/>Read-only.<br/>In Debug state, indicates whether a SError interrupt is pending:If HCR_EL2. {AMO, TGE} = {1, 0} and in Non-secure EL0 or EL1, a virtual SError interrupt. Otherwise, a physical SError interrupt. A debugger can read EDSCR to check whether a SError interrupt is pending without having to execute further instructions.<br/>A pending SError might indicate data from target memory is corrupted. UNKNOWN in Non-debug state.</td></tr>
+<tr valign=top><td>ERR</td><td class="center"> 6</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Cumulative error flag.<br/>This field is RO.<br/>It is set to 1 following exceptions in Debug state and on any signaled overrun or underrun on the DTR or EDITR.</td></tr>
+<tr valign=top><td>STATUS</td><td class="center"> 5:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Debug status flags.<br/>This field is RO.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

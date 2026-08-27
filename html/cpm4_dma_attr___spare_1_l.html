@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<title>Spare_1_L (CPM4_DMA_ATTR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm4_dma_attr.html")>CPM4_DMA_ATTR Module</a> &gt; Spare_1_L (CPM4_DMA_ATTR) Register</p><h1>Spare_1_L (CPM4_DMA_ATTR) Register</h1>
+<h2>Spare_1_L (CPM4_DMA_ATTR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>Spare_1_L</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000078</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCA70078</span> (CPM4_DMA_ATTR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Reserved spare register field for future use. This field provides the lower portion of a secondary spare register space and does not have any defined functional behavior in the current design.</td></tr>
+</table>
+<p>This register should only be written to during reset of the PCIe block Alternate register name: attr_dma_spare_1_l</p>
+<h2>Spare_1_L (CPM4_DMA_ATTR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>attr</td><td class="center">31:0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Bits,Field,Recommended setting,Description<br/>[31:21],brdg_slv_pasid_offset[10:0],11h0,Pasid index offset[10:0] for bridge slave requests.<br/>Pasid index offset [11] is defined in the attr_dma_1_h attribute register.<br/>[20],Reserved,1h0,Reserved<br/>[19],axis_h2c_ext_cmp_en,1h1,""QDMA set to 0x1. Use external signal to indicating h2c stream packet is complete, for the purpose of issueing writeback and interrupts.""[18],Reserved,1h0,Reserved<br/>[17],dma_bar_ext_en,1h1,""Recommended setting: 1b1. If set, enable the DMA PCIe bar aperture to AXI MM.""[16:12],tcp_timeout_exp[4:0],5h12,""Recommended setting: 5h12.<br/>Exponential timer for TRQ completion timeout<br/>2^exp[4:0],<br/>0 = disabled. ""[11],brdg_slv_pasid_en,1h0,Enable PASID for the Bridge.<br/>[10],system_id_ovr,1h0,""If set, the system id register will show the value of the system_id attribute""[9:0],system_id[15:6],10h0,System ID csr.<br/>Value that will be read from the dma global system_id register if the system_id_ovr attribute bit is set. System ID csr[5:0] defined in attr_dma_0_h attribute register.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

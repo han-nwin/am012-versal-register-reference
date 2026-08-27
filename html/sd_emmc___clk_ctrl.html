@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<title>CLK_CTRL (SD_eMMC) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___sd_emmc.html")>SD_eMMC Module</a> &gt; CLK_CTRL (SD_eMMC) Register</p><h1>CLK_CTRL (SD_eMMC) Register</h1>
+<h2>CLK_CTRL (SD_eMMC) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>CLK_CTRL</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000002C</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F104002C</span> (SD_eMMC0)<br/><span class="hex center">0x00F105002C</span> (SD_eMMC1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>16</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Clock Frequency Control and State.</td></tr>
+</table>
+<p>Program the clock frequency select, generator select, clock enable, and internal clock state. Software Driver name: XSDPS_CLK_CTRL Alternate register name: reg_clockcontrol</p>
+<h2>CLK_CTRL (SD_eMMC) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>SDClkFreqDiv_L</td><td class="center">15:8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>SD_CLK frequency is derived by dividing-down the SD_REF_CLK. Two register fields are concatonated.<br/>Valid values for the CLK_CTRL [7:6] & [15:8] fields:<br/>000h: divide by 1, reset value<br/>001h: divide by 2<br/>002h: divide by 4<br/>008h: divide by 8<br/>010h: divide by 16<br/>080h: divide by 256<br/>100h: divide by 512<br/>etc.<br/>200h: divide by 1024<br/>3FFh: divied by 2046<br/>Note: Set only one bit (when multiple bits are set, the most significant bit is used).<br/>Note: Field name reference: clkctrl_sdclkfreqsel</td></tr>
+<tr valign=top><td>SDClkFreqDiv_U</td><td class="center"> 7:6</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Bit 07-06 is assigned to bit 09-08 of clock divider in SDCLK Frequency Select.<br/>Note: Field name reference: clkctrl_sdclkfreqsel_upperbits</td></tr>
+<tr valign=top><td>ClkGenSel</td><td class="center"> 5</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This bit is used to select the clock generator mode in SDCLK Frequency Select. If the Programmable Clock Mode is supported (non-zero value is set to Clock Multiplier in the Capabilities register), this bit attribute is RW, and if not supported, this bit attribute is RO and zero is read. This bit depends on the setting of Preset Value Enable in the Host Control 2 register. If the Preset Value Enable = 0, this bit is set by Host Driver. If the Preset Value Enable = 1, this bit is automatically set to a value specified in one of Preset Value registers.<br/>0 Divided Clock Mode<br/>1 Programmable Clock Mode<br/>Note: Field name reference: clkctrl_clkgensel</td></tr>
+<tr valign=top><td>SDClkEn</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>The HC shall stop SDCLK when writing this bit to 0. SDCLK frequency Select can be changed when this bit is 0. Then, the HC shall maintain the same clock frequency until SDCLK is stopped (Stop at SDCLK = 0). If the HC detects the No Card state, this bit shall be cleared.<br/>0 Disable,<br/>1 Enable<br/>Note: Field name reference: clkctrl_sdclkena</td></tr>
+<tr valign=top><td>IntClkStable</td><td class="center"> 1</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>This bit is set to 1 when SD clock is stable after writing to Internal Clock Enable in this register to 1. The SD Host Driver shall wait to set SD Clock Enable until this bit is set to 1.<br/>Note: This is useful when using PLL for a clock oscillator that requires setup time.<br/>0 Not Ready,<br/>1 Ready<br/>Note: Field name reference: sdhcclkgen_intclkstable_dsync</td></tr>
+<tr valign=top><td>IntClkEn</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Power savings clock control (not in use or awaits wakeup event):<br/>0: stop clock<br/>1: run clock<br/>Note:<br/>The controller should stop its internal clock to go very low power state.<br/>Note: Register access is unaffected during stop clock.<br/>Note: When clock is stable, the controller sets the internal clock stable bit = 1.<br/>Note: This bit shall not affect card detection.<br/>Note: Field name reference: clkctrl_intclkena</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

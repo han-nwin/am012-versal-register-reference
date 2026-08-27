@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<title>TxEvent_DLC_Reg_n (CANFD) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___canfd.html")>CANFD Module</a> &gt; TxEvent_DLC_Reg_n (CANFD) Register</p><h1>TxEvent_DLC_Reg_n (CANFD) Register</h1>
+<h2>TxEvent_DLC_Reg_n (CANFD) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>TxEvent_DLC_Reg_n</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000002004</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FF062004</span> (CANFD0)<br/><span class="hex center">0x00FF072004</span> (CANFD1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">ro<span class="tooltiptext2rr">Read-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>32 DLC regs for TxEvent msgs 0 to 31 at 0x2004, 0x200C, etc (0x08 step)</td></tr>
+</table>
+<p>There can be up to 32 Tx Events stored in the Tx FIFO. The first Tx event DLC register is at offset 0x2000. Second register is at 0x2008. The address increment between registers is 0x008. Software Driver name: TEF_DLC Original Bit Field Engineering Name: ID</p>
+<h2>TxEvent_DLC_Reg_n (CANFD) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>DLC</td><td class="center">31:28</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Data Length Code<br/>This is the data length code of the control field of the CAN and CAN FD frame.</td></tr>
+<tr valign=top><td>FDF</td><td class="center">27</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>FD Frame Format<br/>This bit distinguishes between CAN format and CAN FD format<br/>frames.<br/>1 = CAN FD format frame<br/>0 = CAN format frame</td></tr>
+<tr valign=top><td>BRS</td><td class="center">26</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Bit Rate Switch.<br/>The BRS bit decides whether the bit rate is switched inside a CAN FD format frame or not (provided BRSD bit is not set in MSR register).<br/>1 = bit rate is switched from the standard bit rate of the Arbitration phase to the preconfigured alternate bit rate of the Data phase inside a CAN FD frame<br/>0 = bit rate is not switched inside a CAN FD frame<br/>Note: BRS does not exist in CAN format frames and should be set to 0.</td></tr>
+<tr valign=top><td>ET</td><td class="center">25:24</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Event Type<br/>11 -> Transmitted.<br/>01 -> Transmitted in spite of cancellation request or DAR mode Transmissions.<br/>Same bit coding is uded for DAR mode transmissions.<br/>00 -> Reserved.<br/>10 -> Reserved.</td></tr>
+<tr valign=top><td>MM</td><td class="center">23:16</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Message Marker. Written by software during TX Buffer configuration. Copied into Tx Event buffer for identification of TX message status.</td></tr>
+<tr valign=top><td>TS</td><td class="center">15:0</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0</td><td>Timestamp captured after SOF bit. This is written by core for status purpose for successfully trasmitted message.<br/>Software Driver name: TS</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

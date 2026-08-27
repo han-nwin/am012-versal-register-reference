@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+<title>MASK (CPM_PCSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm_pcsr.html")>CPM_PCSR Module</a> &gt; MASK (CPM_PCSR) Register</p><h1>MASK (CPM_PCSR) Register</h1>
+<h2>MASK (CPM_PCSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>MASK</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000000000</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCFF0000</span> (CPM_PCSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x000001E0</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>Per field mask registers for PCR register</td></tr>
+</table>
+<p>This register is reset only during POR of PL</p>
+<h2>MASK (CPM_PCSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">31:21</td><td class="tooltip3rr grayback">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center grayback">0x0</td><td class=grayback>Reserved</td></tr>
+<tr valign=top><td>TEST_SAFE_WEN</td><td class="center">20</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Write enable for TEST_SAFE field of the PCR register</td></tr>
+<tr valign=top><td>SLVERREN_WEN</td><td class="center">19</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Write enable for SLVERREN field of the PCR register</td></tr>
+<tr valign=top><td>MEM_CLEAR_TRIGGER_WEN</td><td class="center">18</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Write enable for MBISTCLR field of the PCR register</td></tr>
+<tr valign=top><td>PWRDN_WEN</td><td class="center">14</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Write enable for PWRDN field of the PCR register</td></tr>
+<tr valign=top><td>DISNPICLK_WEN</td><td class="center">13</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Write enable for DISNPICLK field of the PCR register</td></tr>
+<tr valign=top><td>APBEN_WEN</td><td class="center">12</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Reserved</td></tr>
+<tr valign=top><td>STARTCAL_WEN</td><td class="center">10</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Write enable for STARTCAL field of the PCR register</td></tr>
+<tr valign=top><td>FABRICEN_WEN</td><td class="center"> 9</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Write enable for FABRICEN field of the PCR register</td></tr>
+<tr valign=top><td>TRISTATE_WEN</td><td class="center"> 8</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Write enable for TRISTATE field of the PCR register</td></tr>
+<tr valign=top><td>HOLDSTATE_WEN</td><td class="center"> 7</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Write enable for HOLDSTATE field of the PCR register</td></tr>
+<tr valign=top><td>INITSTATE_WEN</td><td class="center"> 6</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Write enable for INTITSTATE field of the PCR register</td></tr>
+<tr valign=top><td>CPM_POR_WEN</td><td class="center"> 5</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>Write enable for CPM_POR field of the PCR register</td></tr>
+<tr valign=top><td>PCOMPLETE_WEN</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>Write enable for PCOMPLETE field of the PCR register</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

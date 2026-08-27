@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+<title>PMC_IRQ2_DIS (PMC_GLOBAL) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___pmc_global.html")>PMC_GLOBAL Module</a> &gt; PMC_IRQ2_DIS (PMC_GLOBAL) Register</p><h1>PMC_IRQ2_DIS (PMC_GLOBAL) Register</h1>
+<h2>PMC_IRQ2_DIS (PMC_GLOBAL) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>PMC_IRQ2_DIS</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000020078</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F1130078</span> (PMC_GLOBAL)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>32</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">wo<span class="tooltiptext2rr">Write-only</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>IRQ Reset Group 2 Disables</td></tr>
+</table>
+<p>Disable register: 0: no affect 1: clears PMC_IRQ2_MASK = 1 (disable) Write-only and self-clearing.</p>
+<h2>PMC_IRQ2_DIS (PMC_GLOBAL) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>SSIT_ERR2</td><td class="center">31</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>For primary SLR: SSIT Error from secondary SLR3.<br/>For secondary SLRs: SSIT Error 2 from primary SLR.</td></tr>
+<tr valign=top><td>SSIT_ERR1</td><td class="center">30</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>For primary SLR: SSIT Error from secondary SLR2.<br/>For secondary SLRs: SSIT Error 1 from primary SLR.</td></tr>
+<tr valign=top><td>SSIT_ERR0</td><td class="center">29</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>For primary SLR: SSIT Error from secondary SLR1.<br/>For secondary SLRs: SSIT Error 0 from primary SLR.</td></tr>
+<tr valign=top><td>PMC_XPPU</td><td class="center">28</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC XPPU Errors:<br/>* Register access error on APB.<br/>* System management ID (SMID) not found<br/>* Read permission violation<br/>* System management ID (SMID) parity error<br/>* System management ID (SMID)<br/>access violation<br/>* TrustZone violation<br/>* Aperture parity error</td></tr>
+<tr valign=top><td>PMC_XMPU</td><td class="center">27</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC XMPU Errors:<br/>* Register access error on APB<br/>* Read permission violation<br/>* Write permission violation<br/>* Security violation</td></tr>
+<tr valign=top><td>PMC_TO</td><td class="center">26</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC Interconnect Timeout Errors from:<br/>* Interconnect mission interrupt status register<br/>* System management ID (SMID)nterconnect latent status register<br/>* Timeout interrupt status register from ePorts</td></tr>
+<tr valign=top><td>CLK_MON</td><td class="center">25</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Clock monitor errors collected from the CRP.CLKMON_STATUS register.</td></tr>
+<tr valign=top><td>PPLL</td><td class="center">24</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC PPLL lock error.<br/>This error can be unmasked after the PPLL is locked to alert when the PPLL loses lock.</td></tr>
+<tr valign=top><td>NPLL</td><td class="center">23</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC NPLL lock error.<br/>This error can be unmasked after the NPLL is locked to alert when the NPLL loses lock.</td></tr>
+<tr valign=top><td>RTC_ALARM</td><td class="center">22</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>RTC Alarm Error</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">21</td><td class="tooltip3rr grayback">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">20</td><td class="tooltip3rr grayback">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>CFRAME_SEU_ECC</td><td class="center">19</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>CFRAME SEU ECC Error.</td></tr>
+<tr valign=top><td>CFRAME_SEU_CRC</td><td class="center">18</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>CFRAME SEU CRC Error.</td></tr>
+<tr valign=top><td>CFI</td><td class="center">17</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>Configuration frame interface (CFI) non-correctable error.</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">16</td><td class="tooltip3rr grayback">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td class="grayback">Reserved</td><td class="grayback center">15</td><td class="tooltip3rr grayback">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center grayback">0x0</td><td class=grayback>reserved</td></tr>
+<tr valign=top><td>PMC_SMON4</td><td class="center">11</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC system monitor alarm 4, supplies 128 to 159</td></tr>
+<tr valign=top><td>PMC_SMON3</td><td class="center">10</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC system monitor alarm 3, supplies 96 to 127</td></tr>
+<tr valign=top><td>PMC_SMON2</td><td class="center"> 9</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC system monitor alarm 2, supplies 64 to 95</td></tr>
+<tr valign=top><td>PMC_SMON1</td><td class="center"> 8</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC system monitor alarm 1, supplies 32 to 63</td></tr>
+<tr valign=top><td>PMC_SMON0</td><td class="center"> 7</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC system monitor alarm 0, supplies 0 to 31</td></tr>
+<tr valign=top><td>PMC_RAM_NCR</td><td class="center"> 6</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC non-correctable errors:<br/>* PMC RAM<br/>* PPU PLM firmware instruction RAM<br/>* PPU PLM firmware data RAM</td></tr>
+<tr valign=top><td>PMC_RAM_CR</td><td class="center"> 5</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC correctable errors:<br/>* PMC RAM<br/>* PPU PLM firmware instruction RAM<br/>* PPU PLM firmware data RAM</td></tr>
+<tr valign=top><td>PMC_PAR</td><td class="center"> 4</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC Switch and PMC IOP Parity Errors.</td></tr>
+<tr valign=top><td>RCU_FATAL</td><td class="center"> 3</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PPU MicroBlaze processor TMR Fatal Error (runs PLM firmware)</td></tr>
+<tr valign=top><td>RCU_ROM</td><td class="center"> 2</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC RCU MicroBlaze processor TMR Fatal Error (runs RCU BootROM code)</td></tr>
+<tr valign=top><td>PMC_ROM</td><td class="center"> 1</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>PMC ROM Validation Error.</td></tr>
+<tr valign=top><td>PMC_APB</td><td class="center"> 0</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x0</td><td>General purpose PMC error, can be triggered by any of the following peripherals:<br/>* PMC Global Regsiters<br/>* PMC Clock & Resets (CRP)<br/>* PMC IOP Secure SLCR<br/>* PMC IOP SLCR<br/>* BBRAM Controller<br/>* PMC Analog Control Registers<br/>* RTC Control Registers</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>agent_iccc0_ccc_llc_control (CPM4_L2_CSR) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___cpm4_l2_csr.html")>CPM4_L2_CSR Module</a> &gt; agent_iccc0_ccc_llc_control (CPM4_L2_CSR) Register</p><h1>agent_iccc0_ccc_llc_control (CPM4_L2_CSR) Register</h1>
+<h2>agent_iccc0_ccc_llc_control (CPM4_L2_CSR) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>agent_iccc0_ccc_llc_control</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x0000004048</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00FCD04048</span> (CPM4_L2_CSR)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder>64</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000001</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>This register allows programmable control of unique features when the CCC is connected to a Last Level Cache.</td></tr>
+</table>
+<p>When the CCC is connected to a Last Level Cache, it has some unique programmable features that allows the two to interact more closely.  This register allows programmable control of these features. The CM bit is the enable for the Cache Maintenance Operation propagation.  A Cache Maintenance Operation flushes or invalidates a cache line from the coherency domain.  This can allow interaction with non-coherent devices that access the slave directly.  Since a Last Level Cache can hold additional data, it may be necessary to flush or invalidate lines from the LLC to memory.  When this register bit is set, the CCC will propagate any Cache Maintenance Operations to the LLC, where the cache can take the specified action.  When this bit is set to zero, the Cache Maintenance Operations will not be propagated. The WE bit is the enable for Write Evict propagation.  In ACE protocol rev E, the WriteEvict command was created in order to write clean data to a downstream cache, such as the Last Level Cache.  This allows the cache to only allocate a line when it is dropped by one of the ACE masters, allowing a better utilization of RAM storage.  When the WE bit is set to 1, the WriteEvict will be propagated from the CCC to the LLC.  If set to 0, the WriteEvict will drop the data and only update the CCC directory to indicate that the master has given up its copy of the line. This register requires secure access, since it can change the behavior of cache maintenance operations, causing incoherency for secure data.</p>
+<h2>agent_iccc0_ccc_llc_control (CPM4_L2_CSR) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>UNSD_63_2</td><td class="center">63:2</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0</td><td>Reserved</td></tr>
+<tr valign=top><td>CM</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>1b1: Cache maintenance operations will be propagated from CCC.<br/>1b0: Cache maintenance operations will not propagate past CCC.</td></tr>
+<tr valign=top><td>WE</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x1</td><td>1b1: WriteEvict will be forwarded to LLC.<br/>1b0: WriteEvict will not be forwarded.</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

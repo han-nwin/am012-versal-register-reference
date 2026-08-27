@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+<title>DBG_ETF_4K Module</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> > DBG_ETF_4K Module</p><h1>DBG_ETF_4K Module</h1>
+<h2>DBG_ETF_4K Module Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Module Type</th><td width=80% class=noborder>DBG_ETF_4K Module</td></tr>
+<tr valign=top><th width=20% class=sumparam>Modules of this Type</th><td width=80% class=noborder>DBG_APU_ETF</td></tr>
+<tr valign=top><th class=sumparam>Base Addresses</th><td class=noborder>
+<span class="hex center">0x00F0C30000</span> (DBG_APU_ETF)</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>CoreSight Embedded 4K Trace FIFO</td></tr>
+</table>
+<h2>DBG_ETF_4K Module Register Summary</h2>
+<table>
+<tr valign=top><th width=20%>Register Name</th><th width=10%>Offset Address</th><th width=10%>Width</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=40%>Description</th></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___rsz.html")>RSZ</a></td><td class="hex center">0x0000000004</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000400</td><td>RAM size Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___sts.html")>STS</a></td><td class="hex center">0x000000000C</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x0000000C</td><td>Status register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___rrd.html")>RRD</a></td><td class="hex center">0x0000000010</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0xFFFFFFFF</td><td>RAM Read Data Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___rrp.html")>RRP</a></td><td class="hex center">0x0000000014</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>RAM Read Pointer Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___rwp.html")>RWP</a></td><td class="hex center">0x0000000018</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>RAM Write Pointer Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___trg.html")>TRG</a></td><td class="hex center">0x000000001C</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Trigger Counter Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___ctl.html")>CTL</a></td><td class="hex center">0x0000000020</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Control Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___rwd.html")>RWD</a></td><td class="hex center">0x0000000024</td><td class="center">32</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>RAM Write Data Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___mode.html")>MODE</a></td><td class="hex center">0x0000000028</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Mode Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___lbuflevel.html")>LBUFLEVEL</a></td><td class="hex center">0x000000002C</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>Latched Buffer Fill Level</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___cbuflevel.html")>CBUFLEVEL</a></td><td class="hex center">0x0000000030</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>Current Buffer Fill Level</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___bufwm.html")>BUFWM</a></td><td class="hex center">0x0000000034</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Buffer Level Watermark</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___ffsr.html")>FFSR</a></td><td class="hex center">0x0000000300</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000002</td><td>Formatter and Flush Status Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___ffcr.html")>FFCR</a></td><td class="hex center">0x0000000304</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Formatter and Flush Control Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___pscr.html")>PSCR</a></td><td class="hex center">0x0000000308</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Periodic Synchronization Counter Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___itatbmdata0.html")>ITATBMDATA0</a></td><td class="hex center">0x0000000ED0</td><td class="center">32</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>Integration Test ATB Master Data Register 0</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___itatbmctr2.html")>ITATBMCTR2</a></td><td class="hex center">0x0000000ED4</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000001</td><td>Integration Test ATB Master Interface Control Register 2</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___itatbmctr1.html")>ITATBMCTR1</a></td><td class="hex center">0x0000000ED8</td><td class="center">32</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>Integration Test ATB Master Interface Control Register 1</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___itatbmctr0.html")>ITATBMCTR0</a></td><td class="hex center">0x0000000EDC</td><td class="center">32</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>Integration Test ATB Master Interface Control Register 0</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___itmiscop0.html")>ITMISCOP0</a></td><td class="hex center">0x0000000EE0</td><td class="center">32</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>Integration Test Miscellaneous Output Register 0</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___ittrflin.html")>ITTRFLIN</a></td><td class="hex center">0x0000000EE8</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>Integration Test Trigger In and Flush In Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___itatbdata0.html")>ITATBDATA0</a></td><td class="hex center">0x0000000EEC</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>Integration Test ATB Slave Data Register 0</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___itatbctr2.html")>ITATBCTR2</a></td><td class="hex center">0x0000000EF0</td><td class="center">32</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>Integration Test ATB Control Register 2</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___itatbctr1.html")>ITATBCTR1</a></td><td class="hex center">0x0000000EF4</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>Integration Test ATB Control Register 1</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___itatbctr0.html")>ITATBCTR0</a></td><td class="hex center">0x0000000EF8</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>Integration Test ATB Control Register 0</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___itctrl.html")>ITCTRL</a></td><td class="hex center">0x0000000F00</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Integration Mode Control Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___claimset.html")>CLAIMSET</a></td><td class="hex center">0x0000000FA0</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0000000F</td><td>Claim Tag Set Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___claimclr.html")>CLAIMCLR</a></td><td class="hex center">0x0000000FA4</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Claim Tag Clear Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___lar.html")>LAR</a></td><td class="hex center">0x0000000FB0</td><td class="center">32</td><td class="tooltip3rr">wo<span class="tooltiptext2rr">Write-only</span></td><td class="hex center">0x00000000</td><td>Lock Access Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___lsr.html")>LSR</a></td><td class="hex center">0x0000000FB4</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000003</td><td>Lock Status Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___authstatus.html")>AUTHSTATUS</a></td><td class="hex center">0x0000000FB8</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>Authentication Status Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___devid.html")>DEVID</a></td><td class="hex center">0x0000000FC8</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000380</td><td>Device ID Register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("dbg_etf_4k___devtype.html")>DEVTYPE</a></td><td class="hex center">0x0000000FCC</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000032</td><td>Device Type Register</td></tr>
+</table>
+<p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

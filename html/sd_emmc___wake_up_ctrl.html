@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<title>WAKE_UP_CTRL (SD_eMMC) Register</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> &gt; <a href=# onclick=gotoTopic("mod___sd_emmc.html")>SD_eMMC Module</a> &gt; WAKE_UP_CTRL (SD_eMMC) Register</p><h1>WAKE_UP_CTRL (SD_eMMC) Register</h1>
+<h2>WAKE_UP_CTRL (SD_eMMC) Register Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Register Name</th><td width=80% class=noborder>WAKE_UP_CTRL</td></tr>
+<tr valign=top><th class=sumparam>Offset Address</th><td class="hex noborder" id="registerOffset">0x000000002B</td></tr>
+<tr valign=top><th class=sumparam>Absolute Address</th><td class=noborder>
+<span class="hex center">0x00F104002B</span> (SD_eMMC0)<br/><span class="hex center">0x00F105002B</span> (SD_eMMC1)
+</td></tr>
+<tr valign=top><th class=sumparam>Width</th><td class=noborder> 8</td></tr>
+<tr valign=top><th class=sumparam>Type</th><td class="tooltip2rr noborder">rw<span class="tooltiptext2rr">Normal read/write</span></td></tr>
+<tr valign=top><th class=sumparam>Reset Value</th><td class="hex noborder">0x00000000</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>This register is used to program the wakeup functionality</td></tr>
+</table>
+<p>Software Driver name: XSDPS_WAKE_UP_CTRL Alternate register name: reg_wakeupcontrol</p>
+<h2>WAKE_UP_CTRL (SD_eMMC) Register Bit-Field Summary</h2>
+<table>
+<tr valign=top><th width=20%>Field Name</th><th width=10%>Bits</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=50%>Description</th></tr>
+<tr valign=top><td>CardRemove</td><td class="center"> 2</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This bit enables wakeup event via Card Insertion assertion in the Normal Interrupt Status register.FN_WUS (Wake up Support) in CIS does not affect this bit.<br/>0 Disable<br/>1 Enable<br/>Note: Field name reference: wkupctrl_cardremoval</td></tr>
+<tr valign=top><td>CardInsert</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This bit enables wakeup event via Card Insertion assertion in the Normal Interrupt Status register.FN_WUS (Wake up Support) in CIS does not affect this bit.<br/>0 Disable<br/>1 Enable<br/>Note: Field name reference: wkupctrl_cardinsertion</td></tr>
+<tr valign=top><td>CardIntr</td><td class="center"> 0</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x0</td><td>This bit enables wakeup event via Card Interrupt assertion in the Normal Interrupt Status register.This bit can be set to 1 if FN_WUS (Wake Up Support) in CIS is set to 1.<br/>0 Disable<br/>1 Enable<br/>Note: Field name reference: wkupctrl_cardinterrupt</td></tr>
+</table><p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>

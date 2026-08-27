@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+<title>CFU_CSR Module</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" type="text/css" href="./_register_reference.css">
+<script src="_xilfunctions.js" type="text/javascript"></script>
+</head>
+<body>
+
+<p class=confidential>AMD Confidential&mdash;Distribution with NDA</p>
+<p class=header><a href=# onclick=gotoTopic("_overview.html")>Overview</a> &gt; <a href=# onclick=gotoTopic("_module_summary.html")>Module Summary</a> > CFU_CSR Module</p><h1>CFU_CSR Module</h1>
+<h2>CFU_CSR Module Description</h2>
+<table class=noborder>
+<tr valign=top><th width=20% class=sumparam>Module Type</th><td width=80% class=noborder>CFU_CSR Module</td></tr>
+<tr valign=top><th width=20% class=sumparam>Modules of this Type</th><td width=80% class=noborder>CFU_CSR</td></tr>
+<tr valign=top><th class=sumparam>Base Addresses</th><td class=noborder>
+<span class="hex center">0x00F12B0000</span> (CFU_CSR)</td></tr>
+<tr valign=top><th class=sumparam>Description</th><td class=noborder>CFU Configuration Unit (aka CFU_APB)</td></tr>
+</table>
+<h2>CFU_CSR Module Register Summary</h2>
+<table>
+<tr valign=top><th width=20%>Register Name</th><th width=10%>Offset Address</th><th width=10%>Width</th><th width=10%>Type</th><th width=10%>Reset Value</th><th width=40%>Description</th></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_isr.html")>CFU_ISR</a></td><td class="hex center">0x0000000000</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Interrupt Status Register. This is a sticky register that holds the value of the interrupt until cleared by a value of 1.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_imr.html")>CFU_IMR</a></td><td class="hex center">0x0000000004</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x000003FF</td><td>Interrupt Mask Register. This is a read-only location and can be atomically altered by either the IDR or the IER. HW reset always default to 1. (erg script ignores reset_value column)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_ier.html")>CFU_IER</a></td><td class="hex center">0x0000000008</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Interrupt Enable Register. A write of to this location will unmask the interrupt. (IMR: 0)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_idr.html")>CFU_IDR</a></td><td class="hex center">0x000000000C</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Interrupt Disable Register. A write of one to this location will mask the interrupt. (IMR: 1)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_itr.html")>CFU_ITR</a></td><td class="hex center">0x0000000010</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Interrupt Trigger Register. A write of one to this location will the interrupt. (mainly for testing)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_protect.html")>CFU_PROTECT</a></td><td class="hex center">0x0000000014</td><td class="center"> 1</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000001</td><td>CFU write protect register</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_fgcr.html")>CFU_FGCR</a></td><td class="hex center">0x0000000018</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Fabric global signal register.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_ctl.html")>CFU_CTL</a></td><td class="hex center">0x000000001C</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>CFU Control Register, requires CFU_MASK</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_mask.html")>CFU_MASK</a></td><td class="hex center">0x0000000028</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>CFU register bit level masking (Apply to CFU_CTL and CFU_FGCR only)</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_crc_expect.html")>CFU_CRC_EXPECT</a></td><td class="hex center">0x000000002C</td><td class="center">32</td><td class="tooltip3rr">rw<span class="tooltiptext2rr">Normal read/write</span></td><td class="hex center">0x00000000</td><td>Expected CRC32 for CFI segment of DPI/bitstream.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_cframe_left_t0.html")>CFU_CFRAME_LEFT_T0</a></td><td class="hex center">0x0000000060</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Type-0 frame number to the left of cframe</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_cframe_left_t1.html")>CFU_CFRAME_LEFT_T1</a></td><td class="hex center">0x0000000064</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Type-1 frame number to the left of cframe</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_cframe_left_t2.html")>CFU_CFRAME_LEFT_T2</a></td><td class="hex center">0x0000000068</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Type-2 frame number to the left of cframe</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_row_range.html")>CFU_ROW_RANGE</a></td><td class="hex center">0x000000006C</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>Number of CFrame rows in the device</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_status.html")>CFU_STATUS</a></td><td class="hex center">0x0000000100</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>ATB Sideband Signals</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_qword_cnt.html")>CFU_QWORD_CNT</a></td><td class="hex center">0x0000000108</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>number of AXI qwords received from AXI stream port for debugging</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_crc_live.html")>CFU_CRC_LIVE</a></td><td class="hex center">0x000000010C</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>accumulated CRC from stream port.</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_pending_read_cnt.html")>CFU_PENDING_READ_CNT</a></td><td class="hex center">0x0000000110</td><td class="center">32</td><td class="tooltip3rr">mixed<span class="tooltiptext2rr">Mixed types. See bit-field details.</span></td><td class="hex center">0x00000000</td><td>frame read qword count</td></tr>
+<tr valign=top><td><a href=# onclick=gotoTopic("cfu_csr___cfu_fdri_cnt.html")>CFU_FDRI_CNT</a></td><td class="hex center">0x0000000114</td><td class="center">32</td><td class="tooltip3rr">ro<span class="tooltiptext2rr">Read-only</span></td><td class="hex center">0x00000000</td><td>FDRI_CNT value</td></tr>
+</table>
+<p id=foot class=footer></p>
+<p class=disclaimer>This pre-release document contains confidential and proprietary information of Xilinx, Inc. and is being disclosed to you as a participant in an early access program, under obligation of confidentiality. See <a target=_top href=./am012-versal-register-reference.html#_legal_notices.html>Legal Notices page</a> for full disclosure.</p>
+</body>
+</html>
